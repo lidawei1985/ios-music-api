@@ -1,87 +1,6 @@
 {
- "updated": "2026-11-30T03:01:06Z",
- "hotkeys": [
-  {
-   "k": "我们的歌",
-   "n": 765562
-  },
-  {
-   "k": "冰雪奇缘2",
-   "n": 587404
-  },
-  {
-   "k": "张杰",
-   "n": 323823
-  },
-  {
-   "k": "桥边姑娘",
-   "n": 287637
-  },
-  {
-   "k": "星辰大海",
-   "n": 202868
-  },
-  {
-   "k": "哪咤 李宇春",
-   "n": 192652
-  },
-  {
-   "k": "左手指月",
-   "n": 164609
-  },
-  {
-   "k": "邓紫棋",
-   "n": 155475
-  },
-  {
-   "k": "酒醉的蝴蝶",
-   "n": 154236
-  },
-  {
-   "k": "左肩",
-   "n": 139814
-  },
-  {
-   "k": "从前有座灵剑山",
-   "n": 133861
-  },
-  {
-   "k": "下山",
-   "n": 122423
-  },
-  {
-   "k": "肖战",
-   "n": 107837
-  },
-  {
-   "k": "DANCE MONKEY",
-   "n": 103401
-  },
-  {
-   "k": "句号",
-   "n": 76584
-  },
-  {
-   "k": "冰雪奇缘",
-   "n": 76530
-  },
-  {
-   "k": "心似烟火",
-   "n": 69945
-  },
-  {
-   "k": "酒醉的蝴蝶原唱",
-   "n": 69664
-  },
-  {
-   "k": "句号邓紫棋",
-   "n": 68767
-  },
-  {
-   "k": "IU",
-   "n": 67439
-  }
- ],
+ "updated": "2026-11-30T13:30:41Z",
+ "hotkeys": [],
  "lists": [
   {
    "topid": "26",
@@ -5361,7 +5280,7 @@
   {
    "topid": "4",
    "name": "流行指数",
-   "count": 100,
+   "count": 99,
    "songs": [
     {
      "title": "天下有情人 (合唱版)",
@@ -5955,31 +5874,6 @@
      "albummid": "000GHr773SppMX",
      "vid": "",
      "rank": "177826"
-    },
-    {
-     "title": "云南打跳（PA PA PA）",
-     "singer": "拖鞋pd/La Mer/叫姐",
-     "singers": [
-      {
-       "name": "拖鞋pd",
-       "mid": "003vzG6N3YHEho"
-      },
-      {
-       "name": "La Mer",
-       "mid": "000IjThf0CevJv"
-      },
-      {
-       "name": "叫姐",
-       "mid": "000caEKZ16ih0m"
-      }
-     ],
-     "album": "你呢 会在某个失眠的夜里想起我吗",
-     "duration": 162,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002o8UTT1L3YK5.jpg",
-     "mid": "004QyUvj0wbfRy",
-     "albummid": "002o8UTT1L3YK5",
-     "vid": "",
-     "rank": "46498"
     },
     {
      "title": "愿与愁",
@@ -13979,23 +13873,6 @@
      "rank": "87"
     },
     {
-     "title": "我的一个道姑朋友(而你撑伞拥我入怀中)",
-     "singer": "晚月moon",
-     "singers": [
-      {
-       "name": "晚月moon",
-       "mid": "0027jfDn2srFZs"
-      }
-     ],
-     "album": "我的一个道姑朋友(而你撑伞拥我入怀中)",
-     "duration": 284,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ePdhQ0UDqKi.jpg",
-     "mid": "0000IBee2qHubU",
-     "albummid": "004ePdhQ0UDqKi",
-     "vid": "",
-     "rank": "88"
-    },
-    {
      "title": "我护我",
      "singer": "张碧晨",
      "singers": [
@@ -14198,6 +14075,23 @@
      "albummid": "0039VPeb1Lhe2u",
      "vid": "",
      "rank": "100"
+    },
+    {
+     "title": "如诗一般的形容妳",
+     "singer": "曹杨",
+     "singers": [
+      {
+       "name": "曹杨",
+       "mid": "002rvzYE3pcWaV"
+      }
+     ],
+     "album": "如诗一般的形容妳",
+     "duration": 266,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003koovr3NGa4R.jpg",
+     "mid": "003ZO8kI1Lougb",
+     "albummid": "003koovr3NGa4R",
+     "vid": "",
+     "rank": "101"
     }
    ]
   },
