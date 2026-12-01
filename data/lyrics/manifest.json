@@ -1,60 +1,60 @@
 {
- "updated": "2026-11-30T23:31:23Z",
- "count": 4178,
+ "updated": "2026-12-01T10:42:28Z",
+ "count": 4187,
  "shardSize": 500,
  "shards": [
   {
    "file": "shard-0000.js",
    "count": 500,
    "from": "+*say*+|tree",
-   "to": "leavemealone寂寞作伴|tc"
+   "to": "leaveitallbehind|projectxi"
   },
   {
    "file": "shard-0001.js",
    "count": 500,
-   "from": "lebaron|99god",
-   "to": "yuraylibizyureylibiz|ek"
+   "from": "leavemealone寂寞作伴|tc",
+   "to": "yousaidimyourbigstar|方续cuz"
   },
   {
    "file": "shard-0002.js",
    "count": 500,
-   "from": "ywd|topbarry",
-   "to": "做我女朋友|扬科yangk/吴海啸tsunami"
+   "from": "youshouldknow|李长庚",
+   "to": "假面骑士|4time/荒"
   },
   {
    "file": "shard-0003.js",
    "count": 500,
-   "from": "做我该做|younglego/topbarry",
-   "to": "奢侈品|bobbynopeace/热单间heatroom"
+   "from": "偏向|echo艾歌",
+   "to": "奇妙动物世界|一只炀炀"
   },
   {
    "file": "shard-0004.js",
    "count": 500,
-   "from": "女娲|vicky宣宣",
-   "to": "我看了56次日落|et/邹念慈"
+   "from": "奇迹从来没出现|乌托邦p/星尘",
+   "to": "我的灵魂是个哑巴|周子洋/仔仔"
   },
   {
    "file": "shard-0005.js",
    "count": 500,
-   "from": "我能找到你|谢帝/万妮达vinidaweng",
-   "to": "流浪地球|tangoz/ansrj/谢可寅"
+   "from": "我的电动车|邵帅",
+   "to": "洛希极限|伍珂玥"
   },
   {
    "file": "shard-0006.js",
    "count": 500,
-   "from": "浅忆|极简乐队",
-   "to": "耍|邓典果ddg"
+   "from": "活到宇宙破茧时|黄金玉米王",
+   "to": "翻花绳|鸦青/苑舍"
   },
   {
    "file": "shard-0007.js",
    "count": 500,
-   "from": "耍把戏热播|dj阿布/大碗小面",
-   "to": "阿兹海默|粥粥和小伙/粥粥"
+   "from": "翻身日记|海洋bo/费米frieme",
+   "to": "闻君|浅影阿"
   },
   {
    "file": "shard-0008.js",
-   "count": 178,
-   "from": "阿图什婚礼现场歌atuxtoynahxisi|mardanbagamat",
+   "count": 187,
+   "from": "阮某说唔通|double明",
    "to": "퇴사할게여|饼饼有礼"
   }
  ]
