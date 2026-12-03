@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T03:20:12Z",
- "count": 78618,
+ "updated": "2026-12-03T10:20:12Z",
+ "count": 78697,
  "shardSize": 1000,
  "shards": [
   {
@@ -317,7 +317,7 @@
   },
   {
    "file": "shard-0078.json",
-   "count": 618
+   "count": 697
   }
  ],
  "idx": {
@@ -326,7 +326,7 @@
    "idx-01.txt"
   ],
   "chunkSize": 40000,
-  "total": 78618,
+  "total": 78697,
   "sep": "\u0001",
   "fields": [
    "nameN",
