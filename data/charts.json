@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-08T03:21:44Z",
- "hotkeys": [],
+ "updated": "2026-12-08T12:04:29Z",
+ "hotkeys": [
+  {
+   "k": "我们的歌",
+   "n": 765562
+  },
+  {
+   "k": "冰雪奇缘2",
+   "n": 587404
+  },
+  {
+   "k": "张杰",
+   "n": 323823
+  },
+  {
+   "k": "桥边姑娘",
+   "n": 287637
+  },
+  {
+   "k": "星辰大海",
+   "n": 202868
+  },
+  {
+   "k": "哪咤 李宇春",
+   "n": 192652
+  },
+  {
+   "k": "左手指月",
+   "n": 164609
+  },
+  {
+   "k": "邓紫棋",
+   "n": 155475
+  },
+  {
+   "k": "酒醉的蝴蝶",
+   "n": 154236
+  },
+  {
+   "k": "左肩",
+   "n": 139814
+  },
+  {
+   "k": "从前有座灵剑山",
+   "n": 133861
+  },
+  {
+   "k": "下山",
+   "n": 122423
+  },
+  {
+   "k": "肖战",
+   "n": 107837
+  },
+  {
+   "k": "DANCE MONKEY",
+   "n": 103401
+  },
+  {
+   "k": "句号",
+   "n": 76584
+  },
+  {
+   "k": "冰雪奇缘",
+   "n": 76530
+  },
+  {
+   "k": "心似烟火",
+   "n": 69945
+  },
+  {
+   "k": "酒醉的蝴蝶原唱",
+   "n": 69664
+  },
+  {
+   "k": "句号邓紫棋",
+   "n": 68767
+  },
+  {
+   "k": "IU",
+   "n": 67439
+  }
+ ],
  "lists": [
   {
    "topid": "26",
@@ -21,7 +102,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003OSeIh0iX1vS.jpg",
      "mid": "0029ZA6u3rZBfb",
      "albummid": "003OSeIh0iX1vS",
-     "vid": "00178Pik44zGu1",
+     "vid": "",
      "rank": "1"
     },
     {
@@ -38,7 +119,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004VSvF52mQoQp.jpg",
      "mid": "001fsNdn1zuZnA",
      "albummid": "004VSvF52mQoQp",
-     "vid": "W0090PSvwtp",
+     "vid": "",
      "rank": "2"
     },
     {
@@ -55,7 +136,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000TuW8h0AH2n4.jpg",
      "mid": "000yg6pd41Ysc5",
      "albummid": "000TuW8h0AH2n4",
-     "vid": "n0016orz0e6",
+     "vid": "",
      "rank": "3"
     },
     {
@@ -72,7 +153,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ZOIop1doXru.jpg",
      "mid": "003N7EbT2mUdPG",
      "albummid": "004ZOIop1doXru",
-     "vid": "000CwG9W34fBDf",
+     "vid": "",
      "rank": "4"
     },
     {
@@ -89,7 +170,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000034h3c72cswaP.jpg",
      "mid": "0008rnAh3oSbcW",
      "albummid": "0034h3c72cswaP",
-     "vid": "k0015vx0zk0",
+     "vid": "",
      "rank": "5"
     },
     {
@@ -106,7 +187,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002JzRQD2zjvxG.jpg",
      "mid": "001bLkWD2EYA4P",
      "albummid": "002JzRQD2zjvxG",
-     "vid": "q0024l00d3g",
+     "vid": "",
      "rank": "6"
     },
     {
@@ -123,7 +204,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000P3l050Olt27.jpg",
      "mid": "000BO3xy4fd8BJ",
      "albummid": "000P3l050Olt27",
-     "vid": "x0011dyevba",
+     "vid": "",
      "rank": "7"
     },
     {
@@ -140,7 +221,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002g6zv02X7SNi.jpg",
      "mid": "003gUMnj3mMwLZ",
      "albummid": "002g6zv02X7SNi",
-     "vid": "w0024takynm",
+     "vid": "",
      "rank": "8"
     },
     {
@@ -157,7 +238,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004SX2My13yjrq.jpg",
      "mid": "001JDpFf3n8gui",
      "albummid": "004SX2My13yjrq",
-     "vid": "o00278ypuxm",
+     "vid": "",
      "rank": "9"
     },
     {
@@ -174,7 +255,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004HaG7p4ZkhXA.jpg",
      "mid": "001auUcH4WQs2V",
      "albummid": "004HaG7p4ZkhXA",
-     "vid": "001TUB7o2BVawA",
+     "vid": "",
      "rank": "10"
     },
     {
@@ -191,7 +272,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002g6zv02X7SNi.jpg",
      "mid": "001N8e5Q4Gjxda",
      "albummid": "002g6zv02X7SNi",
-     "vid": "c0024gk06gr",
+     "vid": "",
      "rank": "11"
     },
     {
@@ -208,7 +289,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004KRIQr1oCp2A.jpg",
      "mid": "003PSWcB4EDl6P",
      "albummid": "004KRIQr1oCp2A",
-     "vid": "s0012es3fu7",
+     "vid": "",
      "rank": "12"
     },
     {
@@ -225,7 +306,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000jcKFG0sQrD0.jpg",
      "mid": "000rh0dE2TyUic",
      "albummid": "000jcKFG0sQrD0",
-     "vid": "y0011potvep",
+     "vid": "",
      "rank": "13"
     },
     {
@@ -242,7 +323,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000dcZ9I1nzO62.jpg",
      "mid": "004VBMk71TdUuR",
      "albummid": "000dcZ9I1nzO62",
-     "vid": "b0020rlv2g6",
+     "vid": "",
      "rank": "14"
     },
     {
@@ -259,7 +340,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000024bjiL2aocxT.jpg",
      "mid": "0027oMO61wWi55",
      "albummid": "0024bjiL2aocxT",
-     "vid": "p0011tzl846",
+     "vid": "",
      "rank": "15"
     },
     {
@@ -276,7 +357,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ElVxf43rOue.jpg",
      "mid": "004fneUm24gD2c",
      "albummid": "002ElVxf43rOue",
-     "vid": "y0019017666",
+     "vid": "",
      "rank": "16"
     },
     {
@@ -293,7 +374,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003CuoS534m1aY.jpg",
      "mid": "002lzYCa14usQ5",
      "albummid": "003CuoS534m1aY",
-     "vid": "000dxv2J4Vgk8e",
+     "vid": "",
      "rank": "17"
     },
     {
@@ -310,7 +391,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000446QRA1fTdqA.jpg",
      "mid": "002AZauQ1UKQxe",
      "albummid": "00446QRA1fTdqA",
-     "vid": "002LY1bM2uks1Y",
+     "vid": "",
      "rank": "18"
     },
     {
@@ -327,7 +408,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000GvdTR0qcKh8.jpg",
      "mid": "003cSLOO35W3yP",
      "albummid": "000GvdTR0qcKh8",
-     "vid": "h0014hbnffi",
+     "vid": "",
      "rank": "19"
     },
     {
@@ -344,7 +425,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002E4IXe1ESUij.jpg",
      "mid": "0010BrWk2SucQr",
      "albummid": "002E4IXe1ESUij",
-     "vid": "k0025qsqvp3",
+     "vid": "",
      "rank": "20"
     },
     {
@@ -361,7 +442,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003mUYW22JXKVK.jpg",
      "mid": "001hUNRP0P8g7x",
      "albummid": "003mUYW22JXKVK",
-     "vid": "c00909gbzLn",
+     "vid": "",
      "rank": "21"
     },
     {
@@ -382,7 +463,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000lrXyA0MlEEo.jpg",
      "mid": "004Uln1G2Aunqw",
      "albummid": "000lrXyA0MlEEo",
-     "vid": "j0026l0ritl",
+     "vid": "",
      "rank": "22"
     },
     {
@@ -399,7 +480,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000iHM083qltkN.jpg",
      "mid": "002Wvw4J1bEUqe",
      "albummid": "000iHM083qltkN",
-     "vid": "t0013t82hr3",
+     "vid": "",
      "rank": "23"
     },
     {
@@ -416,7 +497,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ehzTm0TxXC2.jpg",
      "mid": "001xJbdb2MBaaz",
      "albummid": "002ehzTm0TxXC2",
-     "vid": "a001250pccr",
+     "vid": "",
      "rank": "24"
     },
     {
@@ -433,7 +514,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004QF5kp0jgyba.jpg",
      "mid": "004Hy0mj2EEvtO",
      "albummid": "004QF5kp0jgyba",
-     "vid": "003k0IlZ1sd9Cl",
+     "vid": "",
      "rank": "25"
     },
     {
@@ -450,7 +531,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003y8dsH2wBHlo.jpg",
      "mid": "001Qu4I30eVFYb",
      "albummid": "003y8dsH2wBHlo",
-     "vid": "o0016t2ucce",
+     "vid": "",
      "rank": "26"
     },
     {
@@ -467,7 +548,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000y5gq7449K9I.jpg",
      "mid": "004TXEXY2G2c7C",
      "albummid": "000y5gq7449K9I",
-     "vid": "b0013k1imsl",
+     "vid": "",
      "rank": "27"
     },
     {
@@ -484,7 +565,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003LvjkC05z7SC.jpg",
      "mid": "003kmOWC3Z7mhq",
      "albummid": "003LvjkC05z7SC",
-     "vid": "011J476H0afbIE",
+     "vid": "",
      "rank": "28"
     },
     {
@@ -501,7 +582,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002dOge41xlS8x.jpg",
      "mid": "003IGhQO0JdnuC",
      "albummid": "002dOge41xlS8x",
-     "vid": "i0024jt8coz",
+     "vid": "",
      "rank": "29"
     },
     {
@@ -518,7 +599,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d6m7k0xCbSv.jpg",
      "mid": "001NgljR0RUhy1",
      "albummid": "002d6m7k0xCbSv",
-     "vid": "001qxcET0Dv5cb",
+     "vid": "",
      "rank": "30"
     },
     {
@@ -535,7 +616,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Miknc0ewIW4.jpg",
      "mid": "002nBWui0y5bbM",
      "albummid": "002Miknc0ewIW4",
-     "vid": "014Mv1Mk2oU24s",
+     "vid": "",
      "rank": "31"
     },
     {
@@ -556,7 +637,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000GHr773SppMX.jpg",
      "mid": "002IsYoV4f9a3g",
      "albummid": "000GHr773SppMX",
-     "vid": "0110u2Uj1iPBw8",
+     "vid": "",
      "rank": "32"
     },
     {
@@ -573,7 +654,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Tg41l1v9znv.jpg",
      "mid": "002z7nwi2uVNJn",
      "albummid": "003Tg41l1v9znv",
-     "vid": "u001364v9vi",
+     "vid": "",
      "rank": "33"
     },
     {
@@ -590,7 +671,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000038xSkp1EcVBf.jpg",
      "mid": "004GEXe13HYtsE",
      "albummid": "0038xSkp1EcVBf",
-     "vid": "i00148rzeh7",
+     "vid": "",
      "rank": "34"
     },
     {
@@ -607,7 +688,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004RbL3b0BDIe2.jpg",
      "mid": "003MUDkf30pS5B",
      "albummid": "004RbL3b0BDIe2",
-     "vid": "w0011j2cefa",
+     "vid": "",
      "rank": "35"
     },
     {
@@ -628,7 +709,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Afeki1RlQ0U.jpg",
      "mid": "00100C6W12WCLL",
      "albummid": "003Afeki1RlQ0U",
-     "vid": "014WQP3A3kk7KC",
+     "vid": "",
      "rank": "36"
     },
     {
@@ -645,7 +726,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eQZ1q4g6AsF.jpg",
      "mid": "004DiVWg09UKQx",
      "albummid": "000eQZ1q4g6AsF",
-     "vid": "r0030ogmf2k",
+     "vid": "",
      "rank": "37"
     },
     {
@@ -662,7 +743,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003sMyYb4HZAAz.jpg",
      "mid": "003MASv802hpJ7",
      "albummid": "003sMyYb4HZAAz",
-     "vid": "0145i8DE32fOSU",
+     "vid": "",
      "rank": "38"
     },
     {
@@ -679,7 +760,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000y5gq7449K9I.jpg",
      "mid": "002ASCKm3ROw7t",
      "albummid": "000y5gq7449K9I",
-     "vid": "q002490bez3",
+     "vid": "",
      "rank": "39"
     },
     {
@@ -700,7 +781,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000n0i2n1DRGK9.jpg",
      "mid": "001kbGUi3hwzq5",
      "albummid": "000n0i2n1DRGK9",
-     "vid": "0012K07D4VRNPB",
+     "vid": "",
      "rank": "40"
     },
     {
@@ -721,7 +802,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000035f8nw11cjkf.jpg",
      "mid": "004Gq0xE1YC8xp",
      "albummid": "0035f8nw11cjkf",
-     "vid": "0101RjpK1YbHTg",
+     "vid": "",
      "rank": "41"
     },
     {
@@ -738,7 +819,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Kbn3m2HV9Y3.jpg",
      "mid": "001ufyHx10iWpg",
      "albummid": "004Kbn3m2HV9Y3",
-     "vid": "c00403pcs8l",
+     "vid": "",
      "rank": "42"
     },
     {
@@ -755,7 +836,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ha6C92GRuVE.jpg",
      "mid": "003Ho2cO2RXwUc",
      "albummid": "003ha6C92GRuVE",
-     "vid": "t00112pv099",
+     "vid": "",
      "rank": "43"
     },
     {
@@ -772,7 +853,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002qcJuX3lO3EZ.jpg",
      "mid": "001yS0N33yPm1B",
      "albummid": "002qcJuX3lO3EZ",
-     "vid": "u0010TNv4U6",
+     "vid": "",
      "rank": "44"
     },
     {
@@ -806,7 +887,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003c616O2Zlswm.jpg",
      "mid": "003S1hgM2asCye",
      "albummid": "003c616O2Zlswm",
-     "vid": "v00166itsfm",
+     "vid": "",
      "rank": "46"
     },
     {
@@ -823,7 +904,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002kIED92uw8L5.jpg",
      "mid": "001brxL63DYjSr",
      "albummid": "002kIED92uw8L5",
-     "vid": "001RNVLN4AbkoL",
+     "vid": "",
      "rank": "47"
     },
     {
@@ -840,7 +921,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000K9Zp13TZp5s.jpg",
      "mid": "0013WPvt4fQH2b",
      "albummid": "000K9Zp13TZp5s",
-     "vid": "t0035otrp1j",
+     "vid": "",
      "rank": "48"
     },
     {
@@ -857,7 +938,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Z85XP1c25b7.jpg",
      "mid": "003aAPj81VWrbL",
      "albummid": "004Z85XP1c25b7",
-     "vid": "k0012md5982",
+     "vid": "",
      "rank": "49"
     },
     {
@@ -874,7 +955,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000GDz8k03UOaI.jpg",
      "mid": "001OyHbk2MSIi4",
      "albummid": "000GDz8k03UOaI",
-     "vid": "u00138j4hcs",
+     "vid": "",
      "rank": "50"
     },
     {
@@ -891,7 +972,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002xCeeN4EJ1Ke.jpg",
      "mid": "001Y2S0F1OaM2s",
      "albummid": "002xCeeN4EJ1Ke",
-     "vid": "0019MNR20LUOeh",
+     "vid": "",
      "rank": "51"
     },
     {
@@ -908,7 +989,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000MkMni19ClKG.jpg",
      "mid": "0039MnYb0qxYhV",
      "albummid": "000MkMni19ClKG",
-     "vid": "w0026q7f01a",
+     "vid": "",
      "rank": "52"
     },
     {
@@ -925,7 +1006,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000QgFcm0v8WaF.jpg",
      "mid": "003ouHMP12glVD",
      "albummid": "000QgFcm0v8WaF",
-     "vid": "q0013l5k1zx",
+     "vid": "",
      "rank": "53"
     },
     {
@@ -946,7 +1027,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002apRhZ4Bq99d.jpg",
      "mid": "0001oIjs0YFIf7",
      "albummid": "002apRhZ4Bq99d",
-     "vid": "D0090o0ZJMV",
+     "vid": "",
      "rank": "54"
     },
     {
@@ -963,7 +1044,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001aC9dM35U6KB.jpg",
      "mid": "004aJoYT3ia7al",
      "albummid": "001aC9dM35U6KB",
-     "vid": "d0024ro2pbh",
+     "vid": "",
      "rank": "55"
     },
     {
@@ -980,7 +1061,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001U6x8f2uJhig.jpg",
      "mid": "000Sw6cm1GHNRw",
      "albummid": "001U6x8f2uJhig",
-     "vid": "w0021d3xx9i",
+     "vid": "",
      "rank": "56"
     },
     {
@@ -1001,7 +1082,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000k1ZoI13m3as.jpg",
      "mid": "001n1M454UuqcG",
      "albummid": "000k1ZoI13m3as",
-     "vid": "012oijfz1nj2zC",
+     "vid": "",
      "rank": "57"
     },
     {
@@ -1018,7 +1099,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002FT46H18G1jW.jpg",
      "mid": "003hFxQh276Cv5",
      "albummid": "002FT46H18G1jW",
-     "vid": "q0012ac6bqn",
+     "vid": "",
      "rank": "58"
     },
     {
@@ -1035,7 +1116,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000020blxX0EAvHi.jpg",
      "mid": "002qdLxg2sMxjJ",
      "albummid": "0020blxX0EAvHi",
-     "vid": "011IfOSU17YQwM",
+     "vid": "",
      "rank": "59"
     },
     {
@@ -1052,7 +1133,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001fi1zG0EjU2u.jpg",
      "mid": "000edAg12jLBrN",
      "albummid": "001fi1zG0EjU2u",
-     "vid": "a001738g7ov",
+     "vid": "",
      "rank": "60"
     },
     {
@@ -1069,7 +1150,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001qvyI10urb5z.jpg",
      "mid": "0040SY053uSb7r",
      "albummid": "001qvyI10urb5z",
-     "vid": "000fmv2i0M4sq2",
+     "vid": "",
      "rank": "61"
     },
     {
@@ -1086,7 +1167,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004QG0W52P5GUq.jpg",
      "mid": "001YneOf1NGnlH",
      "albummid": "004QG0W52P5GUq",
-     "vid": "l00350jsqi9",
+     "vid": "",
      "rank": "62"
     },
     {
@@ -1103,7 +1184,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002iWU6B2ZvA8V.jpg",
      "mid": "004OhZs82CZXfA",
      "albummid": "002iWU6B2ZvA8V",
-     "vid": "x0010J6FjeY",
+     "vid": "",
      "rank": "63"
     },
     {
@@ -1120,7 +1201,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000hTTJN3oScZr.jpg",
      "mid": "0031PqYN0sj8K3",
      "albummid": "000hTTJN3oScZr",
-     "vid": "97FciofYu7m",
+     "vid": "",
      "rank": "64"
     },
     {
@@ -1137,7 +1218,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003EHcB24J8t9Z.jpg",
      "mid": "001r8VMR24xJHa",
      "albummid": "003EHcB24J8t9Z",
-     "vid": "o0011gdh97u",
+     "vid": "",
      "rank": "65"
     },
     {
@@ -1154,7 +1235,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mPgSG01LLtu.jpg",
      "mid": "002QhULf16tWw1",
      "albummid": "002mPgSG01LLtu",
-     "vid": "a0041834kji",
+     "vid": "",
      "rank": "66"
     },
     {
@@ -1171,7 +1252,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002UZ9ob4Ecg0S.jpg",
      "mid": "000CbUE00I998M",
      "albummid": "002UZ9ob4Ecg0S",
-     "vid": "q0030jcexku",
+     "vid": "",
      "rank": "67"
     },
     {
@@ -1188,7 +1269,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001gqOnU3DTg2S.jpg",
      "mid": "002CxSLT41D5tD",
      "albummid": "001gqOnU3DTg2S",
-     "vid": "g0011qp6w2g",
+     "vid": "",
      "rank": "68"
     },
     {
@@ -1205,7 +1286,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003E5l1z3wTcza.jpg",
      "mid": "002rGOEH1hlN8o",
      "albummid": "003E5l1z3wTcza",
-     "vid": "013ohhau0QGjIR",
+     "vid": "",
      "rank": "69"
     },
     {
@@ -1222,7 +1303,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Zwh5p4HgecI.jpg",
      "mid": "000NqZLy2lfXjT",
      "albummid": "002Zwh5p4HgecI",
-     "vid": "q0013x75hkk",
+     "vid": "",
      "rank": "70"
     },
     {
@@ -1239,7 +1320,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002YFufr4bXZyI.jpg",
      "mid": "001X0PDf0W4lBq",
      "albummid": "002YFufr4bXZyI",
-     "vid": "b0011lorm6w",
+     "vid": "",
      "rank": "71"
     },
     {
@@ -1256,7 +1337,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002C0kX720gMQi.jpg",
      "mid": "002E8ebM3TFWmA",
      "albummid": "002C0kX720gMQi",
-     "vid": "g0024ntxz9m",
+     "vid": "",
      "rank": "72"
     },
     {
@@ -1273,7 +1354,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ZXlA63dZBCa.jpg",
      "mid": "002FsceO4WxKyF",
      "albummid": "004ZXlA63dZBCa",
-     "vid": "p0022zph5f6",
+     "vid": "",
      "rank": "73"
     },
     {
@@ -1290,7 +1371,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002KSDg90IaScI.jpg",
      "mid": "002mZevo3wHvsc",
      "albummid": "002KSDg90IaScI",
-     "vid": "011JUnwE4YtNo7",
+     "vid": "",
      "rank": "74"
     },
     {
@@ -1307,7 +1388,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000cchEp2CGNEf.jpg",
      "mid": "001KyJTt1kbkfP",
      "albummid": "000cchEp2CGNEf",
-     "vid": "000R9tP73dMqJc",
+     "vid": "",
      "rank": "75"
     },
     {
@@ -1324,7 +1405,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ofGzS3C23Ow.jpg",
      "mid": "0044lCLh0QK3am",
      "albummid": "003ofGzS3C23Ow",
-     "vid": "y0013z5lq8e",
+     "vid": "",
      "rank": "76"
     },
     {
@@ -1341,7 +1422,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001P410a0Iq4K0.jpg",
      "mid": "003upMMS1zgYzc",
      "albummid": "001P410a0Iq4K0",
-     "vid": "z00240zscan",
+     "vid": "",
      "rank": "77"
     },
     {
@@ -1358,7 +1439,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003QIVDT3UB8zG.jpg",
      "mid": "002dw4gv1ZmiGt",
      "albummid": "003QIVDT3UB8zG",
-     "vid": "001V7BSr3yQzUz",
+     "vid": "",
      "rank": "78"
     },
     {
@@ -1375,7 +1456,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001JqgRv0mRHEQ.jpg",
      "mid": "002QOSPX0bEK4f",
      "albummid": "001JqgRv0mRHEQ",
-     "vid": "a0022juje6y",
+     "vid": "",
      "rank": "79"
     },
     {
@@ -1392,7 +1473,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003FO4XF40Ky8L.jpg",
      "mid": "004INdnu0H2fok",
      "albummid": "003FO4XF40Ky8L",
-     "vid": "o0013x460mp",
+     "vid": "",
      "rank": "80"
     },
     {
@@ -1409,7 +1490,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003WBcyJ1siUkh.jpg",
      "mid": "003JOgMV1LeXOC",
      "albummid": "003WBcyJ1siUkh",
-     "vid": "o0041k2q3in",
+     "vid": "",
      "rank": "81"
     },
     {
@@ -1426,7 +1507,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001DEgPu1004bl.jpg",
      "mid": "000LDr7E13dXy1",
      "albummid": "001DEgPu1004bl",
-     "vid": "v0010jcKJsm",
+     "vid": "",
      "rank": "82"
     },
     {
@@ -1443,7 +1524,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001xpUdt2jEjWu.jpg",
      "mid": "000GDzSZ0yAEB9",
      "albummid": "001xpUdt2jEjWu",
-     "vid": "w0017ozas88",
+     "vid": "",
      "rank": "83"
     },
     {
@@ -1460,7 +1541,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000033R2xQ2I0Uyf.jpg",
      "mid": "004AxZur0wQjFR",
      "albummid": "0033R2xQ2I0Uyf",
-     "vid": "d0015z6s2c7",
+     "vid": "",
      "rank": "84"
     },
     {
@@ -1477,7 +1558,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001eyHlv2fu50T.jpg",
      "mid": "000nNzj03CNUIT",
      "albummid": "001eyHlv2fu50T",
-     "vid": "e002595m2u7",
+     "vid": "",
      "rank": "85"
     },
     {
@@ -1494,7 +1575,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004SjWnA1NcK5d.jpg",
      "mid": "000HTbQv2OHqYi",
      "albummid": "004SjWnA1NcK5d",
-     "vid": "u0041vbq2j1",
+     "vid": "",
      "rank": "86"
     },
     {
@@ -1511,7 +1592,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002aeH9k232xCz.jpg",
      "mid": "00471z1Z49DUmW",
      "albummid": "002aeH9k232xCz",
-     "vid": "d0013bs06lj",
+     "vid": "",
      "rank": "87"
     },
     {
@@ -1528,7 +1609,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000017zqT34WuQwa.jpg",
      "mid": "000XeLXA3X8CTH",
      "albummid": "0017zqT34WuQwa",
-     "vid": "l0012mf2nkr",
+     "vid": "",
      "rank": "88"
     },
     {
@@ -1545,7 +1626,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Vj7aX0PixwV.jpg",
      "mid": "002MFDAV3rPFlo",
      "albummid": "001Vj7aX0PixwV",
-     "vid": "9M9HbpvNTCw",
+     "vid": "",
      "rank": "89"
     },
     {
@@ -1562,7 +1643,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003lBCl74Fspmo.jpg",
      "mid": "001hwLQi3sUBnL",
      "albummid": "003lBCl74Fspmo",
-     "vid": "a0024emyoel",
+     "vid": "",
      "rank": "90"
     },
     {
@@ -1579,7 +1660,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004VR1w241uBhB.jpg",
      "mid": "000x2ZyK1FYFht",
      "albummid": "004VR1w241uBhB",
-     "vid": "012FstE51WzBDZ",
+     "vid": "",
      "rank": "91"
     },
     {
@@ -1596,7 +1677,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000ih4iv3HCmno.jpg",
      "mid": "001lmD2a2YZYN3",
      "albummid": "000ih4iv3HCmno",
-     "vid": "z0025jupzb0",
+     "vid": "",
      "rank": "92"
     },
     {
@@ -1613,7 +1694,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000KeV8l1PIjxt.jpg",
      "mid": "0009BoCc0C2KFN",
      "albummid": "000KeV8l1PIjxt",
-     "vid": "Z0090Hi7gLf",
+     "vid": "",
      "rank": "93"
     },
     {
@@ -1630,7 +1711,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003cKIKZ1J4Yyu.jpg",
      "mid": "003jjoM94WLiTf",
      "albummid": "003cKIKZ1J4Yyu",
-     "vid": "z0027n118z6",
+     "vid": "",
      "rank": "94"
     },
     {
@@ -1647,7 +1728,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002PQCmo2azasb.jpg",
      "mid": "002kADrZ01iC2L",
      "albummid": "002PQCmo2azasb",
-     "vid": "h00226mtjpm",
+     "vid": "",
      "rank": "95"
     },
     {
@@ -1664,7 +1745,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001zUnnV4T1qwb.jpg",
      "mid": "002TTnfc13TkgO",
      "albummid": "001zUnnV4T1qwb",
-     "vid": "014NEUqf48wo0U",
+     "vid": "",
      "rank": "96"
     },
     {
@@ -1689,7 +1770,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qiKcT05rSr9.jpg",
      "mid": "004PjZLu3CjaYS",
      "albummid": "000qiKcT05rSr9",
-     "vid": "o0028y55dlq",
+     "vid": "",
      "rank": "97"
     },
     {
@@ -1706,7 +1787,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Ugmj01giuzO.jpg",
      "mid": "003Haf8k2E6fYX",
      "albummid": "001Ugmj01giuzO",
-     "vid": "m0039bdft51",
+     "vid": "",
      "rank": "98"
     },
     {
@@ -1723,7 +1804,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002KSDg90IaScI.jpg",
      "mid": "003uh6Y81FI4Nv",
      "albummid": "002KSDg90IaScI",
-     "vid": "013255pV16D42f",
+     "vid": "",
      "rank": "99"
     },
     {
@@ -1740,7 +1821,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001mTkmb4GJlh4.jpg",
      "mid": "002E3MtF0IAMMY",
      "albummid": "001mTkmb4GJlh4",
-     "vid": "g0022q7z0um",
+     "vid": "",
      "rank": "100"
     },
     {
@@ -1757,7 +1838,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000015NN8K2RJVPv.jpg",
      "mid": "0037sebg23jTFg",
      "albummid": "0015NN8K2RJVPv",
-     "vid": "i002499fi0u",
+     "vid": "",
      "rank": "101"
     },
     {
@@ -1774,7 +1855,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004CSyAN1oc97b.jpg",
      "mid": "001GOlCd2HImcY",
      "albummid": "004CSyAN1oc97b",
-     "vid": "p00330vk69k",
+     "vid": "",
      "rank": "102"
     },
     {
@@ -1791,7 +1872,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000KrDC019mc82.jpg",
      "mid": "001P6YOB0eXLlj",
      "albummid": "000KrDC019mc82",
-     "vid": "0116M9Dr1EIInz",
+     "vid": "",
      "rank": "103"
     },
     {
@@ -1812,7 +1893,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000B8U3p19UV0b.jpg",
      "mid": "002dG09F2B9jlJ",
      "albummid": "000B8U3p19UV0b",
-     "vid": "011sY6rl1fKaTy",
+     "vid": "",
      "rank": "104"
     },
     {
@@ -1829,7 +1910,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001kVKT30DtaCA.jpg",
      "mid": "004Fje0Q19EyEv",
      "albummid": "001kVKT30DtaCA",
-     "vid": "010TZutQ0KWcgG",
+     "vid": "",
      "rank": "105"
     },
     {
@@ -1850,7 +1931,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003h9efn1kvU9L.jpg",
      "mid": "003pwPr04ECwaw",
      "albummid": "003h9efn1kvU9L",
-     "vid": "012Dxs5o0xEe3M",
+     "vid": "",
      "rank": "106"
     },
     {
@@ -1867,7 +1948,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003YQ8lP3NBXKl.jpg",
      "mid": "00184ejM4XouuN",
      "albummid": "003YQ8lP3NBXKl",
-     "vid": "f00236924ut",
+     "vid": "",
      "rank": "107"
     },
     {
@@ -1884,7 +1965,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002g6zv02X7SNi.jpg",
      "mid": "0026G2Lq3Cl7ig",
      "albummid": "002g6zv02X7SNi",
-     "vid": "a0024zpkc3p",
+     "vid": "",
      "rank": "108"
     },
     {
@@ -1905,7 +1986,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000VS0dP1P39Bj.jpg",
      "mid": "000QJ79u0TvRmQ",
      "albummid": "000VS0dP1P39Bj",
-     "vid": "e0031sr2fif",
+     "vid": "",
      "rank": "109"
     },
     {
@@ -1922,7 +2003,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000024bjiL2aocxT.jpg",
      "mid": "001zMQr71F1Qo8",
      "albummid": "0024bjiL2aocxT",
-     "vid": "T0010Rcobut",
+     "vid": "",
      "rank": "110"
     },
     {
@@ -1939,7 +2020,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002tspXk0JB6qZ.jpg",
      "mid": "004YVhTx4b1rFK",
      "albummid": "002tspXk0JB6qZ",
-     "vid": "000f3IXk1ih9WK",
+     "vid": "",
      "rank": "111"
     },
     {
@@ -1960,7 +2041,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003OSjGL1uNVGw.jpg",
      "mid": "0034Ge6Q2b504d",
      "albummid": "003OSjGL1uNVGw",
-     "vid": "k0023j0a86l",
+     "vid": "",
      "rank": "112"
     },
     {
@@ -1977,7 +2058,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tvu0F207cps.jpg",
      "mid": "001OeHvA0NASwT",
      "albummid": "004Tvu0F207cps",
-     "vid": "m001932sz04",
+     "vid": "",
      "rank": "113"
     },
     {
@@ -1994,7 +2075,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000BR3b52Rd506.jpg",
      "mid": "001VHwGU4JxReN",
      "albummid": "000BR3b52Rd506",
-     "vid": "c0090hDXhsC",
+     "vid": "",
      "rank": "114"
     },
     {
@@ -2011,7 +2092,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000049MVh824D7bM.jpg",
      "mid": "001QJyJ32zybEe",
      "albummid": "0049MVh824D7bM",
-     "vid": "b0032xtzvw6",
+     "vid": "",
      "rank": "115"
     },
     {
@@ -2028,7 +2109,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002vlOfM1X5TQ0.jpg",
      "mid": "000qXLmI47rb6L",
      "albummid": "002vlOfM1X5TQ0",
-     "vid": "u002443mood",
+     "vid": "",
      "rank": "116"
     },
     {
@@ -2045,7 +2126,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001qYTzY2oyDyZ.jpg",
      "mid": "000Md1wq0vnwzE",
      "albummid": "001qYTzY2oyDyZ",
-     "vid": "c0025c297rz",
+     "vid": "",
      "rank": "117"
     },
     {
@@ -2062,7 +2143,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002oy2Mp3I8Rgo.jpg",
      "mid": "004K6Ne61a1VA8",
      "albummid": "002oy2Mp3I8Rgo",
-     "vid": "d0025jq894n",
+     "vid": "",
      "rank": "118"
     },
     {
@@ -2079,7 +2160,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002KSDg90IaScI.jpg",
      "mid": "0049M1133ILTOr",
      "albummid": "002KSDg90IaScI",
-     "vid": "011muo9C2UKM2e",
+     "vid": "",
      "rank": "119"
     },
     {
@@ -2096,7 +2177,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000wr4zc1gls3e.jpg",
      "mid": "001NmPTG1fVsUw",
      "albummid": "000wr4zc1gls3e",
-     "vid": "a0030fktk1n",
+     "vid": "",
      "rank": "120"
     },
     {
@@ -2113,7 +2194,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003q2Hji2dzAyI.jpg",
      "mid": "000B0ypt0gL3vR",
      "albummid": "003q2Hji2dzAyI",
-     "vid": "r0023tjlj9h",
+     "vid": "",
      "rank": "121"
     },
     {
@@ -2130,7 +2211,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001gn7g54ZEIKb.jpg",
      "mid": "0011nEwm2XPayS",
      "albummid": "001gn7g54ZEIKb",
-     "vid": "Y0010TG4A64",
+     "vid": "",
      "rank": "122"
     },
     {
@@ -2147,7 +2228,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002lsrMk3W1ORB.jpg",
      "mid": "001aAgOE1RvXKg",
      "albummid": "002lsrMk3W1ORB",
-     "vid": "f0025y8scm2",
+     "vid": "",
      "rank": "123"
     },
     {
@@ -2164,7 +2245,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003DFRzD192KKD.jpg",
      "mid": "001Bbywq2gicae",
      "albummid": "003DFRzD192KKD",
-     "vid": "x00135ao69x",
+     "vid": "",
      "rank": "124"
     },
     {
@@ -2181,7 +2262,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002aRnZM0garaC.jpg",
      "mid": "000T1Ws32MWrUj",
      "albummid": "002aRnZM0garaC",
-     "vid": "l00148m66oj",
+     "vid": "",
      "rank": "125"
     },
     {
@@ -2198,7 +2279,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001LP8hk0a6pOp.jpg",
      "mid": "000sU9jC3bN2dY",
      "albummid": "001LP8hk0a6pOp",
-     "vid": "p0016qr1a8k",
+     "vid": "",
      "rank": "126"
     },
     {
@@ -2215,7 +2296,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Neh8l0uciQZ.jpg",
      "mid": "00128N3r2SYKMF",
      "albummid": "002Neh8l0uciQZ",
-     "vid": "z00134ypgls",
+     "vid": "",
      "rank": "127"
     },
     {
@@ -2232,7 +2313,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Ow85E3pnoqi.jpg",
      "mid": "003xv4w313tZHV",
      "albummid": "003Ow85E3pnoqi",
-     "vid": "m00119xeo83",
+     "vid": "",
      "rank": "128"
     },
     {
@@ -2249,7 +2330,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003PKZMI1Wyx1A.jpg",
      "mid": "000hwIui3xVub9",
      "albummid": "003PKZMI1Wyx1A",
-     "vid": "i0017n1eqc5",
+     "vid": "",
      "rank": "129"
     },
     {
@@ -2266,7 +2347,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004AhJHV3slLjN.jpg",
      "mid": "002FRBul05dgjC",
      "albummid": "004AhJHV3slLjN",
-     "vid": "n0031d236tz",
+     "vid": "",
      "rank": "130"
     },
     {
@@ -2283,7 +2364,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000zebjW3TlPWh.jpg",
      "mid": "001z3G5r2M3KZj",
      "albummid": "000zebjW3TlPWh",
-     "vid": "9YwOrWrLxX7",
+     "vid": "",
      "rank": "131"
     },
     {
@@ -2300,7 +2381,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002PwL9x3TiVdh.jpg",
      "mid": "001GLG5B45uLhI",
      "albummid": "002PwL9x3TiVdh",
-     "vid": "00447F4C1tYWN2",
+     "vid": "",
      "rank": "132"
     },
     {
@@ -2317,7 +2398,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003PKZMI1Wyx1A.jpg",
      "mid": "000DOpDe2GfLaq",
      "albummid": "003PKZMI1Wyx1A",
-     "vid": "k0017duyjn6",
+     "vid": "",
      "rank": "133"
     },
     {
@@ -2334,7 +2415,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004QnEHc3zjC7J.jpg",
      "mid": "004DXFlC0nsTCZ",
      "albummid": "004QnEHc3zjC7J",
-     "vid": "y0027sobcrh",
+     "vid": "",
      "rank": "134"
     },
     {
@@ -2351,7 +2432,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RVJjp1svtyz.jpg",
      "mid": "001ve92b4N7wT1",
      "albummid": "003RVJjp1svtyz",
-     "vid": "004JPDHR1hlsOt",
+     "vid": "",
      "rank": "135"
     },
     {
@@ -2368,7 +2449,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000031ftBk2foLzq.jpg",
      "mid": "003mRf8u26lMMY",
      "albummid": "0031ftBk2foLzq",
-     "vid": "y0017jgfo8g",
+     "vid": "",
      "rank": "136"
     },
     {
@@ -2389,7 +2470,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002apRhZ4Bq99d.jpg",
      "mid": "004gZy7l1GYJ1Q",
      "albummid": "002apRhZ4Bq99d",
-     "vid": "o00198lponx",
+     "vid": "",
      "rank": "137"
     },
     {
@@ -2406,7 +2487,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ZAHJs3IIZN7.jpg",
      "mid": "000a2bMl33mXkU",
      "albummid": "002ZAHJs3IIZN7",
-     "vid": "e003535ulbx",
+     "vid": "",
      "rank": "138"
     },
     {
@@ -2423,7 +2504,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003DFRzD192KKD.jpg",
      "mid": "004Z8Ihr0JIu5s",
      "albummid": "003DFRzD192KKD",
-     "vid": "k0013x8ao6z",
+     "vid": "",
      "rank": "139"
     },
     {
@@ -2440,7 +2521,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001L7UIu3GXVtT.jpg",
      "mid": "003v4UL61IYlTY",
      "albummid": "001L7UIu3GXVtT",
-     "vid": "q0023pztkcy",
+     "vid": "",
      "rank": "140"
     },
     {
@@ -2457,7 +2538,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002eFUFm2XYZ7z.jpg",
      "mid": "002qU5aY3Qu24y",
      "albummid": "002eFUFm2XYZ7z",
-     "vid": "l00131om505",
+     "vid": "",
      "rank": "141"
     },
     {
@@ -2491,7 +2572,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000022ANm11dQfRY.jpg",
      "mid": "004IM0wx49gYJq",
      "albummid": "0022ANm11dQfRY",
-     "vid": "y0019ewl7dv",
+     "vid": "",
      "rank": "143"
     },
     {
@@ -2512,7 +2593,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002TfnxG2yN1na.jpg",
      "mid": "0033qH7G0B1UER",
      "albummid": "002TfnxG2yN1na",
-     "vid": "p0016el6pym",
+     "vid": "",
      "rank": "144"
     },
     {
@@ -2529,7 +2610,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003wP0m32WRVql.jpg",
      "mid": "000rbvem3t8eDE",
      "albummid": "003wP0m32WRVql",
-     "vid": "u00137gtfy9",
+     "vid": "",
      "rank": "145"
     },
     {
@@ -2550,7 +2631,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001rd1S93gcWUF.jpg",
      "mid": "004XJHyS3QhnMs",
      "albummid": "001rd1S93gcWUF",
-     "vid": "004GRMTj20SJgL",
+     "vid": "",
      "rank": "146"
     },
     {
@@ -2567,7 +2648,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000VMnoi2Lgt44.jpg",
      "mid": "001pHzdz29aG1Z",
      "albummid": "000VMnoi2Lgt44",
-     "vid": "v0026xtijlc",
+     "vid": "",
      "rank": "147"
     },
     {
@@ -2584,7 +2665,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000024bjiL2aocxT.jpg",
      "mid": "003KtYhg4frNXC",
      "albummid": "0024bjiL2aocxT",
-     "vid": "a0012fdgwi0",
+     "vid": "",
      "rank": "148"
     },
     {
@@ -2601,7 +2682,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001RIii71KURpF.jpg",
      "mid": "001J4FTi3A2UH8",
      "albummid": "001RIii71KURpF",
-     "vid": "d0031mxs7ty",
+     "vid": "",
      "rank": "149"
     },
     {
@@ -2618,7 +2699,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000038ogD80A3PUH.jpg",
      "mid": "0046n3wy1JGyra",
      "albummid": "0038ogD80A3PUH",
-     "vid": "d0011cypiv5",
+     "vid": "",
      "rank": "150"
     },
     {
@@ -2635,7 +2716,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004KwCHk15xi3o.jpg",
      "mid": "002uVFMa4M7vos",
      "albummid": "004KwCHk15xi3o",
-     "vid": "j0019ilz4ok",
+     "vid": "",
      "rank": "151"
     },
     {
@@ -2652,7 +2733,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Z9cl22TWRYU.jpg",
      "mid": "001S0qKq0Vrdw4",
      "albummid": "002Z9cl22TWRYU",
-     "vid": "c0029gu4cac",
+     "vid": "",
      "rank": "152"
     },
     {
@@ -2673,7 +2754,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001L99pg0s70sp.jpg",
      "mid": "004LZwE13k5hzj",
      "albummid": "001L99pg0s70sp",
-     "vid": "n0036gtr065",
+     "vid": "",
      "rank": "153"
     },
     {
@@ -2690,7 +2771,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Neh8l0uciQZ.jpg",
      "mid": "003aAYrm3GE0Ac",
      "albummid": "002Neh8l0uciQZ",
-     "vid": "l0013kgn1be",
+     "vid": "",
      "rank": "154"
     },
     {
@@ -2707,7 +2788,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001PSxRj3szxIV.jpg",
      "mid": "000bDqin1gYB66",
      "albummid": "001PSxRj3szxIV",
-     "vid": "0140TGWz0fhipL",
+     "vid": "",
      "rank": "155"
     },
     {
@@ -2724,7 +2805,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003yQidc3s7P65.jpg",
      "mid": "0029dqHX0nuawd",
      "albummid": "003yQidc3s7P65",
-     "vid": "t001046cBMP",
+     "vid": "",
      "rank": "156"
     },
     {
@@ -2741,7 +2822,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001L7UIu3GXVtT.jpg",
      "mid": "001uxKNp3a7Qkv",
      "albummid": "001L7UIu3GXVtT",
-     "vid": "a00254ppfbr",
+     "vid": "",
      "rank": "157"
     },
     {
@@ -2758,7 +2839,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000cFPKx3ZGzks.jpg",
      "mid": "002G0sJY2wThyx",
      "albummid": "000cFPKx3ZGzks",
-     "vid": "v00149ipnk5",
+     "vid": "",
      "rank": "158"
     },
     {
@@ -2775,7 +2856,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004BnVzt0HGFcy.jpg",
      "mid": "001qW0XY1BqDiE",
      "albummid": "004BnVzt0HGFcy",
-     "vid": "0120kMX606o7nc",
+     "vid": "",
      "rank": "159"
     },
     {
@@ -2792,7 +2873,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001TuWBG0TOW2P.jpg",
      "mid": "002mN1ff03mQO8",
      "albummid": "001TuWBG0TOW2P",
-     "vid": "m0012jou54d",
+     "vid": "",
      "rank": "160"
     },
     {
@@ -2809,7 +2890,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002AaUF60cnS3w.jpg",
      "mid": "004aupsp1RFXAN",
      "albummid": "002AaUF60cnS3w",
-     "vid": "z001124mnui",
+     "vid": "",
      "rank": "161"
     },
     {
@@ -2826,7 +2907,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004R8LFN08EGAD.jpg",
      "mid": "001cPmPe0sva8s",
      "albummid": "004R8LFN08EGAD",
-     "vid": "z0025ec0eup",
+     "vid": "",
      "rank": "162"
     },
     {
@@ -2843,7 +2924,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004789lA4cH3Kq.jpg",
      "mid": "002ev1QN1mwSYJ",
      "albummid": "004789lA4cH3Kq",
-     "vid": "s0016l9i3g5",
+     "vid": "",
      "rank": "163"
     },
     {
@@ -2860,7 +2941,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003lH16N2uNuxx.jpg",
      "mid": "003elgGQ3c1uQN",
      "albummid": "003lH16N2uNuxx",
-     "vid": "v0022i0ya8f",
+     "vid": "",
      "rank": "164"
     },
     {
@@ -2877,7 +2958,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004fAhFe0fdHYF.jpg",
      "mid": "001hs89m3C5p3g",
      "albummid": "004fAhFe0fdHYF",
-     "vid": "q0020dt2e73",
+     "vid": "",
      "rank": "165"
     },
     {
@@ -2894,7 +2975,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004FKCj71O4Hhz.jpg",
      "mid": "003XT6Ef4H6X66",
      "albummid": "004FKCj71O4Hhz",
-     "vid": "010t3d0l1MfiTM",
+     "vid": "",
      "rank": "166"
     },
     {
@@ -2911,7 +2992,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000anHZA2CuwxK.jpg",
      "mid": "001xXUin4eaeA4",
      "albummid": "000anHZA2CuwxK",
-     "vid": "t0012rmi9as",
+     "vid": "",
      "rank": "167"
     },
     {
@@ -2928,7 +3009,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000pKXff1doeOd.jpg",
      "mid": "000Tx0ZM2xaBhM",
      "albummid": "000pKXff1doeOd",
-     "vid": "e00131jb996",
+     "vid": "",
      "rank": "168"
     },
     {
@@ -2945,7 +3026,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000014Iqfp1PMAbs.jpg",
      "mid": "003N2hzR4511Hh",
      "albummid": "0014Iqfp1PMAbs",
-     "vid": "d0035nuf497",
+     "vid": "",
      "rank": "169"
     },
     {
@@ -2962,7 +3043,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Neh8l0uciQZ.jpg",
      "mid": "003cI52o4daJJL",
      "albummid": "002Neh8l0uciQZ",
-     "vid": "r00127x0yzd",
+     "vid": "",
      "rank": "170"
     },
     {
@@ -2979,7 +3060,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000ftQTW2WwRhv.jpg",
      "mid": "003Gg0kg2QfhvO",
      "albummid": "000ftQTW2WwRhv",
-     "vid": "j0012ka8gs6",
+     "vid": "",
      "rank": "171"
     },
     {
@@ -2996,7 +3077,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002JsVIJ31j7qR.jpg",
      "mid": "0013aGOv4ZNeXI",
      "albummid": "002JsVIJ31j7qR",
-     "vid": "b00161r5nqc",
+     "vid": "",
      "rank": "172"
     },
     {
@@ -3013,7 +3094,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Q1XUj3HBAzw.jpg",
      "mid": "004GK4aP4TGbbG",
      "albummid": "002Q1XUj3HBAzw",
-     "vid": "9zlA4bBvZAC",
+     "vid": "",
      "rank": "173"
     },
     {
@@ -3034,7 +3115,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000a933P3Ipjln.jpg",
      "mid": "0042xeq137FRKW",
      "albummid": "000a933P3Ipjln",
-     "vid": "012sl7zC4KO3y5",
+     "vid": "",
      "rank": "174"
     },
     {
@@ -3051,7 +3132,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002NM31G45FfCa.jpg",
      "mid": "004Vw7pG13AfiQ",
      "albummid": "002NM31G45FfCa",
-     "vid": "013JR3D5259nTK",
+     "vid": "",
      "rank": "175"
     },
     {
@@ -3068,7 +3149,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000040aH1l3ykBRh.jpg",
      "mid": "001zgoLn3UZwoX",
      "albummid": "0040aH1l3ykBRh",
-     "vid": "q0031y4k3pd",
+     "vid": "",
      "rank": "176"
     },
     {
@@ -3085,7 +3166,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001vZDq92ImKof.jpg",
      "mid": "0044Qzv02BfUt3",
      "albummid": "001vZDq92ImKof",
-     "vid": "001940Y81xjvhC",
+     "vid": "",
      "rank": "177"
     },
     {
@@ -3102,7 +3183,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001sH07G2hcExA.jpg",
      "mid": "002pk70j0rkJOE",
      "albummid": "001sH07G2hcExA",
-     "vid": "o0028fec1bj",
+     "vid": "",
      "rank": "178"
     },
     {
@@ -3119,7 +3200,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000036eU2A4VBjo2.jpg",
      "mid": "003KExF60zMMGK",
      "albummid": "0036eU2A4VBjo2",
-     "vid": "o00159fhamy",
+     "vid": "",
      "rank": "179"
     },
     {
@@ -3136,7 +3217,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ZXwUj3RlnVN.jpg",
      "mid": "001vBZtU09AoiB",
      "albummid": "002ZXwUj3RlnVN",
-     "vid": "b0018nuppa9",
+     "vid": "",
      "rank": "180"
     },
     {
@@ -3153,7 +3234,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002gXa161vlDIk.jpg",
      "mid": "001IVHSw06Rmqf",
      "albummid": "002gXa161vlDIk",
-     "vid": "e0025kgonpr",
+     "vid": "",
      "rank": "181"
     },
     {
@@ -3170,7 +3251,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004JCDGM3t28q8.jpg",
      "mid": "000WedNF0iBGy4",
      "albummid": "004JCDGM3t28q8",
-     "vid": "004P9dPD0Syzlv",
+     "vid": "",
      "rank": "182"
     },
     {
@@ -3187,7 +3268,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002sJPxF43pOWq.jpg",
      "mid": "001lOQET30gyAZ",
      "albummid": "002sJPxF43pOWq",
-     "vid": "013teX5K3MUpz6",
+     "vid": "",
      "rank": "183"
     },
     {
@@ -3204,7 +3285,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002fNZDg1LHT3o.jpg",
      "mid": "0029eQ0Z1Cxptl",
      "albummid": "002fNZDg1LHT3o",
-     "vid": "o0031fp31ei",
+     "vid": "",
      "rank": "184"
     },
     {
@@ -3221,7 +3302,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003J6fvc0bVJon.jpg",
      "mid": "0029Zemv0kR1ur",
      "albummid": "003J6fvc0bVJon",
-     "vid": "q0010Lj82uC",
+     "vid": "",
      "rank": "185"
     },
     {
@@ -3238,7 +3319,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ZuQ5z05yCAP.jpg",
      "mid": "000EPEhY2os1I0",
      "albummid": "003ZuQ5z05yCAP",
-     "vid": "0022i2FJ1bu2bc",
+     "vid": "",
      "rank": "186"
     },
     {
@@ -3255,7 +3336,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Oen8n3cKClG.jpg",
      "mid": "001SFw584CAgoJ",
      "albummid": "002Oen8n3cKClG",
-     "vid": "b0021d273i3",
+     "vid": "",
      "rank": "187"
     },
     {
@@ -3272,7 +3353,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000dcZ9I1nzO62.jpg",
      "mid": "001TXSYu1Gwuwv",
      "albummid": "000dcZ9I1nzO62",
-     "vid": "c00200si22o",
+     "vid": "",
      "rank": "188"
     },
     {
@@ -3289,7 +3370,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000TuW8h0AH2n4.jpg",
      "mid": "001IpbDW34m1Gy",
      "albummid": "000TuW8h0AH2n4",
-     "vid": "o0024vn7r9w",
+     "vid": "",
      "rank": "189"
     },
     {
@@ -3306,7 +3387,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002lMPc30c4rOO.jpg",
      "mid": "001fTFGe0LqzdT",
      "albummid": "002lMPc30c4rOO",
-     "vid": "i0034nnbhjk",
+     "vid": "",
      "rank": "190"
     },
     {
@@ -3323,7 +3404,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001WymsL1dE6iR.jpg",
      "mid": "001nsTl40PmvMo",
      "albummid": "001WymsL1dE6iR",
-     "vid": "004Mcqiz3eJNaS",
+     "vid": "",
      "rank": "191"
     },
     {
@@ -3340,7 +3421,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000QgFcm0v8WaF.jpg",
      "mid": "004dADLe4ec8RG",
      "albummid": "000QgFcm0v8WaF",
-     "vid": "f00138jq44x",
+     "vid": "",
      "rank": "192"
     },
     {
@@ -3357,7 +3438,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ofGzS3C23Ow.jpg",
      "mid": "004W7UED0x3pqD",
      "albummid": "003ofGzS3C23Ow",
-     "vid": "9vh5m0TlQDC",
+     "vid": "",
      "rank": "193"
     },
     {
@@ -3374,7 +3455,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003EenCA2q0MWF.jpg",
      "mid": "004MvQot3V0O8P",
      "albummid": "003EenCA2q0MWF",
-     "vid": "p0025rbpwso",
+     "vid": "",
      "rank": "194"
     },
     {
@@ -3391,7 +3472,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000pVkCf3KsUQ9.jpg",
      "mid": "00041h1u3kgquE",
      "albummid": "000pVkCf3KsUQ9",
-     "vid": "s001367ebom",
+     "vid": "",
      "rank": "195"
     },
     {
@@ -3412,7 +3493,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001HUiKw0QsiUb.jpg",
      "mid": "001bdYk41BCfRi",
      "albummid": "001HUiKw0QsiUb",
-     "vid": "r0012ks5hgh",
+     "vid": "",
      "rank": "196"
     },
     {
@@ -3429,7 +3510,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004GOtTa1Uzy0r.jpg",
      "mid": "00476zUy2oLuhh",
      "albummid": "004GOtTa1Uzy0r",
-     "vid": "c0024qqnma3",
+     "vid": "",
      "rank": "197"
     },
     {
@@ -3446,7 +3527,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001fN0ks2oUDvX.jpg",
      "mid": "000EId433wXlQN",
      "albummid": "001fN0ks2oUDvX",
-     "vid": "003n9u4T1UvRmj",
+     "vid": "",
      "rank": "198"
     },
     {
@@ -3463,7 +3544,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RMaRI1iFoYd.jpg",
      "mid": "003OUlho2HcRHC",
      "albummid": "003RMaRI1iFoYd",
-     "vid": "u00222le4ox",
+     "vid": "",
      "rank": "199"
     },
     {
@@ -3480,7 +3561,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000TuW8h0AH2n4.jpg",
      "mid": "001nUzRq0GgCVb",
      "albummid": "000TuW8h0AH2n4",
-     "vid": "t0016apmru5",
+     "vid": "",
      "rank": "200"
     },
     {
@@ -3497,7 +3578,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000000BpmO3Ar3lQ.jpg",
      "mid": "003SmL3y38dUUG",
      "albummid": "0000BpmO3Ar3lQ",
-     "vid": "011L2zpl4bfQQ6",
+     "vid": "",
      "rank": "201"
     },
     {
@@ -3514,7 +3595,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qtLE418Cxjw.jpg",
      "mid": "004JbEq74bfilf",
      "albummid": "000qtLE418Cxjw",
-     "vid": "012ckKxs2s5rYK",
+     "vid": "",
      "rank": "202"
     },
     {
@@ -3531,7 +3612,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002nWY9p1D6vhK.jpg",
      "mid": "002x5Ew61JNM1i",
      "albummid": "002nWY9p1D6vhK",
-     "vid": "011aBFhl2FhaV6",
+     "vid": "",
      "rank": "203"
     },
     {
@@ -3552,7 +3633,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000k1ZoI13m3as.jpg",
      "mid": "000ZtQa03rW5SF",
      "albummid": "000k1ZoI13m3as",
-     "vid": "011DJXWc0XUB3h",
+     "vid": "",
      "rank": "204"
     },
     {
@@ -3569,7 +3650,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000031Bb6E3fWF1g.jpg",
      "mid": "000Q9TGu1YTv1K",
      "albummid": "0031Bb6E3fWF1g",
-     "vid": "0110FhXN1RDFK3",
+     "vid": "",
      "rank": "205"
     },
     {
@@ -3586,7 +3667,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ntzKT4T29ni.jpg",
      "mid": "001pufju24hF6b",
      "albummid": "002ntzKT4T29ni",
-     "vid": "0110UH7N1oXiXG",
+     "vid": "",
      "rank": "206"
     },
     {
@@ -3603,7 +3684,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002t4Hwl0JebAL.jpg",
      "mid": "002U9M4v227uML",
      "albummid": "002t4Hwl0JebAL",
-     "vid": "003gNXtY3tdk6K",
+     "vid": "",
      "rank": "207"
     },
     {
@@ -3620,7 +3701,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002yT1uP2sKcGm.jpg",
      "mid": "002vLHzq2nIta1",
      "albummid": "002yT1uP2sKcGm",
-     "vid": "001sEgqX1j1CUr",
+     "vid": "",
      "rank": "208"
     },
     {
@@ -3637,7 +3718,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "002td4562gtcFZ",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "002vaJyn4XuHBe",
+     "vid": "",
      "rank": "209"
     },
     {
@@ -3654,7 +3735,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001birLI0EgY8L.jpg",
      "mid": "001TMSHz2HiZca",
      "albummid": "001birLI0EgY8L",
-     "vid": "012yyR9n2dMXFu",
+     "vid": "",
      "rank": "210"
     },
     {
@@ -3671,7 +3752,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003nlepk0pzez5.jpg",
      "mid": "001LTnlj05sFXB",
      "albummid": "003nlepk0pzez5",
-     "vid": "013ksSJG4K3P4n",
+     "vid": "",
      "rank": "211"
     },
     {
@@ -3688,7 +3769,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003pu0B54ICdTE.jpg",
      "mid": "000SDkRu3PrbSu",
      "albummid": "003pu0B54ICdTE",
-     "vid": "012rPR3f3w1AsH",
+     "vid": "",
      "rank": "212"
     },
     {
@@ -3705,7 +3786,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003xKBUC4JYnN5.jpg",
      "mid": "003n11nK0hOEJU",
      "albummid": "003xKBUC4JYnN5",
-     "vid": "003JVTX03H4waX",
+     "vid": "",
      "rank": "213"
     },
     {
@@ -3722,7 +3803,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "003HQQuu3J7eZu",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "002oOQ1n0DGxKk",
+     "vid": "",
      "rank": "214"
     },
     {
@@ -3739,7 +3820,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004JBEm91eD8nJ.jpg",
      "mid": "000J9BJ34MbT1g",
      "albummid": "004JBEm91eD8nJ",
-     "vid": "012B59Qo2fYtPR",
+     "vid": "",
      "rank": "215"
     },
     {
@@ -3760,7 +3841,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000pSSQH1pU5NP.jpg",
      "mid": "0044D8Vo4C7pFi",
      "albummid": "000pSSQH1pU5NP",
-     "vid": "014Li22b2wi6T8",
+     "vid": "",
      "rank": "216"
     },
     {
@@ -3777,7 +3858,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "003DJne51hYXiW",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "003LoVDW3B50pP",
+     "vid": "",
      "rank": "217"
     },
     {
@@ -3794,7 +3875,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "002qobgd4NXlJp",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "003XKNCD0Skc8P",
+     "vid": "",
      "rank": "218"
     },
     {
@@ -3811,7 +3892,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000021xDds3h7jKy.jpg",
      "mid": "000mpsW03vlODN",
      "albummid": "0021xDds3h7jKy",
-     "vid": "010ytxAH2606sP",
+     "vid": "",
      "rank": "219"
     },
     {
@@ -3828,7 +3909,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002AmsFZ1lQcEU.jpg",
      "mid": "003dSXdr47WOku",
      "albummid": "002AmsFZ1lQcEU",
-     "vid": "v0043we3a4s",
+     "vid": "",
      "rank": "220"
     },
     {
@@ -3845,7 +3926,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004a9Vyb0gvhQZ.jpg",
      "mid": "001cabiZ2klAvy",
      "albummid": "004a9Vyb0gvhQZ",
-     "vid": "000q7Pmy1yKuSA",
+     "vid": "",
      "rank": "221"
     },
     {
@@ -3862,7 +3943,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004RTI9S3I469a.jpg",
      "mid": "002wBa0Q4PTJQk",
      "albummid": "004RTI9S3I469a",
-     "vid": "013kCnth2xIIKm",
+     "vid": "",
      "rank": "222"
     },
     {
@@ -3896,7 +3977,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000021MINN0iT7ip.jpg",
      "mid": "003hU1Q11Wm6sz",
      "albummid": "0021MINN0iT7ip",
-     "vid": "012Vy4NL2CfmRc",
+     "vid": "",
      "rank": "224"
     },
     {
@@ -3913,7 +3994,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003HAW4f3XsFtP.jpg",
      "mid": "001ZYJjL39H59o",
      "albummid": "003HAW4f3XsFtP",
-     "vid": "012jlGDS3Dyn9h",
+     "vid": "",
      "rank": "225"
     },
     {
@@ -3930,7 +4011,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000008QgzT4273Kv.jpg",
      "mid": "000Bqxsu1a9TzP",
      "albummid": "0008QgzT4273Kv",
-     "vid": "012JP5hC3NnzFf",
+     "vid": "",
      "rank": "226"
     },
     {
@@ -3947,7 +4028,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "0014k9Rj16mZBW",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "001CzyZT1CUT9f",
+     "vid": "",
      "rank": "227"
     },
     {
@@ -3985,7 +4066,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000k1ZoI13m3as.jpg",
      "mid": "003hDvKx0a7eJf",
      "albummid": "000k1ZoI13m3as",
-     "vid": "014ajVYc2Bni7A",
+     "vid": "",
      "rank": "229"
     },
     {
@@ -4002,7 +4083,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001cIbvU4BHIVV.jpg",
      "mid": "001w94Dq1iD4zV",
      "albummid": "001cIbvU4BHIVV",
-     "vid": "010cj3cg26Vkf0",
+     "vid": "",
      "rank": "230"
     },
     {
@@ -4019,7 +4100,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002NKVZk06bL2F.jpg",
      "mid": "001Aa5t60o1sht",
      "albummid": "002NKVZk06bL2F",
-     "vid": "e0016pnhvt3",
+     "vid": "",
      "rank": "231"
     },
     {
@@ -4036,7 +4117,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Kfiu13hSuPE.jpg",
      "mid": "003jvNyt0Zi1z6",
      "albummid": "000Kfiu13hSuPE",
-     "vid": "001WSAKY3YIbua",
+     "vid": "",
      "rank": "232"
     },
     {
@@ -4053,7 +4134,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "001TeUPI0itFkr",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "012Ienj048d5Ee",
+     "vid": "",
      "rank": "233"
     },
     {
@@ -4074,7 +4155,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003oWcn30QZMWc.jpg",
      "mid": "004JqHDe3tfHlv",
      "albummid": "003oWcn30QZMWc",
-     "vid": "002021ta4aFaZ9",
+     "vid": "",
      "rank": "234"
     },
     {
@@ -4091,7 +4172,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002NxiF00T5YRT.jpg",
      "mid": "004N1WI313yVZh",
      "albummid": "002NxiF00T5YRT",
-     "vid": "013CwvWa4Pusnx",
+     "vid": "",
      "rank": "235"
     },
     {
@@ -4108,7 +4189,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000005SKQW1wwDQz.jpg",
      "mid": "002OmVTq3ARRvj",
      "albummid": "0005SKQW1wwDQz",
-     "vid": "004FrDtz0fIFb6",
+     "vid": "",
      "rank": "236"
     },
     {
@@ -4125,7 +4206,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "003N63Pk16TQjj",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "001X1VBN1oduI6",
+     "vid": "",
      "rank": "237"
     },
     {
@@ -4146,7 +4227,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000044l1RZ4EIh0I.jpg",
      "mid": "004EHdod0D6tRO",
      "albummid": "0044l1RZ4EIh0I",
-     "vid": "j001639ehn9",
+     "vid": "",
      "rank": "238"
     },
     {
@@ -4163,7 +4244,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "003Ummg30mTPJ0",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "004RfrZ00XgTZy",
+     "vid": "",
      "rank": "239"
     },
     {
@@ -4180,7 +4261,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eVDt443v1GX.jpg",
      "mid": "002GnZV71OHh49",
      "albummid": "000eVDt443v1GX",
-     "vid": "012namUj1QNkFR",
+     "vid": "",
      "rank": "240"
     },
     {
@@ -4197,7 +4278,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001qdpwP3iiA2u.jpg",
      "mid": "0012z5KR4S246T",
      "albummid": "001qdpwP3iiA2u",
-     "vid": "004Go6y61fJx9x",
+     "vid": "",
      "rank": "241"
     },
     {
@@ -4214,7 +4295,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000xKk2r1Va0du.jpg",
      "mid": "002KEts81ItPPi",
      "albummid": "000xKk2r1Va0du",
-     "vid": "0028o21z39g1ip",
+     "vid": "",
      "rank": "242"
     },
     {
@@ -4231,7 +4312,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Cra4A2QwRUV.jpg",
      "mid": "000JRSeG3VjZFk",
      "albummid": "000Cra4A2QwRUV",
-     "vid": "011U1Aak3Ll9ls",
+     "vid": "",
      "rank": "243"
     },
     {
@@ -4248,7 +4329,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "001ydyDI3RcPLR",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "000j3tVU3aWkHT",
+     "vid": "",
      "rank": "244"
     },
     {
@@ -4265,7 +4346,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "002zHEVn3mduiY",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "012X9XBM2bJhDg",
+     "vid": "",
      "rank": "245"
     },
     {
@@ -4299,7 +4380,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000035TRrM2BQ59r.jpg",
      "mid": "004dvrcZ4HmY70",
      "albummid": "0035TRrM2BQ59r",
-     "vid": "001CZ9q33xpwGI",
+     "vid": "",
      "rank": "247"
     },
     {
@@ -4316,7 +4397,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001In1pS04rvY5.jpg",
      "mid": "001j5Qxi4J50nw",
      "albummid": "001In1pS04rvY5",
-     "vid": "t00253kvh5e",
+     "vid": "",
      "rank": "248"
     },
     {
@@ -4333,7 +4414,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002rNXrr237yQV.jpg",
      "mid": "0018pItO11BDBq",
      "albummid": "002rNXrr237yQV",
-     "vid": "011HRiiI0Q9wy0",
+     "vid": "",
      "rank": "249"
     },
     {
@@ -4350,7 +4431,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004J4JeB3MndvQ.jpg",
      "mid": "000lnwMa1geg5T",
      "albummid": "004J4JeB3MndvQ",
-     "vid": "012Ci6gr10KsYP",
+     "vid": "",
      "rank": "250"
     },
     {
@@ -4367,7 +4448,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004VofbK2JpmBi.jpg",
      "mid": "000dByiI4cFa8s",
      "albummid": "004VofbK2JpmBi",
-     "vid": "012lAhVI3P6zKT",
+     "vid": "",
      "rank": "251"
     },
     {
@@ -4384,7 +4465,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003BuN5J1gZjpr.jpg",
      "mid": "000BTy5F0TocRr",
      "albummid": "003BuN5J1gZjpr",
-     "vid": "010tkfv24GuODf",
+     "vid": "",
      "rank": "252"
     },
     {
@@ -4401,7 +4482,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002W6O1v15gUaa.jpg",
      "mid": "003gbocu2vU01C",
      "albummid": "002W6O1v15gUaa",
-     "vid": "002eoNNB1Z5hO4",
+     "vid": "",
      "rank": "253"
     },
     {
@@ -4422,7 +4503,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001ZfGve0UzWob.jpg",
      "mid": "0041lztN0OikU6",
      "albummid": "001ZfGve0UzWob",
-     "vid": "011t5Sxz2iC6m2",
+     "vid": "",
      "rank": "254"
     },
     {
@@ -4451,7 +4532,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Ka5MV1vr7nu.jpg",
      "mid": "0024NyvU2HLLA7",
      "albummid": "004Ka5MV1vr7nu",
-     "vid": "002noirz2FFIdX",
+     "vid": "",
      "rank": "255"
     },
     {
@@ -4485,7 +4566,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003upyup4e70Vg.jpg",
      "mid": "002DGPkv1koLgR",
      "albummid": "003upyup4e70Vg",
-     "vid": "001TGKNj1j7NLq",
+     "vid": "",
      "rank": "257"
     },
     {
@@ -4506,7 +4587,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001x6Ksn1MG0FZ.jpg",
      "mid": "002eaj3Y15JIOc",
      "albummid": "001x6Ksn1MG0FZ",
-     "vid": "0137CPWp0QgLH7",
+     "vid": "",
      "rank": "258"
     },
     {
@@ -4523,7 +4604,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001RhSBj2sHpSl.jpg",
      "mid": "0047VLml2dccnJ",
      "albummid": "001RhSBj2sHpSl",
-     "vid": "010iDFcw1tRQyR",
+     "vid": "",
      "rank": "259"
     },
     {
@@ -4540,7 +4621,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001kq0FO1xj7mK.jpg",
      "mid": "000zeqxO402Hc7",
      "albummid": "001kq0FO1xj7mK",
-     "vid": "0133S05d0KTUXw",
+     "vid": "",
      "rank": "260"
     },
     {
@@ -4557,7 +4638,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003yUKQ81E3REM.jpg",
      "mid": "002kwJWC3w49Z6",
      "albummid": "003yUKQ81E3REM",
-     "vid": "012RlHt701P6ij",
+     "vid": "",
      "rank": "261"
     },
     {
@@ -4591,7 +4672,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000481cyJ0yVWXm.jpg",
      "mid": "002swe0E0c9wLY",
      "albummid": "00481cyJ0yVWXm",
-     "vid": "011ivNwa3cKZkV",
+     "vid": "",
      "rank": "263"
     },
     {
@@ -4608,7 +4689,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004WYenj0PsprX.jpg",
      "mid": "001M05763LfBFb",
      "albummid": "004WYenj0PsprX",
-     "vid": "014JurlL08yhmu",
+     "vid": "",
      "rank": "264"
     },
     {
@@ -4629,7 +4710,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001SiV7B2CtGMJ.jpg",
      "mid": "002xrmuI452gPG",
      "albummid": "001SiV7B2CtGMJ",
-     "vid": "m0033q9ygcu",
+     "vid": "",
      "rank": "265"
     },
     {
@@ -4646,7 +4727,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Wac3U07ljnY.jpg",
      "mid": "001E2eZO1RAxdW",
      "albummid": "002Wac3U07ljnY",
-     "vid": "010Ch1V92c5lTw",
+     "vid": "",
      "rank": "266"
     },
     {
@@ -4663,7 +4744,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001tlvbX2F0kqO.jpg",
      "mid": "00110Ak40arZvM",
      "albummid": "001tlvbX2F0kqO",
-     "vid": "001Sj9LM4ceMfY",
+     "vid": "",
      "rank": "267"
     },
     {
@@ -4680,7 +4761,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000020wP4J3dlBIf.jpg",
      "mid": "004X30r513dENr",
      "albummid": "0020wP4J3dlBIf",
-     "vid": "r00116kefk5",
+     "vid": "",
      "rank": "268"
     },
     {
@@ -4697,7 +4778,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004T762a0eNIZY.jpg",
      "mid": "002HF9pk0NcBOn",
      "albummid": "004T762a0eNIZY",
-     "vid": "0114DbFP2vVqA0",
+     "vid": "",
      "rank": "269"
     },
     {
@@ -4714,7 +4795,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003VMqSN3tbrJT.jpg",
      "mid": "0004rlSP1FZeTM",
      "albummid": "003VMqSN3tbrJT",
-     "vid": "013b28Qr1QLise",
+     "vid": "",
      "rank": "270"
     },
     {
@@ -4731,7 +4812,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000027KXGL2gMDCr.jpg",
      "mid": "001KDrmY4Y8pNh",
      "albummid": "0027KXGL2gMDCr",
-     "vid": "o0027rjs68s",
+     "vid": "",
      "rank": "271"
     },
     {
@@ -4760,7 +4841,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000k1ZoI13m3as.jpg",
      "mid": "001trRMC2pTqKJ",
      "albummid": "000k1ZoI13m3as",
-     "vid": "012r42NI3mSADj",
+     "vid": "",
      "rank": "272"
     },
     {
@@ -4777,7 +4858,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000BHnQf3EYuvb.jpg",
      "mid": "0000Z0093Ko5Ps",
      "albummid": "000BHnQf3EYuvb",
-     "vid": "n0029jjo1tg",
+     "vid": "",
      "rank": "273"
     },
     {
@@ -4794,7 +4875,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000029TRcY0x4dZl.jpg",
      "mid": "002zmmUP3vbxQD",
      "albummid": "0029TRcY0x4dZl",
-     "vid": "014JO7Rz0g1qeb",
+     "vid": "",
      "rank": "274"
     },
     {
@@ -4828,7 +4909,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000021bpB32750VV.jpg",
      "mid": "002FLYps0kbjJk",
      "albummid": "0021bpB32750VV",
-     "vid": "012MEKFI2psDnP",
+     "vid": "",
      "rank": "276"
     },
     {
@@ -4853,7 +4934,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000035ouFw1zSuxS.jpg",
      "mid": "003fOr4D2yCR2y",
      "albummid": "0035ouFw1zSuxS",
-     "vid": "w0019qz80vz",
+     "vid": "",
      "rank": "277"
     },
     {
@@ -4874,7 +4955,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000005sNRV4fBZVx.jpg",
      "mid": "000T8lpF4KViUS",
      "albummid": "0005sNRV4fBZVx",
-     "vid": "001dBx7p3YxyI8",
+     "vid": "",
      "rank": "278"
     },
     {
@@ -4895,7 +4976,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003gUTJh1TSBGI.jpg",
      "mid": "0014HogL24XLHM",
      "albummid": "003gUTJh1TSBGI",
-     "vid": "014B6rmE2snN76",
+     "vid": "",
      "rank": "279"
     },
     {
@@ -4912,7 +4993,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Fw5J43BcZUL.jpg",
      "mid": "003nFApK3daVDm",
      "albummid": "000Fw5J43BcZUL",
-     "vid": "011fqnXg4dorI3",
+     "vid": "",
      "rank": "280"
     },
     {
@@ -4933,7 +5014,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003gUTJh1TSBGI.jpg",
      "mid": "004GBOm60lKgkg",
      "albummid": "003gUTJh1TSBGI",
-     "vid": "012Vh3PC3MDVBX",
+     "vid": "",
      "rank": "281"
     },
     {
@@ -4950,7 +5031,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003C5V434Vbijq.jpg",
      "mid": "000A1LEv1H0u2D",
      "albummid": "003C5V434Vbijq",
-     "vid": "b0014e7vsdw",
+     "vid": "",
      "rank": "282"
     },
     {
@@ -4967,7 +5048,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Zwh5p4HgecI.jpg",
      "mid": "001dZnuF4USEaf",
      "albummid": "002Zwh5p4HgecI",
-     "vid": "d0013rmq8xo",
+     "vid": "",
      "rank": "283"
     },
     {
@@ -4984,7 +5065,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004G2a4U2XaVjL.jpg",
      "mid": "002vg20z24SqPJ",
      "albummid": "004G2a4U2XaVjL",
-     "vid": "001satTL3TMIVP",
+     "vid": "",
      "rank": "284"
     },
     {
@@ -5001,7 +5082,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000003fkCN25sr2A.jpg",
      "mid": "000Bizq42F3RKi",
      "albummid": "0003fkCN25sr2A",
-     "vid": "g00179rwfyw",
+     "vid": "",
      "rank": "285"
     },
     {
@@ -5018,7 +5099,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004DoQfA0tmG6b.jpg",
      "mid": "004QqfLl2HfbGC",
      "albummid": "004DoQfA0tmG6b",
-     "vid": "004QxBUH04d4gI",
+     "vid": "",
      "rank": "286"
     },
     {
@@ -5035,7 +5116,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CCY2Z1C9kDR.jpg",
      "mid": "0047dMe827z3bd",
      "albummid": "002CCY2Z1C9kDR",
-     "vid": "l0015cu80jd",
+     "vid": "",
      "rank": "287"
     },
     {
@@ -5052,7 +5133,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Uy7Qh0tq1v8.jpg",
      "mid": "000Z0D3p0Gwh97",
      "albummid": "000Uy7Qh0tq1v8",
-     "vid": "000nRbCu327tQ1",
+     "vid": "",
      "rank": "288"
     },
     {
@@ -5073,7 +5154,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Rd5YQ3sNGfQ.jpg",
      "mid": "002XAjd70G6NKT",
      "albummid": "001Rd5YQ3sNGfQ",
-     "vid": "011HrfNM30uqBQ",
+     "vid": "",
      "rank": "289"
     },
     {
@@ -5107,7 +5188,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001qBmgj0KHutV.jpg",
      "mid": "004KVCvB0otPG9",
      "albummid": "001qBmgj0KHutV",
-     "vid": "014DuFhM3Rp1QI",
+     "vid": "",
      "rank": "291"
     },
     {
@@ -5141,7 +5222,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001I4kxU2dxwoF.jpg",
      "mid": "0005VlUq1khEvQ",
      "albummid": "001I4kxU2dxwoF",
-     "vid": "o00340asvdp",
+     "vid": "",
      "rank": "293"
     },
     {
@@ -5162,7 +5243,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "000T47eM3TzoAt",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "003R3oBn1TGsB8",
+     "vid": "",
      "rank": "294"
     },
     {
@@ -5183,7 +5264,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002TrXEh2LTOA1.jpg",
      "mid": "0030O5BI3YiQ3n",
      "albummid": "002TrXEh2LTOA1",
-     "vid": "011zWRL61xBS8h",
+     "vid": "",
      "rank": "295"
     },
     {
@@ -5200,7 +5281,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004bLTeF0z7TQt.jpg",
      "mid": "0019QIqN3k0Rgg",
      "albummid": "004bLTeF0z7TQt",
-     "vid": "g0023k3bvi9",
+     "vid": "",
      "rank": "296"
     },
     {
@@ -5217,7 +5298,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003oMVGo10hSqP.jpg",
      "mid": "003UNDQo3IJbc3",
      "albummid": "003oMVGo10hSqP",
-     "vid": "013xI6Ik3vhTgS",
+     "vid": "",
      "rank": "297"
     },
     {
@@ -5234,7 +5315,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004KRIQr1oCp2A.jpg",
      "mid": "000zD4ew1qBo82",
      "albummid": "004KRIQr1oCp2A",
-     "vid": "f0013jc9p86",
+     "vid": "",
      "rank": "298"
     },
     {
@@ -5292,7 +5373,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003OSeIh0iX1vS.jpg",
      "mid": "0029ZA6u3rZBfb",
      "albummid": "003OSeIh0iX1vS",
-     "vid": "00178Pik44zGu1",
+     "vid": "",
      "rank": "261175"
     },
     {
@@ -5313,7 +5394,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000k1ZoI13m3as.jpg",
      "mid": "001n1M454UuqcG",
      "albummid": "000k1ZoI13m3as",
-     "vid": "012oijfz1nj2zC",
+     "vid": "",
      "rank": "232272"
     },
     {
@@ -5334,7 +5415,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000k1ZoI13m3as.jpg",
      "mid": "000ZtQa03rW5SF",
      "albummid": "000k1ZoI13m3as",
-     "vid": "011DJXWc0XUB3h",
+     "vid": "",
      "rank": "179773"
     },
     {
@@ -5351,7 +5432,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003LvjkC05z7SC.jpg",
      "mid": "003kmOWC3Z7mhq",
      "albummid": "003LvjkC05z7SC",
-     "vid": "011J476H0afbIE",
+     "vid": "",
      "rank": "230386"
     },
     {
@@ -5368,7 +5449,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "003N63Pk16TQjj",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "001X1VBN1oduI6",
+     "vid": "",
      "rank": "111714"
     },
     {
@@ -5389,7 +5470,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000k1ZoI13m3as.jpg",
      "mid": "003hDvKx0a7eJf",
      "albummid": "000k1ZoI13m3as",
-     "vid": "014ajVYc2Bni7A",
+     "vid": "",
      "rank": "100839"
     },
     {
@@ -5406,7 +5487,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002zwPQr2V2niV.jpg",
      "mid": "003Dkr5N2Ue0q4",
      "albummid": "002zwPQr2V2niV",
-     "vid": "m00240pahpk",
+     "vid": "",
      "rank": "99661"
     },
     {
@@ -5423,7 +5504,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003pu0B54ICdTE.jpg",
      "mid": "000SDkRu3PrbSu",
      "albummid": "003pu0B54ICdTE",
-     "vid": "012rPR3f3w1AsH",
+     "vid": "",
      "rank": "124826"
     },
     {
@@ -5461,7 +5542,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003OSjGL1uNVGw.jpg",
      "mid": "0034Ge6Q2b504d",
      "albummid": "003OSjGL1uNVGw",
-     "vid": "k0023j0a86l",
+     "vid": "",
      "rank": "115851"
     },
     {
@@ -5478,7 +5559,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000TuW8h0AH2n4.jpg",
      "mid": "000yg6pd41Ysc5",
      "albummid": "000TuW8h0AH2n4",
-     "vid": "n0016orz0e6",
+     "vid": "",
      "rank": "250060"
     },
     {
@@ -5495,7 +5576,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000013Wr3X1MrCRe.jpg",
      "mid": "000XNcaR17vzPm",
      "albummid": "0013Wr3X1MrCRe",
-     "vid": "v00260mpcch",
+     "vid": "",
      "rank": "77369"
     },
     {
@@ -5512,7 +5593,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002nWY9p1D6vhK.jpg",
      "mid": "002x5Ew61JNM1i",
      "albummid": "002nWY9p1D6vhK",
-     "vid": "011aBFhl2FhaV6",
+     "vid": "",
      "rank": "94884"
     },
     {
@@ -5529,7 +5610,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003E5l1z3wTcza.jpg",
      "mid": "002rGOEH1hlN8o",
      "albummid": "003E5l1z3wTcza",
-     "vid": "013ohhau0QGjIR",
+     "vid": "",
      "rank": "115876"
     },
     {
@@ -5546,7 +5627,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qvZ1R4UtOnL.jpg",
      "mid": "003hr8CN2ECeOm",
      "albummid": "000qvZ1R4UtOnL",
-     "vid": "r00366pbpr7",
+     "vid": "",
      "rank": "82980"
     },
     {
@@ -5563,7 +5644,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003xKBUC4JYnN5.jpg",
      "mid": "003n11nK0hOEJU",
      "albummid": "003xKBUC4JYnN5",
-     "vid": "003JVTX03H4waX",
+     "vid": "",
      "rank": "79542"
     },
     {
@@ -5580,7 +5661,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001birLI0EgY8L.jpg",
      "mid": "001TMSHz2HiZca",
      "albummid": "001birLI0EgY8L",
-     "vid": "012yyR9n2dMXFu",
+     "vid": "",
      "rank": "77963"
     },
     {
@@ -5597,7 +5678,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002NM31G45FfCa.jpg",
      "mid": "004Vw7pG13AfiQ",
      "albummid": "002NM31G45FfCa",
-     "vid": "013JR3D5259nTK",
+     "vid": "",
      "rank": "117886"
     },
     {
@@ -5614,7 +5695,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "003HQQuu3J7eZu",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "002oOQ1n0DGxKk",
+     "vid": "",
      "rank": "70739"
     },
     {
@@ -5648,7 +5729,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "001ydyDI3RcPLR",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "000j3tVU3aWkHT",
+     "vid": "",
      "rank": "69839"
     },
     {
@@ -5665,7 +5746,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003oMVGo10hSqP.jpg",
      "mid": "003UNDQo3IJbc3",
      "albummid": "003oMVGo10hSqP",
-     "vid": "013xI6Ik3vhTgS",
+     "vid": "",
      "rank": "69539"
     },
     {
@@ -5682,7 +5763,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004bLTeF0z7TQt.jpg",
      "mid": "0019QIqN3k0Rgg",
      "albummid": "004bLTeF0z7TQt",
-     "vid": "g0023k3bvi9",
+     "vid": "",
      "rank": "57599"
     },
     {
@@ -5699,7 +5780,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "003DJne51hYXiW",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "003LoVDW3B50pP",
+     "vid": "",
      "rank": "68710"
     },
     {
@@ -5716,7 +5797,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003vyvvf2kbfel.jpg",
      "mid": "002i4FaS2vYdvN",
      "albummid": "003vyvvf2kbfel",
-     "vid": "t00112pv099",
+     "vid": "",
      "rank": "69690"
     },
     {
@@ -5733,7 +5814,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Miknc0ewIW4.jpg",
      "mid": "002nBWui0y5bbM",
      "albummid": "002Miknc0ewIW4",
-     "vid": "014Mv1Mk2oU24s",
+     "vid": "",
      "rank": "156225"
     },
     {
@@ -5750,7 +5831,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "002td4562gtcFZ",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "002vaJyn4XuHBe",
+     "vid": "",
      "rank": "60949"
     },
     {
@@ -5767,7 +5848,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000021bpB32750VV.jpg",
      "mid": "002FLYps0kbjJk",
      "albummid": "0021bpB32750VV",
-     "vid": "012MEKFI2psDnP",
+     "vid": "",
      "rank": "39500"
     },
     {
@@ -5801,7 +5882,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000010lMkS0O2pq5.jpg",
      "mid": "001nWLsE4VJqC9",
      "albummid": "0010lMkS0O2pq5",
-     "vid": "t0041j8vn8e",
+     "vid": "",
      "rank": "57079"
     },
     {
@@ -5822,7 +5903,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000n0i2n1DRGK9.jpg",
      "mid": "001kbGUi3hwzq5",
      "albummid": "000n0i2n1DRGK9",
-     "vid": "0012K07D4VRNPB",
+     "vid": "",
      "rank": "193790"
     },
     {
@@ -5839,7 +5920,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000GmkUs3g1Ojx.jpg",
      "mid": "002UyE8Z3DQ0E4",
      "albummid": "000GmkUs3g1Ojx",
-     "vid": "001WITkr0jvUOP",
+     "vid": "",
      "rank": "51891"
     },
     {
@@ -5856,7 +5937,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "003Ummg30mTPJ0",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "004RfrZ00XgTZy",
+     "vid": "",
      "rank": "51831"
     },
     {
@@ -5873,7 +5954,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "001TeUPI0itFkr",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "012Ienj048d5Ee",
+     "vid": "",
      "rank": "50785"
     },
     {
@@ -5890,7 +5971,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002g6zv02X7SNi.jpg",
      "mid": "003gUMnj3mMwLZ",
      "albummid": "002g6zv02X7SNi",
-     "vid": "w0024takynm",
+     "vid": "",
      "rank": "196375"
     },
     {
@@ -5907,7 +5988,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Zs9lS4NozYK.jpg",
      "mid": "001cMnFQ4dU5KS",
      "albummid": "004Zs9lS4NozYK",
-     "vid": "b0021d273i3",
+     "vid": "",
      "rank": "48519"
     },
     {
@@ -5924,7 +6005,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qvZ1R4UtOnL.jpg",
      "mid": "002s8fuK0oqcHH",
      "albummid": "000qvZ1R4UtOnL",
-     "vid": "D0090ABWg6a",
+     "vid": "",
      "rank": "48269"
     },
     {
@@ -5945,7 +6026,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000k1ZoI13m3as.jpg",
      "mid": "000y87bd1XZCFs",
      "albummid": "000k1ZoI13m3as",
-     "vid": "0139nFbp3qL2cU",
+     "vid": "",
      "rank": "48258"
     },
     {
@@ -5962,7 +6043,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000JHVHl0cySou.jpg",
      "mid": "003wp5Pa05LGFM",
      "albummid": "000JHVHl0cySou",
-     "vid": "0130y5l91MT71v",
+     "vid": "",
      "rank": "47873"
     },
     {
@@ -5991,7 +6072,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000k1ZoI13m3as.jpg",
      "mid": "001trRMC2pTqKJ",
      "albummid": "000k1ZoI13m3as",
-     "vid": "012r42NI3mSADj",
+     "vid": "",
      "rank": "47758"
     },
     {
@@ -6008,7 +6089,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "0014k9Rj16mZBW",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "001CzyZT1CUT9f",
+     "vid": "",
      "rank": "46926"
     },
     {
@@ -6025,7 +6106,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "002zHEVn3mduiY",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "012X9XBM2bJhDg",
+     "vid": "",
      "rank": "46677"
     },
     {
@@ -6042,7 +6123,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ZOIop1doXru.jpg",
      "mid": "003N7EbT2mUdPG",
      "albummid": "004ZOIop1doXru",
-     "vid": "000CwG9W34fBDf",
+     "vid": "",
      "rank": "367008"
     },
     {
@@ -6059,7 +6140,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000whEcw0YEq63.jpg",
      "mid": "001Zy0qt0qGYJu",
      "albummid": "000whEcw0YEq63",
-     "vid": "002kXlVI2S6OZy",
+     "vid": "",
      "rank": "46070"
     },
     {
@@ -6076,7 +6157,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "002qobgd4NXlJp",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "003XKNCD0Skc8P",
+     "vid": "",
      "rank": "45774"
     },
     {
@@ -6093,7 +6174,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Uy7Qh0tq1v8.jpg",
      "mid": "000Z0D3p0Gwh97",
      "albummid": "000Uy7Qh0tq1v8",
-     "vid": "000nRbCu327tQ1",
+     "vid": "",
      "rank": "45064"
     },
     {
@@ -6110,7 +6191,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000040c7aG1vCm7W.jpg",
      "mid": "003gvu3n3oR95Y",
      "albummid": "0040c7aG1vCm7W",
-     "vid": "013i6UZb04kC3y",
+     "vid": "",
      "rank": "38069"
     },
     {
@@ -6127,7 +6208,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000ZAn5B3FmzTF.jpg",
      "mid": "00210NEk2tyOuO",
      "albummid": "000ZAn5B3FmzTF",
-     "vid": "013BpmSP4dY3am",
+     "vid": "",
      "rank": "43811"
     },
     {
@@ -6144,7 +6225,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003bFeMD3sc1Yc.jpg",
      "mid": "000NvQK11bRbBi",
      "albummid": "003bFeMD3sc1Yc",
-     "vid": "0034xTQg0sjhkl",
+     "vid": "",
      "rank": "47481"
     },
     {
@@ -6161,7 +6242,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000020blxX0EAvHi.jpg",
      "mid": "000tyWZD16SFVG",
      "albummid": "0020blxX0EAvHi",
-     "vid": "y0029j7cx91",
+     "vid": "",
      "rank": "79457"
     },
     {
@@ -6178,7 +6259,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Zrk6t0urxvG.jpg",
      "mid": "000NHikR1jV7Zz",
      "albummid": "001Zrk6t0urxvG",
-     "vid": "r003232bnz1",
+     "vid": "",
      "rank": "110529"
     },
     {
@@ -6195,7 +6276,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000wr4zc1gls3e.jpg",
      "mid": "001NmPTG1fVsUw",
      "albummid": "000wr4zc1gls3e",
-     "vid": "a0030fktk1n",
+     "vid": "",
      "rank": "153221"
     },
     {
@@ -6263,7 +6344,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Z4sId156J79.jpg",
      "mid": "001DIsVq3sSjGV",
      "albummid": "004Z4sId156J79",
-     "vid": "p0024wmzi0e",
+     "vid": "",
      "rank": "108793"
     },
     {
@@ -6284,7 +6365,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002tfryO3bbobU.jpg",
      "mid": "0009CrTU0n1mdx",
      "albummid": "002tfryO3bbobU",
-     "vid": "010RhZxf0SQZ2H",
+     "vid": "",
      "rank": "64177"
     },
     {
@@ -6335,7 +6416,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002AmsFZ1lQcEU.jpg",
      "mid": "003dSXdr47WOku",
      "albummid": "002AmsFZ1lQcEU",
-     "vid": "v0043we3a4s",
+     "vid": "",
      "rank": "59411"
     },
     {
@@ -6352,7 +6433,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004AfbeH1xUvTe.jpg",
      "mid": "000vArrl4AAiKB",
      "albummid": "004AfbeH1xUvTe",
-     "vid": "m0024hrfawt",
+     "vid": "",
      "rank": "78784"
     },
     {
@@ -6369,7 +6450,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000P4Dod0GzRlM.jpg",
      "mid": "0023jgxa0Ym5yo",
      "albummid": "000P4Dod0GzRlM",
-     "vid": "r0035thc5pb",
+     "vid": "",
      "rank": "129768"
     },
     {
@@ -6386,7 +6467,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ZAHJs3IIZN7.jpg",
      "mid": "000a2bMl33mXkU",
      "albummid": "002ZAHJs3IIZN7",
-     "vid": "e003535ulbx",
+     "vid": "",
      "rank": "158414"
     },
     {
@@ -6403,7 +6484,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002g6zv02X7SNi.jpg",
      "mid": "001N8e5Q4Gjxda",
      "albummid": "002g6zv02X7SNi",
-     "vid": "c0024gk06gr",
+     "vid": "",
      "rank": "343756"
     },
     {
@@ -6437,7 +6518,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002KSDg90IaScI.jpg",
      "mid": "0049M1133ILTOr",
      "albummid": "002KSDg90IaScI",
-     "vid": "011muo9C2UKM2e",
+     "vid": "",
      "rank": "181345"
     },
     {
@@ -6454,7 +6535,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000071asp12uBIv.jpg",
      "mid": "004Mb5FX0R0qJ3",
      "albummid": "00071asp12uBIv",
-     "vid": "004bzQnV4agkAA",
+     "vid": "",
      "rank": "51360"
     },
     {
@@ -6471,7 +6552,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004SX2My13yjrq.jpg",
      "mid": "001JDpFf3n8gui",
      "albummid": "004SX2My13yjrq",
-     "vid": "o00278ypuxm",
+     "vid": "",
      "rank": "107297"
     },
     {
@@ -6488,7 +6569,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001kq0FO1xj7mK.jpg",
      "mid": "000zeqxO402Hc7",
      "albummid": "001kq0FO1xj7mK",
-     "vid": "0133S05d0KTUXw",
+     "vid": "",
      "rank": "38103"
     },
     {
@@ -6505,7 +6586,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004SjWnA1NcK5d.jpg",
      "mid": "000HTbQv2OHqYi",
      "albummid": "004SjWnA1NcK5d",
-     "vid": "u0041vbq2j1",
+     "vid": "",
      "rank": "197587"
     },
     {
@@ -6522,7 +6603,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000y8XHi0iDE1S.jpg",
      "mid": "004RcCuf2C19SN",
      "albummid": "000y8XHi0iDE1S",
-     "vid": "0108zxsK0MqXjA",
+     "vid": "",
      "rank": "53612"
     },
     {
@@ -6539,7 +6620,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "001WMtmq3kxlmz",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "002u6p330szafU",
+     "vid": "",
      "rank": "35209"
     },
     {
@@ -6556,7 +6637,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000cchEp2CGNEf.jpg",
      "mid": "001KyJTt1kbkfP",
      "albummid": "000cchEp2CGNEf",
-     "vid": "000R9tP73dMqJc",
+     "vid": "",
      "rank": "208036"
     },
     {
@@ -6573,7 +6654,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001WymsL1dE6iR.jpg",
      "mid": "001nsTl40PmvMo",
      "albummid": "001WymsL1dE6iR",
-     "vid": "004Mcqiz3eJNaS",
+     "vid": "",
      "rank": "65922"
     },
     {
@@ -6607,7 +6688,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001qmTEQ0GlXL9.jpg",
      "mid": "00429vYI440uim",
      "albummid": "001qmTEQ0GlXL9",
-     "vid": "010d1MRY06gn4f",
+     "vid": "",
      "rank": "35294"
     },
     {
@@ -6641,7 +6722,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004WdIZJ0fUM0F.jpg",
      "mid": "002Oz4Xb1ZSqWN",
      "albummid": "004WdIZJ0fUM0F",
-     "vid": "013WUT3m1RhEfZ",
+     "vid": "",
      "rank": "46062"
     },
     {
@@ -6658,7 +6739,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001P410a0Iq4K0.jpg",
      "mid": "003upMMS1zgYzc",
      "albummid": "001P410a0Iq4K0",
-     "vid": "z00240zscan",
+     "vid": "",
      "rank": "197730"
     },
     {
@@ -6692,7 +6773,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000007ujpB2dTrlW.jpg",
      "mid": "002YiXmX3PKZHE",
      "albummid": "0007ujpB2dTrlW",
-     "vid": "u0015fv5wtk",
+     "vid": "",
      "rank": "56623"
     },
     {
@@ -6709,7 +6790,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002XntA93GTi9T.jpg",
      "mid": "001Yu4cG3iYYon",
      "albummid": "002XntA93GTi9T",
-     "vid": "o0024gear3g",
+     "vid": "",
      "rank": "96888"
     },
     {
@@ -6743,7 +6824,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004JygF00823xn.jpg",
      "mid": "001t0JrJ1TqQpl",
      "albummid": "004JygF00823xn",
-     "vid": "014ATKRQ4THOoM",
+     "vid": "",
      "rank": "36785"
     },
     {
@@ -6760,7 +6841,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001RhSBj2sHpSl.jpg",
      "mid": "0047VLml2dccnJ",
      "albummid": "001RhSBj2sHpSl",
-     "vid": "010iDFcw1tRQyR",
+     "vid": "",
      "rank": "52460"
     },
     {
@@ -6777,7 +6858,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004DNPTK08Ew0u.jpg",
      "mid": "002kN94l1kDF8w",
      "albummid": "004DNPTK08Ew0u",
-     "vid": "k0026wu2gi0",
+     "vid": "",
      "rank": "111284"
     },
     {
@@ -6794,7 +6875,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AJcVl2JB8DD.jpg",
      "mid": "002qKq0c25SbYq",
      "albummid": "001AJcVl2JB8DD",
-     "vid": "i00123nrj7j",
+     "vid": "",
      "rank": "113241"
     },
     {
@@ -6811,7 +6892,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004KwCHk15xi3o.jpg",
      "mid": "002uVFMa4M7vos",
      "albummid": "004KwCHk15xi3o",
-     "vid": "j0019ilz4ok",
+     "vid": "",
      "rank": "27473"
     },
     {
@@ -6828,7 +6909,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002t4Hwl0JebAL.jpg",
      "mid": "002U9M4v227uML",
      "albummid": "002t4Hwl0JebAL",
-     "vid": "003gNXtY3tdk6K",
+     "vid": "",
      "rank": "61478"
     },
     {
@@ -6845,7 +6926,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000y5gq7449K9I.jpg",
      "mid": "002ASCKm3ROw7t",
      "albummid": "000y5gq7449K9I",
-     "vid": "q002490bez3",
+     "vid": "",
      "rank": "236344"
     },
     {
@@ -6862,7 +6943,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001K65vv1SgkSk.jpg",
      "mid": "0037FflR2Za2vs",
      "albummid": "001K65vv1SgkSk",
-     "vid": "f0012d5efat",
+     "vid": "",
      "rank": "98437"
     },
     {
@@ -6879,7 +6960,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003QIVDT3UB8zG.jpg",
      "mid": "002dw4gv1ZmiGt",
      "albummid": "003QIVDT3UB8zG",
-     "vid": "001V7BSr3yQzUz",
+     "vid": "",
      "rank": "190944"
     },
     {
@@ -6896,7 +6977,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002aaUOS24kcwh.jpg",
      "mid": "0003y8uR1ZZwOI",
      "albummid": "002aaUOS24kcwh",
-     "vid": "n00245z6cet",
+     "vid": "",
      "rank": "109239"
     },
     {
@@ -6913,7 +6994,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ltiMR4RSrgo.jpg",
      "mid": "003TLWoN0gQnP5",
      "albummid": "003ltiMR4RSrgo",
-     "vid": "m00244ktl0u",
+     "vid": "",
      "rank": "110565"
     },
     {
@@ -6930,7 +7011,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003uVIiJ1SQEHm.jpg",
      "mid": "0029B8mN2eOjhw",
      "albummid": "003uVIiJ1SQEHm",
-     "vid": "d0031xd9jf4",
+     "vid": "",
      "rank": "111032"
     },
     {
@@ -6947,7 +7028,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003UYXH30UI0jl.jpg",
      "mid": "0020EsCs3jHwB8",
      "albummid": "003UYXH30UI0jl",
-     "vid": "o00354346se",
+     "vid": "",
      "rank": "54006"
     },
     {
@@ -6964,7 +7045,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "001DFqla2r781T",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "014ebJdY3gfsCW",
+     "vid": "",
      "rank": "30468"
     },
     {
@@ -6981,7 +7062,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000456jjq1V9K2u.jpg",
      "mid": "000dp0Ak3fK34f",
      "albummid": "00456jjq1V9K2u",
-     "vid": "0009QGyP1e426x",
+     "vid": "",
      "rank": "29800"
     },
     {
@@ -6998,7 +7079,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000330ZRA2qpGr5.jpg",
      "mid": "000jXGDn1lSsNS",
      "albummid": "00330ZRA2qpGr5",
-     "vid": "u0016dfm0pu",
+     "vid": "",
      "rank": "42865"
     },
     {
@@ -7015,7 +7096,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002PwL9x3TiVdh.jpg",
      "mid": "001GLG5B45uLhI",
      "albummid": "002PwL9x3TiVdh",
-     "vid": "00447F4C1tYWN2",
+     "vid": "",
      "rank": "73751"
     }
    ]
@@ -7039,7 +7120,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003OSeIh0iX1vS.jpg",
      "mid": "0029ZA6u3rZBfb",
      "albummid": "003OSeIh0iX1vS",
-     "vid": "00178Pik44zGu1",
+     "vid": "",
      "rank": "547360"
     },
     {
@@ -7073,7 +7154,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004SX2My13yjrq.jpg",
      "mid": "001JDpFf3n8gui",
      "albummid": "004SX2My13yjrq",
-     "vid": "o00278ypuxm",
+     "vid": "",
      "rank": "165761"
     },
     {
@@ -7107,7 +7188,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000BHnQf3EYuvb.jpg",
      "mid": "0000Z0093Ko5Ps",
      "albummid": "000BHnQf3EYuvb",
-     "vid": "n0029jjo1tg",
+     "vid": "",
      "rank": "24022"
     },
     {
@@ -7124,7 +7205,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ehzTm0TxXC2.jpg",
      "mid": "001SfGqF32WOh9",
      "albummid": "002ehzTm0TxXC2",
-     "vid": "s0090SKS9C2",
+     "vid": "",
      "rank": "59566"
     },
     {
@@ -7141,7 +7222,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002zwPQr2V2niV.jpg",
      "mid": "003Dkr5N2Ue0q4",
      "albummid": "002zwPQr2V2niV",
-     "vid": "m00240pahpk",
+     "vid": "",
      "rank": "55245"
     },
     {
@@ -7158,7 +7239,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001In1pS04rvY5.jpg",
      "mid": "001j5Qxi4J50nw",
      "albummid": "001In1pS04rvY5",
-     "vid": "t00253kvh5e",
+     "vid": "",
      "rank": "35863"
     },
     {
@@ -7175,7 +7256,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000007ujpB2dTrlW.jpg",
      "mid": "002YiXmX3PKZHE",
      "albummid": "0007ujpB2dTrlW",
-     "vid": "u0015fv5wtk",
+     "vid": "",
      "rank": "72161"
     },
     {
@@ -7192,7 +7273,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qtLE418Cxjw.jpg",
      "mid": "004JbEq74bfilf",
      "albummid": "000qtLE418Cxjw",
-     "vid": "012ckKxs2s5rYK",
+     "vid": "",
      "rank": "37924"
     },
     {
@@ -7209,7 +7290,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000293RzI2AMYKF.jpg",
      "mid": "003Xapfn0xgx39",
      "albummid": "00293RzI2AMYKF",
-     "vid": "p0013p3goly",
+     "vid": "",
      "rank": "43663"
     },
     {
@@ -7226,7 +7307,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000013Wr3X1MrCRe.jpg",
      "mid": "000XNcaR17vzPm",
      "albummid": "0013Wr3X1MrCRe",
-     "vid": "v00260mpcch",
+     "vid": "",
      "rank": "37310"
     },
     {
@@ -7247,7 +7328,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000t9S9F0dXtUA.jpg",
      "mid": "001e29BB2YSY2T",
      "albummid": "000t9S9F0dXtUA",
-     "vid": "002FIi52287KGQ",
+     "vid": "",
      "rank": "104607"
     },
     {
@@ -7264,7 +7345,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004JBEm91eD8nJ.jpg",
      "mid": "000J9BJ34MbT1g",
      "albummid": "004JBEm91eD8nJ",
-     "vid": "012B59Qo2fYtPR",
+     "vid": "",
      "rank": "29946"
     },
     {
@@ -7281,7 +7362,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003MflaM0L7MLv.jpg",
      "mid": "0006h7GK0YgKfn",
      "albummid": "003MflaM0L7MLv",
-     "vid": "e0042x7gq2n",
+     "vid": "",
      "rank": "10987"
     },
     {
@@ -7298,7 +7379,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eQZ1q4g6AsF.jpg",
      "mid": "004Kawte1D4Q97",
      "albummid": "000eQZ1q4g6AsF",
-     "vid": "x0030ucyf4z",
+     "vid": "",
      "rank": "12420"
     },
     {
@@ -7315,7 +7396,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000TuW8h0AH2n4.jpg",
      "mid": "0026W1tX3RjVqe",
      "albummid": "000TuW8h0AH2n4",
-     "vid": "h00257aia5t",
+     "vid": "",
      "rank": "62605"
     },
     {
@@ -7332,7 +7413,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003MflaM0L7MLv.jpg",
      "mid": "0014QN0B1SrgTz",
      "albummid": "003MflaM0L7MLv",
-     "vid": "001ZuzDm1kbPeb",
+     "vid": "",
      "rank": "9731"
     },
     {
@@ -7349,7 +7430,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001sH07G2hcExA.jpg",
      "mid": "002pk70j0rkJOE",
      "albummid": "001sH07G2hcExA",
-     "vid": "o0028fec1bj",
+     "vid": "",
      "rank": "86888"
     },
     {
@@ -7366,7 +7447,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002sJPxF43pOWq.jpg",
      "mid": "001lOQET30gyAZ",
      "albummid": "002sJPxF43pOWq",
-     "vid": "013teX5K3MUpz6",
+     "vid": "",
      "rank": "85108"
     },
     {
@@ -7383,7 +7464,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003MflaM0L7MLv.jpg",
      "mid": "003wW4qA38khR9",
      "albummid": "003MflaM0L7MLv",
-     "vid": "001k7y7i0azNtR",
+     "vid": "",
      "rank": "9551"
     },
     {
@@ -7404,7 +7485,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000pSSQH1pU5NP.jpg",
      "mid": "0044D8Vo4C7pFi",
      "albummid": "000pSSQH1pU5NP",
-     "vid": "014Li22b2wi6T8",
+     "vid": "",
      "rank": "28315"
     },
     {
@@ -7421,7 +7502,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000KLoYA0e1XuA.jpg",
      "mid": "003Sl3JF2IbA7n",
      "albummid": "000KLoYA0e1XuA",
-     "vid": "002PjNWN285YSf",
+     "vid": "",
      "rank": "20499"
     },
     {
@@ -7438,7 +7519,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003xKBUC4JYnN5.jpg",
      "mid": "003n11nK0hOEJU",
      "albummid": "003xKBUC4JYnN5",
-     "vid": "003JVTX03H4waX",
+     "vid": "",
      "rank": "79357"
     },
     {
@@ -7455,7 +7536,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Zwh5p4HgecI.jpg",
      "mid": "001dZnuF4USEaf",
      "albummid": "002Zwh5p4HgecI",
-     "vid": "d0013rmq8xo",
+     "vid": "",
      "rank": "11763"
     },
     {
@@ -7472,7 +7553,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003MflaM0L7MLv.jpg",
      "mid": "002xe2uV2nLP33",
      "albummid": "003MflaM0L7MLv",
-     "vid": "w0042lo0xqh",
+     "vid": "",
      "rank": "8536"
     },
     {
@@ -7489,7 +7570,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000i6WHH4G3pnO.jpg",
      "mid": "003aViTL0Jvf4S",
      "albummid": "000i6WHH4G3pnO",
-     "vid": "r0017n9hcv2",
+     "vid": "",
      "rank": "23028"
     },
     {
@@ -7506,7 +7587,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003MflaM0L7MLv.jpg",
      "mid": "002PJHtN4gAmk6",
      "albummid": "003MflaM0L7MLv",
-     "vid": "001UlPdR3uo54Z",
+     "vid": "",
      "rank": "8319"
     },
     {
@@ -7523,7 +7604,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003C5V434Vbijq.jpg",
      "mid": "000A1LEv1H0u2D",
      "albummid": "003C5V434Vbijq",
-     "vid": "b0014e7vsdw",
+     "vid": "",
      "rank": "25292"
     },
     {
@@ -7540,7 +7621,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000GmkUs3g1Ojx.jpg",
      "mid": "002UyE8Z3DQ0E4",
      "albummid": "000GmkUs3g1Ojx",
-     "vid": "001WITkr0jvUOP",
+     "vid": "",
      "rank": "8531"
     },
     {
@@ -7557,7 +7638,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Uw5qE3Wjlo6.jpg",
      "mid": "002GnkGs2TknvY",
      "albummid": "001Uw5qE3Wjlo6",
-     "vid": "d0011axepxl",
+     "vid": "",
      "rank": "53613"
     },
     {
@@ -7574,7 +7655,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002yT1uP2sKcGm.jpg",
      "mid": "002vLHzq2nIta1",
      "albummid": "002yT1uP2sKcGm",
-     "vid": "001sEgqX1j1CUr",
+     "vid": "",
      "rank": "85357"
     },
     {
@@ -7595,7 +7676,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000hmdQj4JvNqV.jpg",
      "mid": "001aiY054Tr7TL",
      "albummid": "000hmdQj4JvNqV",
-     "vid": "013DiNeD2Eq8ge",
+     "vid": "",
      "rank": "9530"
     },
     {
@@ -7612,7 +7693,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003NJguH3ziVY5.jpg",
      "mid": "002D0bl51BIDDT",
      "albummid": "003NJguH3ziVY5",
-     "vid": "003AB38D3IAC6J",
+     "vid": "",
      "rank": "19428"
     },
     {
@@ -7629,7 +7710,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003OShYZ2EbNNi.jpg",
      "mid": "002cVbdD0kC8pU",
      "albummid": "003OShYZ2EbNNi",
-     "vid": "013hdaJi3Pjacv",
+     "vid": "",
      "rank": "11479"
     },
     {
@@ -7646,7 +7727,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001In1pS04rvY5.jpg",
      "mid": "00224YyZ0xsS1D",
      "albummid": "001In1pS04rvY5",
-     "vid": "c0025w9y4ut",
+     "vid": "",
      "rank": "12797"
     },
     {
@@ -7663,7 +7744,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004HdMIu3BxTYc.jpg",
      "mid": "003f3Wqk2yb5bB",
      "albummid": "004HdMIu3BxTYc",
-     "vid": "000OI4gE4NDydT",
+     "vid": "",
      "rank": "46557"
     },
     {
@@ -7680,7 +7761,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000032KQTV1qkMmW.jpg",
      "mid": "000tCTpj2VdYiw",
      "albummid": "0032KQTV1qkMmW",
-     "vid": "o0023989zjs",
+     "vid": "",
      "rank": "18916"
     },
     {
@@ -7697,7 +7778,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004RTI9S3I469a.jpg",
      "mid": "002wBa0Q4PTJQk",
      "albummid": "004RTI9S3I469a",
-     "vid": "013kCnth2xIIKm",
+     "vid": "",
      "rank": "52921"
     },
     {
@@ -7714,7 +7795,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001PwPDF0qexPG.jpg",
      "mid": "000bAHup2MqZCz",
      "albummid": "001PwPDF0qexPG",
-     "vid": "000OXgj52e1cee",
+     "vid": "",
      "rank": "17338"
     },
     {
@@ -7731,7 +7812,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004KwCHk15xi3o.jpg",
      "mid": "002uVFMa4M7vos",
      "albummid": "004KwCHk15xi3o",
-     "vid": "j0019ilz4ok",
+     "vid": "",
      "rank": "49944"
     },
     {
@@ -7748,7 +7829,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "003DJne51hYXiW",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "003LoVDW3B50pP",
+     "vid": "",
      "rank": "66252"
     },
     {
@@ -7782,7 +7863,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Jh5w84KfBmu.jpg",
      "mid": "0003ysON0L5Kky",
      "albummid": "001Jh5w84KfBmu",
-     "vid": "004TbhRB3MrrT4",
+     "vid": "",
      "rank": "30291"
     },
     {
@@ -7799,7 +7880,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002t4Hwl0JebAL.jpg",
      "mid": "002U9M4v227uML",
      "albummid": "002t4Hwl0JebAL",
-     "vid": "003gNXtY3tdk6K",
+     "vid": "",
      "rank": "58364"
     },
     {
@@ -7816,7 +7897,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ZuQ5z05yCAP.jpg",
      "mid": "001vwznf0JsDVQ",
      "albummid": "003ZuQ5z05yCAP",
-     "vid": "011DMjl21Cbkuv",
+     "vid": "",
      "rank": "44206"
     },
     {
@@ -7837,7 +7918,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000035FWvO0bwXTo.jpg",
      "mid": "004Ih4jN0DhNup",
      "albummid": "0035FWvO0bwXTo",
-     "vid": "c0034uo5gb6",
+     "vid": "",
      "rank": "7605"
     },
     {
@@ -7871,7 +7952,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004bLTeF0z7TQt.jpg",
      "mid": "0019QIqN3k0Rgg",
      "albummid": "004bLTeF0z7TQt",
-     "vid": "g0023k3bvi9",
+     "vid": "",
      "rank": "13796"
     },
     {
@@ -7888,7 +7969,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003T0RQZ03Ss2m.jpg",
      "mid": "001vmuVt2FpRSI",
      "albummid": "003T0RQZ03Ss2m",
-     "vid": "004SqPKs0yQyrU",
+     "vid": "",
      "rank": "20547"
     },
     {
@@ -7905,7 +7986,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003icACO1VQlkk.jpg",
      "mid": "0007zByf1mthUL",
      "albummid": "003icACO1VQlkk",
-     "vid": "003DgvVS0bTDvr",
+     "vid": "",
      "rank": "37969"
     },
     {
@@ -7922,7 +8003,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qvZ1R4UtOnL.jpg",
      "mid": "003hr8CN2ECeOm",
      "albummid": "000qvZ1R4UtOnL",
-     "vid": "r00366pbpr7",
+     "vid": "",
      "rank": "5502"
     },
     {
@@ -7939,7 +8020,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002fRO0N4FftzY.jpg",
      "mid": "003OMDn53KlYMg",
      "albummid": "002fRO0N4FftzY",
-     "vid": "n0022u8c1tr",
+     "vid": "",
      "rank": "22102"
     },
     {
@@ -7973,7 +8054,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000N4KBV289yoY.jpg",
      "mid": "002WTbZm04ZYO9",
      "albummid": "000N4KBV289yoY",
-     "vid": "010jD0aB3T3YTF",
+     "vid": "",
      "rank": "12599"
     },
     {
@@ -7990,7 +8071,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rj5xK4VfpxG.jpg",
      "mid": "004N7kVg3PpPVQ",
      "albummid": "003rj5xK4VfpxG",
-     "vid": "o0013mxoxdm",
+     "vid": "",
      "rank": "55765"
     },
     {
@@ -8007,7 +8088,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CKvPw2w6NBS.jpg",
      "mid": "003N63Pk16TQjj",
      "albummid": "002CKvPw2w6NBS",
-     "vid": "001X1VBN1oduI6",
+     "vid": "",
      "rank": "50751"
     },
     {
@@ -8024,7 +8105,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002PwL9x3TiVdh.jpg",
      "mid": "001GLG5B45uLhI",
      "albummid": "002PwL9x3TiVdh",
-     "vid": "00447F4C1tYWN2",
+     "vid": "",
      "rank": "83805"
     },
     {
@@ -8041,7 +8122,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Tg41l1v9znv.jpg",
      "mid": "002z7nwi2uVNJn",
      "albummid": "003Tg41l1v9znv",
-     "vid": "u001364v9vi",
+     "vid": "",
      "rank": "122634"
     },
     {
@@ -8058,7 +8139,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004KSI683hZM6q.jpg",
      "mid": "003Zip9E3WiRup",
      "albummid": "004KSI683hZM6q",
-     "vid": "A0090AfPdfX",
+     "vid": "",
      "rank": "25902"
     },
     {
@@ -8075,7 +8156,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000zFECL2iqwch.jpg",
      "mid": "002lUqDY0GmcWj",
      "albummid": "000zFECL2iqwch",
-     "vid": "014CgGS52AyMVb",
+     "vid": "",
      "rank": "67550"
     },
     {
@@ -8092,7 +8173,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002aEsPD26FHYD.jpg",
      "mid": "000M61IC1JyhGq",
      "albummid": "002aEsPD26FHYD",
-     "vid": "t00315v297i",
+     "vid": "",
      "rank": "46396"
     },
     {
@@ -8109,7 +8190,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002UZ9ob4Ecg0S.jpg",
      "mid": "001Jk9l42tlKOP",
      "albummid": "002UZ9ob4Ecg0S",
-     "vid": "j0010ZwolB4",
+     "vid": "",
      "rank": "10632"
     },
     {
@@ -8126,7 +8207,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004G2a4U2XaVjL.jpg",
      "mid": "002vg20z24SqPJ",
      "albummid": "004G2a4U2XaVjL",
-     "vid": "001satTL3TMIVP",
+     "vid": "",
      "rank": "43483"
     },
     {
@@ -8143,7 +8224,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Dp4r216cqJL.jpg",
      "mid": "0041rMW52UcUDL",
      "albummid": "001Dp4r216cqJL",
-     "vid": "0045g5QJ4eZYda",
+     "vid": "",
      "rank": "23438"
     },
     {
@@ -8164,7 +8245,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001gqOnU3DTg2S.jpg",
      "mid": "001tzPHJ436zJl",
      "albummid": "001gqOnU3DTg2S",
-     "vid": "i0012qiosr3",
+     "vid": "",
      "rank": "19874"
     },
     {
@@ -8181,7 +8262,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004P9KLM2d61rG.jpg",
      "mid": "00409jg50xsxkG",
      "albummid": "004P9KLM2d61rG",
-     "vid": "t00426a4qhn",
+     "vid": "",
      "rank": "24778"
     },
     {
@@ -8202,7 +8283,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000TFXPO1bLY2u.jpg",
      "mid": "0009cN231s93BH",
      "albummid": "000TFXPO1bLY2u",
-     "vid": "013GoZiS4XxGvQ",
+     "vid": "",
      "rank": "65609"
     },
     {
@@ -8219,7 +8300,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000XbQdE2fEJUo.jpg",
      "mid": "001CaZrw492du8",
      "albummid": "000XbQdE2fEJUo",
-     "vid": "011mPZbJ0K9y2i",
+     "vid": "",
      "rank": "23640"
     },
     {
@@ -8236,7 +8317,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004PY3HK4cv5z4.jpg",
      "mid": "003P5fbH4QkOMT",
      "albummid": "004PY3HK4cv5z4",
-     "vid": "j0016pi847s",
+     "vid": "",
      "rank": "8857"
     },
     {
@@ -8253,7 +8334,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000006MX6s3vAqIJ.jpg",
      "mid": "004Es7852lwUj0",
      "albummid": "0006MX6s3vAqIJ",
-     "vid": "c0011eujcn0",
+     "vid": "",
      "rank": "3158"
     },
     {
@@ -8270,7 +8351,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000y8XHi0iDE1S.jpg",
      "mid": "004RcCuf2C19SN",
      "albummid": "000y8XHi0iDE1S",
-     "vid": "0108zxsK0MqXjA",
+     "vid": "",
      "rank": "15739"
     },
     {
@@ -8291,7 +8372,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000046l5AB1E0FwV.jpg",
      "mid": "0014XqnQ31OzYK",
      "albummid": "0046l5AB1E0FwV",
-     "vid": "g0022jx5u6w",
+     "vid": "",
      "rank": "63691"
     },
     {
@@ -8308,7 +8389,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001g5nbq3kVntc.jpg",
      "mid": "003WCxQ11pN9L0",
      "albummid": "001g5nbq3kVntc",
-     "vid": "014QbdaO4Z2YUZ",
+     "vid": "",
      "rank": "24712"
     },
     {
@@ -8342,7 +8423,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000A1M903iHvyT.jpg",
      "mid": "003RhiFk16EeF7",
      "albummid": "000A1M903iHvyT",
-     "vid": "0123pdu83jTeOK",
+     "vid": "",
      "rank": "33893"
     },
     {
@@ -8359,7 +8440,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000009ERg64Rxwzu.jpg",
      "mid": "001TBn1W4Wg2QM",
      "albummid": "0009ERg64Rxwzu",
-     "vid": "0112vYMn30JDKK",
+     "vid": "",
      "rank": "36853"
     },
     {
@@ -8376,7 +8457,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Dp4r216cqJL.jpg",
      "mid": "001IXEnW4OmqLF",
      "albummid": "001Dp4r216cqJL",
-     "vid": "011H3Q0x1rk6j4",
+     "vid": "",
      "rank": "16833"
     },
     {
@@ -8393,7 +8474,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001YhoWf2XcCS7.jpg",
      "mid": "0035sVym0anwc4",
      "albummid": "001YhoWf2XcCS7",
-     "vid": "r0031vaxwj0",
+     "vid": "",
      "rank": "32889"
     },
     {
@@ -8414,7 +8495,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000049ZfG22UN3Gt.jpg",
      "mid": "00410I1M30FWP4",
      "albummid": "0049ZfG22UN3Gt",
-     "vid": "p0016g50o4z",
+     "vid": "",
      "rank": "27957"
     },
     {
@@ -8435,7 +8516,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002PwL9x3TiVdh.jpg",
      "mid": "001wG84E4bOj3V",
      "albummid": "002PwL9x3TiVdh",
-     "vid": "a0041yarjig",
+     "vid": "",
      "rank": "39750"
     },
     {
@@ -8452,7 +8533,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ot43N2JoZY8.jpg",
      "mid": "001wZTDx1iMKKM",
      "albummid": "003ot43N2JoZY8",
-     "vid": "s0011e4pk7e",
+     "vid": "",
      "rank": "10290"
     },
     {
@@ -8469,7 +8550,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000n68jn3rx2y3.jpg",
      "mid": "002Ujwb00mk6yE",
      "albummid": "000n68jn3rx2y3",
-     "vid": "001htHfn1HPr5z",
+     "vid": "",
      "rank": "18575"
     },
     {
@@ -8486,7 +8567,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000009jF5D1iO3zN.jpg",
      "mid": "002RaRgd0nu4ce",
      "albummid": "0009jF5D1iO3zN",
-     "vid": "t0010xTrmDp",
+     "vid": "",
      "rank": "34278"
     },
     {
@@ -8503,7 +8584,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001yu84F02SXNo.jpg",
      "mid": "003HCE7v0G6Dsz",
      "albummid": "001yu84F02SXNo",
-     "vid": "r0023fawyd1",
+     "vid": "",
      "rank": "20145"
     },
     {
@@ -8524,7 +8605,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000005sNRV4fBZVx.jpg",
      "mid": "000T8lpF4KViUS",
      "albummid": "0005sNRV4fBZVx",
-     "vid": "001dBx7p3YxyI8",
+     "vid": "",
      "rank": "24924"
     },
     {
@@ -8541,7 +8622,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Dp4r216cqJL.jpg",
      "mid": "002ungyc33fb7x",
      "albummid": "001Dp4r216cqJL",
-     "vid": "012WIYiz117xcu",
+     "vid": "",
      "rank": "29338"
     },
     {
@@ -8562,7 +8643,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000ZO9BC1bIV3m.jpg",
      "mid": "0015N5iK4RrulU",
      "albummid": "000ZO9BC1bIV3m",
-     "vid": "010KNDJZ46LSXc",
+     "vid": "",
      "rank": "14344"
     },
     {
@@ -8579,7 +8660,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000011TdfZ2J78KH.jpg",
      "mid": "000Kdn4q23Pw6V",
      "albummid": "0011TdfZ2J78KH",
-     "vid": "9Ys5yzsRgOm",
+     "vid": "",
      "rank": "90829"
     },
     {
@@ -8596,7 +8677,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001kHTTL0Vm88D.jpg",
      "mid": "001Sh6UI3dh9mE",
      "albummid": "001kHTTL0Vm88D",
-     "vid": "M0010aCNIDh",
+     "vid": "",
      "rank": "14678"
     },
     {
@@ -8613,7 +8694,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Arhu52Btq0z.jpg",
      "mid": "001wCV5U01aLTy",
      "albummid": "002Arhu52Btq0z",
-     "vid": "013Aq8s93xZJYn",
+     "vid": "",
      "rank": "82645"
     },
     {
@@ -8630,7 +8711,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000YJZh03mXXzP.jpg",
      "mid": "002h6miC0K3S1u",
      "albummid": "000YJZh03mXXzP",
-     "vid": "m0027z3wuaf",
+     "vid": "",
      "rank": "4395"
     },
     {
@@ -8664,7 +8745,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000MGxCZ0tGsrL.jpg",
      "mid": "000k7Ita2MeJUq",
      "albummid": "000MGxCZ0tGsrL",
-     "vid": "y00412i0197",
+     "vid": "",
      "rank": "18757"
     },
     {
@@ -8681,7 +8762,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000026q4AP1fYpdw.jpg",
      "mid": "003nDbR24UD2pF",
      "albummid": "0026q4AP1fYpdw",
-     "vid": "002ZRfsc1Nkq02",
+     "vid": "",
      "rank": "28140"
     },
     {
@@ -8698,7 +8779,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Dp4r216cqJL.jpg",
      "mid": "003Y82u91ZIDmO",
      "albummid": "001Dp4r216cqJL",
-     "vid": "002lO5zB0My95R",
+     "vid": "",
      "rank": "24182"
     },
     {
@@ -8715,7 +8796,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002fiW9Z0KroM3.jpg",
      "mid": "004AL9Ar0fBVWu",
      "albummid": "002fiW9Z0KroM3",
-     "vid": "p0025xod1pk",
+     "vid": "",
      "rank": "3435"
     },
     {
@@ -8732,7 +8813,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Dp4r216cqJL.jpg",
      "mid": "000Ji0xi2WKRll",
      "albummid": "001Dp4r216cqJL",
-     "vid": "011bLvk80kIzyu",
+     "vid": "",
      "rank": "18498"
     },
     {
@@ -8749,7 +8830,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004VSvF52mQoQp.jpg",
      "mid": "001fsNdn1zuZnA",
      "albummid": "004VSvF52mQoQp",
-     "vid": "W0090PSvwtp",
+     "vid": "",
      "rank": "667091"
     },
     {
@@ -8766,7 +8847,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002PwL9x3TiVdh.jpg",
      "mid": "004HdwK31RxoK4",
      "albummid": "002PwL9x3TiVdh",
-     "vid": "f004207ugo1",
+     "vid": "",
      "rank": "18940"
     }
    ]
@@ -8790,7 +8871,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003OSeIh0iX1vS.jpg",
      "mid": "0029ZA6u3rZBfb",
      "albummid": "003OSeIh0iX1vS",
-     "vid": "00178Pik44zGu1",
+     "vid": "",
      "rank": "1"
     },
     {
@@ -8807,7 +8888,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003CuoS534m1aY.jpg",
      "mid": "002lzYCa14usQ5",
      "albummid": "003CuoS534m1aY",
-     "vid": "000dxv2J4Vgk8e",
+     "vid": "",
      "rank": "2"
     },
     {
@@ -8824,7 +8905,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003LvjkC05z7SC.jpg",
      "mid": "003kmOWC3Z7mhq",
      "albummid": "003LvjkC05z7SC",
-     "vid": "011J476H0afbIE",
+     "vid": "",
      "rank": "3"
     },
     {
@@ -8841,7 +8922,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Kfiu13hSuPE.jpg",
      "mid": "003jvNyt0Zi1z6",
      "albummid": "000Kfiu13hSuPE",
-     "vid": "001WSAKY3YIbua",
+     "vid": "",
      "rank": "4"
     },
     {
@@ -8858,7 +8939,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002NxiF00T5YRT.jpg",
      "mid": "004N1WI313yVZh",
      "albummid": "002NxiF00T5YRT",
-     "vid": "013CwvWa4Pusnx",
+     "vid": "",
      "rank": "5"
     },
     {
@@ -8909,7 +8990,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002nWY9p1D6vhK.jpg",
      "mid": "002x5Ew61JNM1i",
      "albummid": "002nWY9p1D6vhK",
-     "vid": "011aBFhl2FhaV6",
+     "vid": "",
      "rank": "8"
     },
     {
@@ -8926,7 +9007,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001birLI0EgY8L.jpg",
      "mid": "001TMSHz2HiZca",
      "albummid": "001birLI0EgY8L",
-     "vid": "012yyR9n2dMXFu",
+     "vid": "",
      "rank": "9"
     },
     {
@@ -8943,7 +9024,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002yT1uP2sKcGm.jpg",
      "mid": "002vLHzq2nIta1",
      "albummid": "002yT1uP2sKcGm",
-     "vid": "001sEgqX1j1CUr",
+     "vid": "",
      "rank": "10"
     },
     {
@@ -8960,7 +9041,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000005SKQW1wwDQz.jpg",
      "mid": "002OmVTq3ARRvj",
      "albummid": "0005SKQW1wwDQz",
-     "vid": "004FrDtz0fIFb6",
+     "vid": "",
      "rank": "11"
     },
     {
@@ -8977,7 +9058,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qvZ1R4UtOnL.jpg",
      "mid": "003hr8CN2ECeOm",
      "albummid": "000qvZ1R4UtOnL",
-     "vid": "r00366pbpr7",
+     "vid": "",
      "rank": "12"
     },
     {
@@ -8994,7 +9075,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000GmkUs3g1Ojx.jpg",
      "mid": "002UyE8Z3DQ0E4",
      "albummid": "000GmkUs3g1Ojx",
-     "vid": "001WITkr0jvUOP",
+     "vid": "",
      "rank": "13"
     },
     {
@@ -9011,7 +9092,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002t4Hwl0JebAL.jpg",
      "mid": "002U9M4v227uML",
      "albummid": "002t4Hwl0JebAL",
-     "vid": "003gNXtY3tdk6K",
+     "vid": "",
      "rank": "14"
     },
     {
@@ -9028,7 +9109,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003xKBUC4JYnN5.jpg",
      "mid": "003n11nK0hOEJU",
      "albummid": "003xKBUC4JYnN5",
-     "vid": "003JVTX03H4waX",
+     "vid": "",
      "rank": "15"
     },
     {
@@ -9045,7 +9126,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000481cyJ0yVWXm.jpg",
      "mid": "002swe0E0c9wLY",
      "albummid": "00481cyJ0yVWXm",
-     "vid": "011ivNwa3cKZkV",
+     "vid": "",
      "rank": "16"
     },
     {
@@ -9062,7 +9143,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001cIbvU4BHIVV.jpg",
      "mid": "001w94Dq1iD4zV",
      "albummid": "001cIbvU4BHIVV",
-     "vid": "010cj3cg26Vkf0",
+     "vid": "",
      "rank": "17"
     },
     {
@@ -9079,7 +9160,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Zs9lS4NozYK.jpg",
      "mid": "001cMnFQ4dU5KS",
      "albummid": "004Zs9lS4NozYK",
-     "vid": "b0021d273i3",
+     "vid": "",
      "rank": "18"
     },
     {
@@ -9096,7 +9177,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002W6O1v15gUaa.jpg",
      "mid": "003gbocu2vU01C",
      "albummid": "002W6O1v15gUaa",
-     "vid": "002eoNNB1Z5hO4",
+     "vid": "",
      "rank": "19"
     },
     {
@@ -9113,7 +9194,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "001TeUPI0itFkr",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "012Ienj048d5Ee",
+     "vid": "",
      "rank": "20"
     },
     {
@@ -9130,7 +9211,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "003Ummg30mTPJ0",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "004RfrZ00XgTZy",
+     "vid": "",
      "rank": "21"
     },
     {
@@ -9151,7 +9232,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001dHUST1Nfvsd.jpg",
      "mid": "002S33vz1t3MBz",
      "albummid": "001dHUST1Nfvsd",
-     "vid": "000Jc6NZ3WZZrB",
+     "vid": "",
      "rank": "22"
     },
     {
@@ -9168,7 +9249,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qtLE418Cxjw.jpg",
      "mid": "004JbEq74bfilf",
      "albummid": "000qtLE418Cxjw",
-     "vid": "012ckKxs2s5rYK",
+     "vid": "",
      "rank": "23"
     },
     {
@@ -9185,7 +9266,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "002zHEVn3mduiY",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "012X9XBM2bJhDg",
+     "vid": "",
      "rank": "24"
     },
     {
@@ -9202,7 +9283,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001kq0FO1xj7mK.jpg",
      "mid": "000zeqxO402Hc7",
      "albummid": "001kq0FO1xj7mK",
-     "vid": "0133S05d0KTUXw",
+     "vid": "",
      "rank": "25"
     },
     {
@@ -9219,7 +9300,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004a9Vyb0gvhQZ.jpg",
      "mid": "001cabiZ2klAvy",
      "albummid": "004a9Vyb0gvhQZ",
-     "vid": "000q7Pmy1yKuSA",
+     "vid": "",
      "rank": "26"
     },
     {
@@ -9236,7 +9317,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003oMVGo10hSqP.jpg",
      "mid": "003UNDQo3IJbc3",
      "albummid": "003oMVGo10hSqP",
-     "vid": "013xI6Ik3vhTgS",
+     "vid": "",
      "rank": "27"
     },
     {
@@ -9253,7 +9334,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Uy7Qh0tq1v8.jpg",
      "mid": "000Z0D3p0Gwh97",
      "albummid": "000Uy7Qh0tq1v8",
-     "vid": "000nRbCu327tQ1",
+     "vid": "",
      "rank": "28"
     },
     {
@@ -9270,7 +9351,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000021xDds3h7jKy.jpg",
      "mid": "000mpsW03vlODN",
      "albummid": "0021xDds3h7jKy",
-     "vid": "010ytxAH2606sP",
+     "vid": "",
      "rank": "29"
     },
     {
@@ -9287,7 +9368,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000whEcw0YEq63.jpg",
      "mid": "001Zy0qt0qGYJu",
      "albummid": "000whEcw0YEq63",
-     "vid": "002kXlVI2S6OZy",
+     "vid": "",
      "rank": "30"
     },
     {
@@ -9304,7 +9385,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000JHVHl0cySou.jpg",
      "mid": "003wp5Pa05LGFM",
      "albummid": "000JHVHl0cySou",
-     "vid": "0130y5l91MT71v",
+     "vid": "",
      "rank": "31"
     },
     {
@@ -9321,7 +9402,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000029TRcY0x4dZl.jpg",
      "mid": "002zmmUP3vbxQD",
      "albummid": "0029TRcY0x4dZl",
-     "vid": "014JO7Rz0g1qeb",
+     "vid": "",
      "rank": "32"
     },
     {
@@ -9338,7 +9419,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000ZAn5B3FmzTF.jpg",
      "mid": "00210NEk2tyOuO",
      "albummid": "000ZAn5B3FmzTF",
-     "vid": "013BpmSP4dY3am",
+     "vid": "",
      "rank": "33"
     },
     {
@@ -9355,7 +9436,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qvZ1R4UtOnL.jpg",
      "mid": "002s8fuK0oqcHH",
      "albummid": "000qvZ1R4UtOnL",
-     "vid": "D0090ABWg6a",
+     "vid": "",
      "rank": "34"
     },
     {
@@ -9372,7 +9453,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CLu2k0nyaaJ.jpg",
      "mid": "002voOVV40Sx7M",
      "albummid": "002CLu2k0nyaaJ",
-     "vid": "013nW2zw1m8N5X",
+     "vid": "",
      "rank": "35"
     },
     {
@@ -9389,7 +9470,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004WpnM107C110.jpg",
      "mid": "000d6yV90SauhZ",
      "albummid": "004WpnM107C110",
-     "vid": "002hRiqw2kJF8K",
+     "vid": "",
      "rank": "36"
     },
     {
@@ -9406,7 +9487,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004YFaY54e7Nhu.jpg",
      "mid": "002FSknq017m5l",
      "albummid": "004YFaY54e7Nhu",
-     "vid": "000qoICn3gwG3U",
+     "vid": "",
      "rank": "37"
     },
     {
@@ -9440,7 +9521,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RP4133ffTlq.jpg",
      "mid": "000WPOQX1Gc8L1",
      "albummid": "003RP4133ffTlq",
-     "vid": "0133noSl3aUeKq",
+     "vid": "",
      "rank": "39"
     },
     {
@@ -9465,7 +9546,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003CuoS534m1aY.jpg",
      "mid": "002RsKKv2Rd7Ih",
      "albummid": "003CuoS534m1aY",
-     "vid": "001v38YS1NJRdh",
+     "vid": "",
      "rank": "40"
     },
     {
@@ -9533,7 +9614,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004JusyO4LS697.jpg",
      "mid": "0021JGLK3jIdk3",
      "albummid": "004JusyO4LS697",
-     "vid": "012IRePL27dDbs",
+     "vid": "",
      "rank": "44"
     },
     {
@@ -9550,7 +9631,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RtsOK2RM7NW.jpg",
      "mid": "004OkWaK0fbwj9",
      "albummid": "003RtsOK2RM7NW",
-     "vid": "0015STgS4aXjqZ",
+     "vid": "",
      "rank": "45"
     },
     {
@@ -9588,7 +9669,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000cQOlk4ddA7w.jpg",
      "mid": "002R4Ah30dPiUR",
      "albummid": "000cQOlk4ddA7w",
-     "vid": "011ndn063u6YBg",
+     "vid": "",
      "rank": "47"
     },
     {
@@ -9643,7 +9724,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004fp5Mo1iQTzW.jpg",
      "mid": "002uoh7A3NVn3P",
      "albummid": "004fp5Mo1iQTzW",
-     "vid": "003jjNxd2or2dr",
+     "vid": "",
      "rank": "50"
     },
     {
@@ -9660,7 +9741,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004G2a4U2XaVjL.jpg",
      "mid": "002vg20z24SqPJ",
      "albummid": "004G2a4U2XaVjL",
-     "vid": "001satTL3TMIVP",
+     "vid": "",
      "rank": "51"
     },
     {
@@ -9677,7 +9758,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "001DFqla2r781T",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "014ebJdY3gfsCW",
+     "vid": "",
      "rank": "52"
     },
     {
@@ -9727,7 +9808,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001UcHvY1tGq6m.jpg",
      "mid": "004EnSJi3ZGafj",
      "albummid": "001UcHvY1tGq6m",
-     "vid": "0122sfmG0e2J8I",
+     "vid": "",
      "rank": "54"
     },
     {
@@ -9761,7 +9842,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000lE3oe0WN6ri.jpg",
      "mid": "001Ub52A2jzEif",
      "albummid": "000lE3oe0WN6ri",
-     "vid": "013exuQr2SCDZ4",
+     "vid": "",
      "rank": "56"
     },
     {
@@ -9795,7 +9876,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003q6iLF4TtCvh.jpg",
      "mid": "001MK0xY1kle76",
      "albummid": "003q6iLF4TtCvh",
-     "vid": "011WlvZc2Yqi1L",
+     "vid": "",
      "rank": "58"
     },
     {
@@ -9829,7 +9910,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001B4A2O2EB8Rr.jpg",
      "mid": "000PfRyA1SWQRJ",
      "albummid": "001B4A2O2EB8Rr",
-     "vid": "001dz1Ln31QKpg",
+     "vid": "",
      "rank": "60"
     },
     {
@@ -9846,7 +9927,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004JBEm91eD8nJ.jpg",
      "mid": "000J9BJ34MbT1g",
      "albummid": "004JBEm91eD8nJ",
-     "vid": "012B59Qo2fYtPR",
+     "vid": "",
      "rank": "61"
     },
     {
@@ -9863,7 +9944,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ntzKT4T29ni.jpg",
      "mid": "001pufju24hF6b",
      "albummid": "002ntzKT4T29ni",
-     "vid": "0110UH7N1oXiXG",
+     "vid": "",
      "rank": "62"
     },
     {
@@ -9918,7 +9999,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000456jjq1V9K2u.jpg",
      "mid": "000dp0Ak3fK34f",
      "albummid": "00456jjq1V9K2u",
-     "vid": "0009QGyP1e426x",
+     "vid": "",
      "rank": "65"
     },
     {
@@ -9939,7 +10020,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000010C4MI34LtRQ.jpg",
      "mid": "004LqieL1pCCl8",
      "albummid": "0010C4MI34LtRQ",
-     "vid": "001YKXHD1IvEw4",
+     "vid": "",
      "rank": "66"
     },
     {
@@ -9977,7 +10058,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000000BpmO3Ar3lQ.jpg",
      "mid": "003SmL3y38dUUG",
      "albummid": "0000BpmO3Ar3lQ",
-     "vid": "011L2zpl4bfQQ6",
+     "vid": "",
      "rank": "68"
     },
     {
@@ -10015,7 +10096,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003xrwEI4FLigj.jpg",
      "mid": "003ZAoc40veysv",
      "albummid": "003xrwEI4FLigj",
-     "vid": "0036ikS22gMAoC",
+     "vid": "",
      "rank": "70"
     },
     {
@@ -10049,7 +10130,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qvZ1R4UtOnL.jpg",
      "mid": "003QSgxu381zK3",
      "albummid": "000qvZ1R4UtOnL",
-     "vid": "i00115pe1lc",
+     "vid": "",
      "rank": "72"
     },
     {
@@ -10083,7 +10164,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "002ERsle1CuL7U",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "013mtHzp3faZGY",
+     "vid": "",
      "rank": "74"
     },
     {
@@ -10134,7 +10215,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RmXnZ3kan44.jpg",
      "mid": "001lVP1700Fxgw",
      "albummid": "003RmXnZ3kan44",
-     "vid": "013jwHqq2ABHhD",
+     "vid": "",
      "rank": "77"
     },
     {
@@ -10151,7 +10232,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002rNXrr237yQV.jpg",
      "mid": "0018pItO11BDBq",
      "albummid": "002rNXrr237yQV",
-     "vid": "011HRiiI0Q9wy0",
+     "vid": "",
      "rank": "78"
     },
     {
@@ -10202,7 +10283,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000026q4AP1fYpdw.jpg",
      "mid": "003nDbR24UD2pF",
      "albummid": "0026q4AP1fYpdw",
-     "vid": "002ZRfsc1Nkq02",
+     "vid": "",
      "rank": "81"
     },
     {
@@ -10219,7 +10300,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001pOA9o4QWv5R.jpg",
      "mid": "001fSRme3DRTAD",
      "albummid": "001pOA9o4QWv5R",
-     "vid": "014Jk7e33dNyYj",
+     "vid": "",
      "rank": "82"
     },
     {
@@ -10240,7 +10321,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000005sNRV4fBZVx.jpg",
      "mid": "000T8lpF4KViUS",
      "albummid": "0005sNRV4fBZVx",
-     "vid": "001dBx7p3YxyI8",
+     "vid": "",
      "rank": "83"
     },
     {
@@ -10257,7 +10338,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004EpkDz1iFlDh.jpg",
      "mid": "004RJb6V30BL8X",
      "albummid": "004EpkDz1iFlDh",
-     "vid": "013xvrS63Nv3CN",
+     "vid": "",
      "rank": "84"
     },
     {
@@ -10274,7 +10355,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003MFpi01yA93x.jpg",
      "mid": "000lCgjo0f7itJ",
      "albummid": "003MFpi01yA93x",
-     "vid": "014IAlWU1nUGJx",
+     "vid": "",
      "rank": "85"
     },
     {
@@ -10325,7 +10406,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
      "mid": "0026kWOp0Hlrai",
      "albummid": "004Tgnoy3Cpk9s",
-     "vid": "013qYLT03QI2Ka",
+     "vid": "",
      "rank": "88"
     },
     {
@@ -10376,7 +10457,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000031Bb6E3fWF1g.jpg",
      "mid": "000Q9TGu1YTv1K",
      "albummid": "0031Bb6E3fWF1g",
-     "vid": "0110FhXN1RDFK3",
+     "vid": "",
      "rank": "91"
     },
     {
@@ -10393,7 +10474,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001QD9sK23Tc6I.jpg",
      "mid": "004Yn11z14DkIe",
      "albummid": "001QD9sK23Tc6I",
-     "vid": "002Xp7xU3dOuoI",
+     "vid": "",
      "rank": "92"
     },
     {
@@ -10410,7 +10491,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000u4htf1ItDVN.jpg",
      "mid": "002kSDNv4XcHiS",
      "albummid": "000u4htf1ItDVN",
-     "vid": "014LRjQY3sXNS9",
+     "vid": "",
      "rank": "93"
     },
     {
@@ -10427,7 +10508,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001lRNjQ2FigjU.jpg",
      "mid": "004ESGwq3p6XOU",
      "albummid": "001lRNjQ2FigjU",
-     "vid": "011Djvz00tUeIK",
+     "vid": "",
      "rank": "94"
     },
     {
@@ -10444,7 +10525,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003T2sb416X44y.jpg",
      "mid": "000xdr8F2JCKfM",
      "albummid": "003T2sb416X44y",
-     "vid": "010T1Fdd24qoeK",
+     "vid": "",
      "rank": "95"
     },
     {
@@ -10573,7 +10654,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003CuoS534m1aY.jpg",
      "mid": "002lzYCa14usQ5",
      "albummid": "003CuoS534m1aY",
-     "vid": "000dxv2J4Vgk8e",
+     "vid": "",
      "rank": "1"
     },
     {
@@ -10590,7 +10671,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Kif0B2u2QRH.jpg",
      "mid": "001qUfXo1fFJGj",
      "albummid": "004Kif0B2u2QRH",
-     "vid": "0106r5sx3YOKXW",
+     "vid": "",
      "rank": "2"
     },
     {
@@ -10607,7 +10688,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004WCt1P3yTFxM.jpg",
      "mid": "004HiAfk1CFJWO",
      "albummid": "004WCt1P3yTFxM",
-     "vid": "013Jsbmt3sGMDJ",
+     "vid": "",
      "rank": "3"
     },
     {
@@ -10624,7 +10705,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001fBGyH116OAp.jpg",
      "mid": "004K2Nqy2MWaGj",
      "albummid": "001fBGyH116OAp",
-     "vid": "012qReOL3QUVjm",
+     "vid": "",
      "rank": "4"
     },
     {
@@ -10641,7 +10722,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004CIzKW1AkXXO.jpg",
      "mid": "0035LYJP1pexBE",
      "albummid": "004CIzKW1AkXXO",
-     "vid": "012yQsby4Cq5Nd",
+     "vid": "",
      "rank": "5"
     },
     {
@@ -10658,7 +10739,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003yUKQ81E3REM.jpg",
      "mid": "002kwJWC3w49Z6",
      "albummid": "003yUKQ81E3REM",
-     "vid": "012RlHt701P6ij",
+     "vid": "",
      "rank": "6"
     },
     {
@@ -10675,7 +10756,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002rNXrr237yQV.jpg",
      "mid": "0018pItO11BDBq",
      "albummid": "002rNXrr237yQV",
-     "vid": "011HRiiI0Q9wy0",
+     "vid": "",
      "rank": "8"
     },
     {
@@ -10692,7 +10773,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000m01tJ0EPgzA.jpg",
      "mid": "002JgZF33Uxq7f",
      "albummid": "000m01tJ0EPgzA",
-     "vid": "011Amdml31uOkB",
+     "vid": "",
      "rank": "9"
     },
     {
@@ -10743,7 +10824,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003T2sb416X44y.jpg",
      "mid": "000xdr8F2JCKfM",
      "albummid": "003T2sb416X44y",
-     "vid": "010T1Fdd24qoeK",
+     "vid": "",
      "rank": "12"
     },
     {
@@ -10760,7 +10841,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000007j5Pd1Eq3zG.jpg",
      "mid": "003sb61R3uXIN7",
      "albummid": "0007j5Pd1Eq3zG",
-     "vid": "010h1N6M4UE4BF",
+     "vid": "",
      "rank": "13"
     },
     {
@@ -10777,7 +10858,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000025l1P43nyYv5.jpg",
      "mid": "002tXkZr3dra94",
      "albummid": "0025l1P43nyYv5",
-     "vid": "011X98xq2mzRUy",
+     "vid": "",
      "rank": "14"
     },
     {
@@ -10794,7 +10875,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eVDt443v1GX.jpg",
      "mid": "002GnZV71OHh49",
      "albummid": "000eVDt443v1GX",
-     "vid": "012namUj1QNkFR",
+     "vid": "",
      "rank": "15"
     },
     {
@@ -10828,7 +10909,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Lj5kG137KIe.jpg",
      "mid": "0043XU6q0eZvEH",
      "albummid": "004Lj5kG137KIe",
-     "vid": "011qsdrh3VFTUs",
+     "vid": "",
      "rank": "17"
     },
     {
@@ -10849,7 +10930,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000042uZHN0tJg38.jpg",
      "mid": "0033lcpo1jG5FQ",
      "albummid": "0042uZHN0tJg38",
-     "vid": "0101tlH51MPvJO",
+     "vid": "",
      "rank": "19"
     },
     {
@@ -10866,7 +10947,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Nydxc3ReaDR.jpg",
      "mid": "002eom782x5HrI",
      "albummid": "004Nydxc3ReaDR",
-     "vid": "013tkX8x36U2sC",
+     "vid": "",
      "rank": "20"
     },
     {
@@ -10883,7 +10964,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003YiuC63uwFuF.jpg",
      "mid": "0024Lw1U2bVY5t",
      "albummid": "003YiuC63uwFuF",
-     "vid": "0129Gdhk1TQsPF",
+     "vid": "",
      "rank": "21"
     },
     {
@@ -10934,7 +11015,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004So2lv1gWVqo.jpg",
      "mid": "0038TlIs0NrO7Q",
      "albummid": "004So2lv1gWVqo",
-     "vid": "012psCOr0IJihN",
+     "vid": "",
      "rank": "24"
     },
     {
@@ -10968,7 +11049,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000E5ABt3sVWOO.jpg",
      "mid": "003RJspD1DQuwV",
      "albummid": "000E5ABt3sVWOO",
-     "vid": "010yQIKp47bqVL",
+     "vid": "",
      "rank": "26"
     },
     {
@@ -10985,7 +11066,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000iXSS01GOYsi.jpg",
      "mid": "000bceG117X5aS",
      "albummid": "000iXSS01GOYsi",
-     "vid": "012VPtGV2dmwHS",
+     "vid": "",
      "rank": "27"
     },
     {
@@ -11002,7 +11083,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000041bEYb1fGEQ5.jpg",
      "mid": "00116Y9Q17pR9O",
      "albummid": "0041bEYb1fGEQ5",
-     "vid": "0142FnVv0AQCwH",
+     "vid": "",
      "rank": "28"
     },
     {
@@ -11036,7 +11117,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002DswY33UgEx7.jpg",
      "mid": "001PVvo31nsLpT",
      "albummid": "002DswY33UgEx7",
-     "vid": "0105lJZu1IJKro",
+     "vid": "",
      "rank": "30"
     },
     {
@@ -11121,7 +11202,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002RnAgU4LzVkK.jpg",
      "mid": "003j27AC2SXkBJ",
      "albummid": "002RnAgU4LzVkK",
-     "vid": "010S52f54PWPlW",
+     "vid": "",
      "rank": "35"
     },
     {
@@ -11155,7 +11236,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003q6iLF4TtCvh.jpg",
      "mid": "001MK0xY1kle76",
      "albummid": "003q6iLF4TtCvh",
-     "vid": "011WlvZc2Yqi1L",
+     "vid": "",
      "rank": "37"
     },
     {
@@ -11172,7 +11253,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003n3NIf3XVko6.jpg",
      "mid": "004f9PYG11RUDr",
      "albummid": "003n3NIf3XVko6",
-     "vid": "0108NRqN31H7oH",
+     "vid": "",
      "rank": "38"
     },
     {
@@ -11189,7 +11270,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003yFY4F3BPnPc.jpg",
      "mid": "003YWYnj3HBXZU",
      "albummid": "003yFY4F3BPnPc",
-     "vid": "012H89844gYOps",
+     "vid": "",
      "rank": "39"
     },
     {
@@ -11223,7 +11304,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Ou9LP3cpICH.jpg",
      "mid": "004UBq5X0nJU38",
      "albummid": "003Ou9LP3cpICH",
-     "vid": "014ToxHU3Ap0w9",
+     "vid": "",
      "rank": "41"
     },
     {
@@ -11257,7 +11338,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001kq0FO1xj7mK.jpg",
      "mid": "000zeqxO402Hc7",
      "albummid": "001kq0FO1xj7mK",
-     "vid": "0133S05d0KTUXw",
+     "vid": "",
      "rank": "43"
     },
     {
@@ -11291,7 +11372,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001epsTo4JedvU.jpg",
      "mid": "002GnYTd3eEQu6",
      "albummid": "001epsTo4JedvU",
-     "vid": "011wPLI3115Cky",
+     "vid": "",
      "rank": "45"
     },
     {
@@ -11308,7 +11389,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002wG2DR2ciW2n.jpg",
      "mid": "002BpZCc1n51Hi",
      "albummid": "002wG2DR2ciW2n",
-     "vid": "014DsxbZ1WaF8z",
+     "vid": "",
      "rank": "46"
     },
     {
@@ -11325,7 +11406,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004aJ1fd0X2Gpp.jpg",
      "mid": "000dkXd90xXa4U",
      "albummid": "004aJ1fd0X2Gpp",
-     "vid": "012tjns01XVxhd",
+     "vid": "",
      "rank": "47"
     },
     {
@@ -11342,7 +11423,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000048J1c71EzGSC.jpg",
      "mid": "000X4v4P2Fi6Xf",
      "albummid": "0048J1c71EzGSC",
-     "vid": "010FjKLA4bpraJ",
+     "vid": "",
      "rank": "48"
     },
     {
@@ -11359,7 +11440,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000031Bb6E3fWF1g.jpg",
      "mid": "000Q9TGu1YTv1K",
      "albummid": "0031Bb6E3fWF1g",
-     "vid": "0110FhXN1RDFK3",
+     "vid": "",
      "rank": "49"
     },
     {
@@ -11410,7 +11491,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000vuatl0tzAKy.jpg",
      "mid": "001CqmzN0GjCrN",
      "albummid": "000vuatl0tzAKy",
-     "vid": "013BczqA1t65wg",
+     "vid": "",
      "rank": "52"
     },
     {
@@ -11427,7 +11508,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ntzKT4T29ni.jpg",
      "mid": "001pufju24hF6b",
      "albummid": "002ntzKT4T29ni",
-     "vid": "0110UH7N1oXiXG",
+     "vid": "",
      "rank": "53"
     },
     {
@@ -11444,7 +11525,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000000BpmO3Ar3lQ.jpg",
      "mid": "003SmL3y38dUUG",
      "albummid": "0000BpmO3Ar3lQ",
-     "vid": "011L2zpl4bfQQ6",
+     "vid": "",
      "rank": "54"
     },
     {
@@ -11478,7 +11559,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002wN6qv3MaTeU.jpg",
      "mid": "002S7Osx3MIBOF",
      "albummid": "002wN6qv3MaTeU",
-     "vid": "0118O7zi2vpl5H",
+     "vid": "",
      "rank": "56"
     },
     {
@@ -11512,7 +11593,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000387gDz3EF6aW.jpg",
      "mid": "0025ZcJ10E5QLJ",
      "albummid": "00387gDz3EF6aW",
-     "vid": "013Wdfmz4YFsLs",
+     "vid": "",
      "rank": "58"
     },
     {
@@ -11546,7 +11627,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Fyx9p0mnw1X.jpg",
      "mid": "000SMyRi3lCcp8",
      "albummid": "001Fyx9p0mnw1X",
-     "vid": "0149aE9U2SGCr8",
+     "vid": "",
      "rank": "60"
     },
     {
@@ -11580,7 +11661,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000012SNS72jZiAK.jpg",
      "mid": "0040FK3F1KbZd7",
      "albummid": "0012SNS72jZiAK",
-     "vid": "01063tMg1IS3Nu",
+     "vid": "",
      "rank": "62"
     },
     {
@@ -11597,7 +11678,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004dgf2M4Y3yWf.jpg",
      "mid": "0037jvo62NcCc4",
      "albummid": "004dgf2M4Y3yWf",
-     "vid": "000AxUFB1HlFNx",
+     "vid": "",
      "rank": "63"
     },
     {
@@ -11614,7 +11695,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000039WCYI1VgM9p.jpg",
      "mid": "004fdO2E3Kc07A",
      "albummid": "0039WCYI1VgM9p",
-     "vid": "012Bh6BZ0WELrz",
+     "vid": "",
      "rank": "64"
     },
     {
@@ -11648,7 +11729,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000022B6Ks3vhfqB.jpg",
      "mid": "0039xW5i2m0Zjl",
      "albummid": "0022B6Ks3vhfqB",
-     "vid": "011lNOGN2gL1lx",
+     "vid": "",
      "rank": "66"
     },
     {
@@ -11665,7 +11746,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002DgKyR3hE6ca.jpg",
      "mid": "004NxpaT1PiVjr",
      "albummid": "002DgKyR3hE6ca",
-     "vid": "014LFwee1pnOC2",
+     "vid": "",
      "rank": "67"
     },
     {
@@ -11716,7 +11797,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000004tDRq1zyArM.jpg",
      "mid": "001hoeFj4RMP7N",
      "albummid": "0004tDRq1zyArM",
-     "vid": "01427FfF4ezlfH",
+     "vid": "",
      "rank": "70"
     },
     {
@@ -11737,7 +11818,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000WRfWk4dQ1Ox.jpg",
      "mid": "003E4zsQ0FCFdu",
      "albummid": "000WRfWk4dQ1Ox",
-     "vid": "011AWROU4FrkvZ",
+     "vid": "",
      "rank": "71"
     },
     {
@@ -11788,7 +11869,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000003Nkst1Jx68G.jpg",
      "mid": "002yQHFG0i3wId",
      "albummid": "0003Nkst1Jx68G",
-     "vid": "011tUiY00Sx4rb",
+     "vid": "",
      "rank": "74"
     },
     {
@@ -11839,7 +11920,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001FhBNn0q75Sj.jpg",
      "mid": "002bmnbL2v2hSV",
      "albummid": "001FhBNn0q75Sj",
-     "vid": "0125SE0B1H2xRq",
+     "vid": "",
      "rank": "77"
     },
     {
@@ -11873,7 +11954,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000026EuQt0gHiEq.jpg",
      "mid": "0000KAXF4RPpKU",
      "albummid": "0026EuQt0gHiEq",
-     "vid": "010pWyei0U3VNW",
+     "vid": "",
      "rank": "79"
     },
     {
@@ -11941,7 +12022,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001O62zR4NANX1.jpg",
      "mid": "000jobON3WpoAR",
      "albummid": "001O62zR4NANX1",
-     "vid": "012vh7oI3MmVdI",
+     "vid": "",
      "rank": "83"
     },
     {
@@ -11992,7 +12073,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000hXfRT4XJAi5.jpg",
      "mid": "0022ZHV81LZbEp",
      "albummid": "000hXfRT4XJAi5",
-     "vid": "013Ty7Ln3xJCqJ",
+     "vid": "",
      "rank": "86"
     },
     {
@@ -12026,7 +12107,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003yC1iR2vzRLb.jpg",
      "mid": "003XGHGb3eBMIP",
      "albummid": "003yC1iR2vzRLb",
-     "vid": "012XERpW0T5G4t",
+     "vid": "",
      "rank": "88"
     },
     {
@@ -12043,7 +12124,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000T2Fvo17rIwi.jpg",
      "mid": "002wS9I01znAKI",
      "albummid": "000T2Fvo17rIwi",
-     "vid": "011aJ7Er2d5ffk",
+     "vid": "",
      "rank": "89"
     },
     {
@@ -12081,7 +12162,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Gwfw02rGsLW.jpg",
      "mid": "001k6f2F1u9L7C",
      "albummid": "000Gwfw02rGsLW",
-     "vid": "0146nwml2gX03z",
+     "vid": "",
      "rank": "91"
     },
     {
@@ -12132,7 +12213,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000pup5V1nBH8H.jpg",
      "mid": "003fwsio18EANm",
      "albummid": "000pup5V1nBH8H",
-     "vid": "013w42wK1HJT6h",
+     "vid": "",
      "rank": "94"
     },
     {
@@ -12170,7 +12251,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000038yUkH49hyOG.jpg",
      "mid": "002fhDxG0ur8Gb",
      "albummid": "0038yUkH49hyOG",
-     "vid": "0146fCZG1QCCfH",
+     "vid": "",
      "rank": "96"
     },
     {
@@ -12204,7 +12285,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003VMMFg1yOrwN.jpg",
      "mid": "0008Ahfr0xInR3",
      "albummid": "003VMMFg1yOrwN",
-     "vid": "013KK7pT10BLD6",
+     "vid": "",
      "rank": "98"
     },
     {
@@ -12238,7 +12319,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003di9ZK2Kztdk.jpg",
      "mid": "0044wRyx1gp9cn",
      "albummid": "003di9ZK2Kztdk",
-     "vid": "014XzNo346gOCe",
+     "vid": "",
      "rank": "100"
     },
     {
@@ -12296,7 +12377,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002NxiF00T5YRT.jpg",
      "mid": "004N1WI313yVZh",
      "albummid": "002NxiF00T5YRT",
-     "vid": "013CwvWa4Pusnx",
+     "vid": "",
      "rank": "1"
     },
     {
@@ -12313,7 +12394,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003CuoS534m1aY.jpg",
      "mid": "002lzYCa14usQ5",
      "albummid": "003CuoS534m1aY",
-     "vid": "000dxv2J4Vgk8e",
+     "vid": "",
      "rank": "2"
     },
     {
@@ -12330,7 +12411,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Kfiu13hSuPE.jpg",
      "mid": "003jvNyt0Zi1z6",
      "albummid": "000Kfiu13hSuPE",
-     "vid": "001WSAKY3YIbua",
+     "vid": "",
      "rank": "3"
     },
     {
@@ -12347,7 +12428,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002yT1uP2sKcGm.jpg",
      "mid": "002vLHzq2nIta1",
      "albummid": "002yT1uP2sKcGm",
-     "vid": "001sEgqX1j1CUr",
+     "vid": "",
      "rank": "4"
     },
     {
@@ -12364,7 +12445,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003xKBUC4JYnN5.jpg",
      "mid": "003n11nK0hOEJU",
      "albummid": "003xKBUC4JYnN5",
-     "vid": "003JVTX03H4waX",
+     "vid": "",
      "rank": "5"
     },
     {
@@ -12381,7 +12462,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003thGGq3eA5pY.jpg",
      "mid": "002Baj3M1OGSmN",
      "albummid": "003thGGq3eA5pY",
-     "vid": "001ws9Wz0t6X2Z",
+     "vid": "",
      "rank": "6"
     },
     {
@@ -12398,7 +12479,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000ZAn5B3FmzTF.jpg",
      "mid": "00210NEk2tyOuO",
      "albummid": "000ZAn5B3FmzTF",
-     "vid": "013BpmSP4dY3am",
+     "vid": "",
      "rank": "7"
     },
     {
@@ -12415,7 +12496,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004fp5Mo1iQTzW.jpg",
      "mid": "002uoh7A3NVn3P",
      "albummid": "004fp5Mo1iQTzW",
-     "vid": "003jjNxd2or2dr",
+     "vid": "",
      "rank": "8"
     },
     {
@@ -12432,7 +12513,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000zvvXk0zgBZ5.jpg",
      "mid": "00329oHt3EIo8R",
      "albummid": "000zvvXk0zgBZ5",
-     "vid": "012xpLmh1LC9dK",
+     "vid": "",
      "rank": "9"
     },
     {
@@ -12449,7 +12530,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RtsOK2RM7NW.jpg",
      "mid": "004OkWaK0fbwj9",
      "albummid": "003RtsOK2RM7NW",
-     "vid": "0015STgS4aXjqZ",
+     "vid": "",
      "rank": "10"
     },
     {
@@ -12466,7 +12547,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Kif0B2u2QRH.jpg",
      "mid": "001qUfXo1fFJGj",
      "albummid": "004Kif0B2u2QRH",
-     "vid": "0106r5sx3YOKXW",
+     "vid": "",
      "rank": "11"
     },
     {
@@ -12483,7 +12564,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003LvjkC05z7SC.jpg",
      "mid": "003kmOWC3Z7mhq",
      "albummid": "003LvjkC05z7SC",
-     "vid": "011J476H0afbIE",
+     "vid": "",
      "rank": "12"
     },
     {
@@ -12500,7 +12581,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001zUnnV4T1qwb.jpg",
      "mid": "002TTnfc13TkgO",
      "albummid": "001zUnnV4T1qwb",
-     "vid": "014NEUqf48wo0U",
+     "vid": "",
      "rank": "13"
     },
     {
@@ -12517,7 +12598,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002W6O1v15gUaa.jpg",
      "mid": "003gbocu2vU01C",
      "albummid": "002W6O1v15gUaa",
-     "vid": "002eoNNB1Z5hO4",
+     "vid": "",
      "rank": "14"
     },
     {
@@ -12534,7 +12615,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000043vltk1BXF74.jpg",
      "mid": "001PpALN1U7OaJ",
      "albummid": "0043vltk1BXF74",
-     "vid": "0044RMYW1hduZS",
+     "vid": "",
      "rank": "15"
     },
     {
@@ -12568,7 +12649,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Uy7Qh0tq1v8.jpg",
      "mid": "000Z0D3p0Gwh97",
      "albummid": "000Uy7Qh0tq1v8",
-     "vid": "000nRbCu327tQ1",
+     "vid": "",
      "rank": "17"
     },
     {
@@ -12585,7 +12666,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000481cyJ0yVWXm.jpg",
      "mid": "002swe0E0c9wLY",
      "albummid": "00481cyJ0yVWXm",
-     "vid": "011ivNwa3cKZkV",
+     "vid": "",
      "rank": "18"
     },
     {
@@ -12644,7 +12725,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001s71Lc0XuU5k.jpg",
      "mid": "001bJ9vS49MmOi",
      "albummid": "001s71Lc0XuU5k",
-     "vid": "000vgEFz0Dikzv",
+     "vid": "",
      "rank": "21"
     },
     {
@@ -12661,7 +12742,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000SV0WA28VDpB.jpg",
      "mid": "004Be84z2l8L1I",
      "albummid": "000SV0WA28VDpB",
-     "vid": "010FsF3A0cQRFj",
+     "vid": "",
      "rank": "22"
     },
     {
@@ -12678,7 +12759,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002oiEws2S81Io.jpg",
      "mid": "0001SFqt0ch4ce",
      "albummid": "002oiEws2S81Io",
-     "vid": "0124s9oI1iOJG2",
+     "vid": "",
      "rank": "23"
     },
     {
@@ -12695,7 +12776,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001SAuEX2jsQ4o.jpg",
      "mid": "002mX3xi2W167Z",
      "albummid": "001SAuEX2jsQ4o",
-     "vid": "01042d5w325tWh",
+     "vid": "",
      "rank": "24"
     },
     {
@@ -12729,7 +12810,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000021xDds3h7jKy.jpg",
      "mid": "000mpsW03vlODN",
      "albummid": "0021xDds3h7jKy",
-     "vid": "010ytxAH2606sP",
+     "vid": "",
      "rank": "26"
     },
     {
@@ -12746,7 +12827,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000409Srs0ypEpf.jpg",
      "mid": "002gFSWE2PjFth",
      "albummid": "00409Srs0ypEpf",
-     "vid": "004absGU279B0s",
+     "vid": "",
      "rank": "27"
     },
     {
@@ -12763,7 +12844,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004WCt1P3yTFxM.jpg",
      "mid": "004HiAfk1CFJWO",
      "albummid": "004WCt1P3yTFxM",
-     "vid": "013Jsbmt3sGMDJ",
+     "vid": "",
      "rank": "28"
     },
     {
@@ -12780,7 +12861,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001fBGyH116OAp.jpg",
      "mid": "004K2Nqy2MWaGj",
      "albummid": "001fBGyH116OAp",
-     "vid": "012qReOL3QUVjm",
+     "vid": "",
      "rank": "29"
     },
     {
@@ -12797,7 +12878,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004HdMIu3BxTYc.jpg",
      "mid": "003f3Wqk2yb5bB",
      "albummid": "004HdMIu3BxTYc",
-     "vid": "000OI4gE4NDydT",
+     "vid": "",
      "rank": "30"
     },
     {
@@ -12814,7 +12895,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004b3M1x1MpQdc.jpg",
      "mid": "003heQpc3Lve9E",
      "albummid": "004b3M1x1MpQdc",
-     "vid": "013egSUn3KJyYr",
+     "vid": "",
      "rank": "31"
     },
     {
@@ -12831,7 +12912,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ZuQ5z05yCAP.jpg",
      "mid": "000EPEhY2os1I0",
      "albummid": "003ZuQ5z05yCAP",
-     "vid": "0022i2FJ1bu2bc",
+     "vid": "",
      "rank": "32"
     },
     {
@@ -12848,7 +12929,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004CaFUc2mQfet.jpg",
      "mid": "003RyKu33eY4Pl",
      "albummid": "004CaFUc2mQfet",
-     "vid": "000lLazb0VC8i0",
+     "vid": "",
      "rank": "33"
     },
     {
@@ -12882,7 +12963,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003zUXRf0fCmCz.jpg",
      "mid": "002xkNxL3LAzNR",
      "albummid": "003zUXRf0fCmCz",
-     "vid": "012oEGcP02D7Ie",
+     "vid": "",
      "rank": "35"
     },
     {
@@ -12899,7 +12980,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004CIzKW1AkXXO.jpg",
      "mid": "0035LYJP1pexBE",
      "albummid": "004CIzKW1AkXXO",
-     "vid": "012yQsby4Cq5Nd",
+     "vid": "",
      "rank": "36"
     },
     {
@@ -12916,7 +12997,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002nWY9p1D6vhK.jpg",
      "mid": "002x5Ew61JNM1i",
      "albummid": "002nWY9p1D6vhK",
-     "vid": "011aBFhl2FhaV6",
+     "vid": "",
      "rank": "37"
     },
     {
@@ -12933,7 +13014,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000cd7l133ijBA.jpg",
      "mid": "001G5qpm14WQxY",
      "albummid": "000cd7l133ijBA",
-     "vid": "014QSPMW3FQFox",
+     "vid": "",
      "rank": "38"
     },
     {
@@ -12950,7 +13031,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Na0c3304vR5.jpg",
      "mid": "0041wdtC3syvNa",
      "albummid": "003Na0c3304vR5",
-     "vid": "002Ooeda3z4eJZ",
+     "vid": "",
      "rank": "39"
     },
     {
@@ -12967,7 +13048,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RP4133ffTlq.jpg",
      "mid": "000WPOQX1Gc8L1",
      "albummid": "003RP4133ffTlq",
-     "vid": "0133noSl3aUeKq",
+     "vid": "",
      "rank": "40"
     },
     {
@@ -12984,7 +13065,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003xrwEI4FLigj.jpg",
      "mid": "003ZAoc40veysv",
      "albummid": "003xrwEI4FLigj",
-     "vid": "0036ikS22gMAoC",
+     "vid": "",
      "rank": "41"
     },
     {
@@ -13001,7 +13082,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001BLCLN2WOnj0.jpg",
      "mid": "00045l4X2fOV5D",
      "albummid": "001BLCLN2WOnj0",
-     "vid": "010fmCWw3kha5Q",
+     "vid": "",
      "rank": "42"
     },
     {
@@ -13035,7 +13116,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003MFpi01yA93x.jpg",
      "mid": "000lCgjo0f7itJ",
      "albummid": "003MFpi01yA93x",
-     "vid": "014IAlWU1nUGJx",
+     "vid": "",
      "rank": "44"
     },
     {
@@ -13052,7 +13133,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003yUKQ81E3REM.jpg",
      "mid": "002kwJWC3w49Z6",
      "albummid": "003yUKQ81E3REM",
-     "vid": "012RlHt701P6ij",
+     "vid": "",
      "rank": "45"
     },
     {
@@ -13069,7 +13150,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000MCnfc0ouv7p.jpg",
      "mid": "002uVonq1LEwt4",
      "albummid": "000MCnfc0ouv7p",
-     "vid": "012xiiQK2zgkTc",
+     "vid": "",
      "rank": "46"
     },
     {
@@ -13090,7 +13171,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001lxLip42kjRk.jpg",
      "mid": "001Bh5AT16PkQD",
      "albummid": "001lxLip42kjRk",
-     "vid": "013jdGZG0XPewI",
+     "vid": "",
      "rank": "47"
     },
     {
@@ -13124,7 +13205,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000032KiQJ3DFRfb.jpg",
      "mid": "001CzuFN26t8RA",
      "albummid": "0032KiQJ3DFRfb",
-     "vid": "013wo6CS0hJoJt",
+     "vid": "",
      "rank": "50"
     },
     {
@@ -13141,7 +13222,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002rNXrr237yQV.jpg",
      "mid": "0018pItO11BDBq",
      "albummid": "002rNXrr237yQV",
-     "vid": "011HRiiI0Q9wy0",
+     "vid": "",
      "rank": "51"
     },
     {
@@ -13158,7 +13239,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000MNtRj1siS4J.jpg",
      "mid": "000J1jGJ0e4og7",
      "albummid": "000MNtRj1siS4J",
-     "vid": "012H74s93R3rFJ",
+     "vid": "",
      "rank": "52"
     },
     {
@@ -13192,7 +13273,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000279Ri44Z2h3V.jpg",
      "mid": "0040Wl2a1PxvZa",
      "albummid": "00279Ri44Z2h3V",
-     "vid": "0122OvND4D2915",
+     "vid": "",
      "rank": "54"
     },
     {
@@ -13209,7 +13290,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001l6VCl1gb4CF.jpg",
      "mid": "000QizR13JEs3c",
      "albummid": "001l6VCl1gb4CF",
-     "vid": "010bWhC80kAMHT",
+     "vid": "",
      "rank": "55"
     },
     {
@@ -13255,7 +13336,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001UcHvY1tGq6m.jpg",
      "mid": "004EnSJi3ZGafj",
      "albummid": "001UcHvY1tGq6m",
-     "vid": "0122sfmG0e2J8I",
+     "vid": "",
      "rank": "57"
     },
     {
@@ -13272,7 +13353,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004JusyO4LS697.jpg",
      "mid": "0021JGLK3jIdk3",
      "albummid": "004JusyO4LS697",
-     "vid": "012IRePL27dDbs",
+     "vid": "",
      "rank": "58"
     },
     {
@@ -13289,7 +13370,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001dUmxF1N1WYu.jpg",
      "mid": "000N9DJT3G6xKM",
      "albummid": "001dUmxF1N1WYu",
-     "vid": "010PxYzj4cDZIs",
+     "vid": "",
      "rank": "59"
     },
     {
@@ -13323,7 +13404,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000m01tJ0EPgzA.jpg",
      "mid": "002JgZF33Uxq7f",
      "albummid": "000m01tJ0EPgzA",
-     "vid": "011Amdml31uOkB",
+     "vid": "",
      "rank": "61"
     },
     {
@@ -13348,7 +13429,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000xxeA30ab0WQ.jpg",
      "mid": "000PB9Ol2Em0Oa",
      "albummid": "000xxeA30ab0WQ",
-     "vid": "014519Ns2IifGV",
+     "vid": "",
      "rank": "62"
     },
     {
@@ -13365,7 +13446,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001pOA9o4QWv5R.jpg",
      "mid": "001fSRme3DRTAD",
      "albummid": "001pOA9o4QWv5R",
-     "vid": "014Jk7e33dNyYj",
+     "vid": "",
      "rank": "63"
     },
     {
@@ -13437,7 +13518,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000005sNRV4fBZVx.jpg",
      "mid": "000T8lpF4KViUS",
      "albummid": "0005sNRV4fBZVx",
-     "vid": "001dBx7p3YxyI8",
+     "vid": "",
      "rank": "67"
     },
     {
@@ -13471,7 +13552,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002CLu2k0nyaaJ.jpg",
      "mid": "002voOVV40Sx7M",
      "albummid": "002CLu2k0nyaaJ",
-     "vid": "013nW2zw1m8N5X",
+     "vid": "",
      "rank": "69"
     },
     {
@@ -13505,7 +13586,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003T2sb416X44y.jpg",
      "mid": "000xdr8F2JCKfM",
      "albummid": "003T2sb416X44y",
-     "vid": "010T1Fdd24qoeK",
+     "vid": "",
      "rank": "71"
     },
     {
@@ -13522,7 +13603,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000007j5Pd1Eq3zG.jpg",
      "mid": "003sb61R3uXIN7",
      "albummid": "0007j5Pd1Eq3zG",
-     "vid": "010h1N6M4UE4BF",
+     "vid": "",
      "rank": "72"
     },
     {
@@ -13539,7 +13620,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000cQOlk4ddA7w.jpg",
      "mid": "002R4Ah30dPiUR",
      "albummid": "000cQOlk4ddA7w",
-     "vid": "011ndn063u6YBg",
+     "vid": "",
      "rank": "73"
     },
     {
@@ -13556,7 +13637,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000025l1P43nyYv5.jpg",
      "mid": "002tXkZr3dra94",
      "albummid": "0025l1P43nyYv5",
-     "vid": "011X98xq2mzRUy",
+     "vid": "",
      "rank": "74"
     },
     {
@@ -13590,7 +13671,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eVDt443v1GX.jpg",
      "mid": "002GnZV71OHh49",
      "albummid": "000eVDt443v1GX",
-     "vid": "012namUj1QNkFR",
+     "vid": "",
      "rank": "76"
     },
     {
@@ -13658,7 +13739,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000029TRcY0x4dZl.jpg",
      "mid": "002zmmUP3vbxQD",
      "albummid": "0029TRcY0x4dZl",
-     "vid": "014JO7Rz0g1qeb",
+     "vid": "",
      "rank": "80"
     },
     {
@@ -13709,7 +13790,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000007i8n644v6Bg.jpg",
      "mid": "00007qin2cfS2H",
      "albummid": "0007i8n644v6Bg",
-     "vid": "014dAxgH3hnXDt",
+     "vid": "",
      "rank": "83"
     },
     {
@@ -13726,7 +13807,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Lj5kG137KIe.jpg",
      "mid": "0043XU6q0eZvEH",
      "albummid": "004Lj5kG137KIe",
-     "vid": "011qsdrh3VFTUs",
+     "vid": "",
      "rank": "84"
     },
     {
@@ -13743,7 +13824,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003TKKAM1YYb0O.jpg",
      "mid": "0027gy6g08VKXE",
      "albummid": "003TKKAM1YYb0O",
-     "vid": "000dAC4n4U0ANG",
+     "vid": "",
      "rank": "85"
     },
     {
@@ -13760,7 +13841,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004WpnM107C110.jpg",
      "mid": "000d6yV90SauhZ",
      "albummid": "004WpnM107C110",
-     "vid": "002hRiqw2kJF8K",
+     "vid": "",
      "rank": "86"
     },
     {
@@ -13777,7 +13858,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004EpkDz1iFlDh.jpg",
      "mid": "004RJb6V30BL8X",
      "albummid": "004EpkDz1iFlDh",
-     "vid": "013xvrS63Nv3CN",
+     "vid": "",
      "rank": "88"
     },
     {
@@ -13794,7 +13875,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000039VPeb1Lhe2u.jpg",
      "mid": "004F0P6U3Ot7rI",
      "albummid": "0039VPeb1Lhe2u",
-     "vid": "012voKm935L23B",
+     "vid": "",
      "rank": "89"
     },
     {
@@ -13819,7 +13900,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Zvdcr2Gxt4q.jpg",
      "mid": "002Fkwzk4P31ys",
      "albummid": "001Zvdcr2Gxt4q",
-     "vid": "000TAV2k322P0b",
+     "vid": "",
      "rank": "90"
     },
     {
@@ -13840,7 +13921,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000042uZHN0tJg38.jpg",
      "mid": "0033lcpo1jG5FQ",
      "albummid": "0042uZHN0tJg38",
-     "vid": "0101tlH51MPvJO",
+     "vid": "",
      "rank": "91"
     },
     {
@@ -13857,7 +13938,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004PpJGW1dmLu3.jpg",
      "mid": "001o06q51R6oRV",
      "albummid": "004PpJGW1dmLu3",
-     "vid": "002ACFhA0gnjRo",
+     "vid": "",
      "rank": "92"
     },
     {
@@ -13874,7 +13955,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000StRxH4LsilN.jpg",
      "mid": "0038NTT23o36PQ",
      "albummid": "000StRxH4LsilN",
-     "vid": "014Q9SXt3YrA3D",
+     "vid": "",
      "rank": "93"
     },
     {
@@ -13908,7 +13989,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000N2zbw3asung.jpg",
      "mid": "002rV3L21AIQC6",
      "albummid": "000N2zbw3asung",
-     "vid": "01183VMf1I07wS",
+     "vid": "",
      "rank": "95"
     },
     {
@@ -13925,7 +14006,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Nydxc3ReaDR.jpg",
      "mid": "002eom782x5HrI",
      "albummid": "004Nydxc3ReaDR",
-     "vid": "013tkX8x36U2sC",
+     "vid": "",
      "rank": "96"
     },
     {
@@ -13959,7 +14040,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001lxLip42kjRk.jpg",
      "mid": "001SKrb30aABfz",
      "albummid": "001lxLip42kjRk",
-     "vid": "010vr7b20wHMWJ",
+     "vid": "",
      "rank": "98"
     },
     {
@@ -13976,7 +14057,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003YiuC63uwFuF.jpg",
      "mid": "0024Lw1U2bVY5t",
      "albummid": "003YiuC63uwFuF",
-     "vid": "0129Gdhk1TQsPF",
+     "vid": "",
      "rank": "99"
     },
     {
@@ -13993,7 +14074,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Zy47F4Kj5fy.jpg",
      "mid": "002BqShi1NMhDz",
      "albummid": "001Zy47F4Kj5fy",
-     "vid": "011Dw5bn0nHerq",
+     "vid": "",
      "rank": "100"
     },
     {
@@ -14010,7 +14091,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003koovr3NGa4R.jpg",
      "mid": "003ZO8kI1Lougb",
      "albummid": "003koovr3NGa4R",
-     "vid": "013QPjtm3ymas0",
+     "vid": "",
      "rank": "101"
     },
     {
@@ -14027,7 +14108,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002t4Hwl0JebAL.jpg",
      "mid": "002U9M4v227uML",
      "albummid": "002t4Hwl0JebAL",
-     "vid": "003gNXtY3tdk6K",
+     "vid": "",
      "rank": "102"
     }
    ]
@@ -14051,7 +14132,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001HFljl16xaF0.jpg",
      "mid": "004dgN9x2ZdeW8",
      "albummid": "001HFljl16xaF0",
-     "vid": "b0030bxojnz",
+     "vid": "",
      "rank": "1"
     },
     {
@@ -14068,7 +14149,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000iGQ4Z2jQXI2.jpg",
      "mid": "000urKyN0FS8Te",
      "albummid": "000iGQ4Z2jQXI2",
-     "vid": "v0030qd53jh",
+     "vid": "",
      "rank": "2"
     },
     {
@@ -14089,7 +14170,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000029q3xa2xXPXi.jpg",
      "mid": "002dHioU04uDVj",
      "albummid": "0029q3xa2xXPXi",
-     "vid": "v00308yf23j",
+     "vid": "",
      "rank": "3"
     },
     {
@@ -14118,7 +14199,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003d2NEU4gFAnG.jpg",
      "mid": "004UWMHQ3OuZDy",
      "albummid": "003d2NEU4gFAnG",
-     "vid": "l00303p74zs",
+     "vid": "",
      "rank": "4"
     },
     {
@@ -14152,7 +14233,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000a1HdI0vXBfc.jpg",
      "mid": "003yn3Jx43b5xF",
      "albummid": "000a1HdI0vXBfc",
-     "vid": "r0030pghors",
+     "vid": "",
      "rank": "6"
     },
     {
@@ -14215,7 +14296,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001RhBmR2Kud7t.jpg",
      "mid": "00261uDC37HVOe",
      "albummid": "001RhBmR2Kud7t",
-     "vid": "o0030wrvsmi",
+     "vid": "",
      "rank": "9"
     },
     {
@@ -14232,7 +14313,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000a1HdI0vXBfc.jpg",
      "mid": "001bOHbV1b7761",
      "albummid": "000a1HdI0vXBfc",
-     "vid": "x003043z6dv",
+     "vid": "",
      "rank": "10"
     },
     {
@@ -14249,7 +14330,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001bVQ6T4X37j9.jpg",
      "mid": "000XtNsm2RQkS3",
      "albummid": "001bVQ6T4X37j9",
-     "vid": "b0030jxpd83",
+     "vid": "",
      "rank": "11"
     },
     {
@@ -14287,7 +14368,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Kdofx1ZZFDX.jpg",
      "mid": "000Z03NK1JPRsm",
      "albummid": "000Kdofx1ZZFDX",
-     "vid": "m00300wsf3m",
+     "vid": "",
      "rank": "13"
     },
     {
@@ -14321,7 +14402,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001NJDL12EmJGw.jpg",
      "mid": "000COG6y22eKsj",
      "albummid": "001NJDL12EmJGw",
-     "vid": "o0030decmz3",
+     "vid": "",
      "rank": "15"
     },
     {
@@ -14355,7 +14436,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002wL8jL2QJuAj.jpg",
      "mid": "0027ZU2p3APfM4",
      "albummid": "002wL8jL2QJuAj",
-     "vid": "m0030i1v7wi",
+     "vid": "",
      "rank": "17"
     },
     {
@@ -14406,7 +14487,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eudMc0xER6u.jpg",
      "mid": "000luiYy0WXUUR",
      "albummid": "000eudMc0xER6u",
-     "vid": "z003137cvc8",
+     "vid": "",
      "rank": "20"
     },
     {
@@ -14423,7 +14504,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003jZxLY2aUYIk.jpg",
      "mid": "001RGrEX3ija5X",
      "albummid": "003jZxLY2aUYIk",
-     "vid": "i0029bpny85",
+     "vid": "",
      "rank": "21"
     },
     {
@@ -14440,7 +14521,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003jfPxA3QWoac.jpg",
      "mid": "000blK6v0pY24A",
      "albummid": "003jfPxA3QWoac",
-     "vid": "q00306ay245",
+     "vid": "",
      "rank": "22"
     },
     {
@@ -14457,7 +14538,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002t3n6K0mcyPo.jpg",
      "mid": "003OVf2Y349s0Z",
      "albummid": "002t3n6K0mcyPo",
-     "vid": "e00331uehc5",
+     "vid": "",
      "rank": "23"
     },
     {
@@ -14478,7 +14559,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003i4oKA336lVP.jpg",
      "mid": "002WQOUt3Xe4en",
      "albummid": "003i4oKA336lVP",
-     "vid": "z0030yrupv5",
+     "vid": "",
      "rank": "24"
     },
     {
@@ -14495,7 +14576,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002rsgQl3dGVqr.jpg",
      "mid": "001h3RI01PUYte",
      "albummid": "002rsgQl3dGVqr",
-     "vid": "h0030hvoogr",
+     "vid": "",
      "rank": "25"
     },
     {
@@ -14516,7 +14597,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000010MXbO0QnKcf.jpg",
      "mid": "001Xh4A8284fQ4",
      "albummid": "0010MXbO0QnKcf",
-     "vid": "j0030uvzdbl",
+     "vid": "",
      "rank": "26"
     },
     {
@@ -14533,7 +14614,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000023vQlD34YUAa.jpg",
      "mid": "003yLp0y29h5QZ",
      "albummid": "0023vQlD34YUAa",
-     "vid": "r00302ilq6d",
+     "vid": "",
      "rank": "27"
     },
     {
@@ -14550,7 +14631,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002AR61o4eaXgh.jpg",
      "mid": "001sU9qn2AocjS",
      "albummid": "002AR61o4eaXgh",
-     "vid": "d00306mvswz",
+     "vid": "",
      "rank": "28"
     },
     {
@@ -14584,7 +14665,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001556Sd08kZBf.jpg",
      "mid": "002ydKW91zOfGV",
      "albummid": "001556Sd08kZBf",
-     "vid": "w00309dj3of",
+     "vid": "",
      "rank": "30"
     },
     {
@@ -14601,7 +14682,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001inQ5x4YbFq2.jpg",
      "mid": "001bMhcP4EoJ2o",
      "albummid": "001inQ5x4YbFq2",
-     "vid": "e00303uahyw",
+     "vid": "",
      "rank": "31"
     },
     {
@@ -14618,7 +14699,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002vyxbJ3CFnKZ.jpg",
      "mid": "001woRni1r3jST",
      "albummid": "002vyxbJ3CFnKZ",
-     "vid": "u0030c3zxun",
+     "vid": "",
      "rank": "32"
     },
     {
@@ -14635,7 +14716,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004UQFAr2o7Bjx.jpg",
      "mid": "003TS85h0YSB5z",
      "albummid": "004UQFAr2o7Bjx",
-     "vid": "z003010yyo7",
+     "vid": "",
      "rank": "33"
     },
     {
@@ -14652,7 +14733,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001N0DaU23o8Tu.jpg",
      "mid": "001GkKfO47AeGr",
      "albummid": "001N0DaU23o8Tu",
-     "vid": "d0030po2dcc",
+     "vid": "",
      "rank": "34"
     },
     {
@@ -14669,7 +14750,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000UyBAI4aTBaV.jpg",
      "mid": "001QW64W1GhMHe",
      "albummid": "000UyBAI4aTBaV",
-     "vid": "s003072mnxz",
+     "vid": "",
      "rank": "35"
     },
     {
@@ -14707,7 +14788,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000JXikG2ZmFrQ.jpg",
      "mid": "003qKcoi1K0Qbi",
      "albummid": "000JXikG2ZmFrQ",
-     "vid": "q0030rdr6j8",
+     "vid": "",
      "rank": "37"
     },
     {
@@ -14724,7 +14805,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004BYgPS3fMtvB.jpg",
      "mid": "003cDBMW1ga7aQ",
      "albummid": "004BYgPS3fMtvB",
-     "vid": "z0030w0f4zk",
+     "vid": "",
      "rank": "38"
     },
     {
@@ -14779,7 +14860,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002sdEON2fbHUT.jpg",
      "mid": "004ZViWz1XYo0y",
      "albummid": "002sdEON2fbHUT",
-     "vid": "h0030b6go39",
+     "vid": "",
      "rank": "41"
     },
     {
@@ -14796,7 +14877,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000023vQlD34YUAa.jpg",
      "mid": "001eo71x02wzXT",
      "albummid": "0023vQlD34YUAa",
-     "vid": "v0030tjuwzl",
+     "vid": "",
      "rank": "42"
     },
     {
@@ -14813,7 +14894,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000047WI4L1aX6oF.jpg",
      "mid": "004fmDTa4Bhrgg",
      "albummid": "0047WI4L1aX6oF",
-     "vid": "i003037m32n",
+     "vid": "",
      "rank": "43"
     },
     {
@@ -14830,7 +14911,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002kpFlA1AiF7W.jpg",
      "mid": "0007K35t4CV2Dl",
      "albummid": "002kpFlA1AiF7W",
-     "vid": "d0030cjm6bl",
+     "vid": "",
      "rank": "44"
     },
     {
@@ -14847,7 +14928,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000zIb2S1KsA4A.jpg",
      "mid": "0024DNPB2csbin",
      "albummid": "000zIb2S1KsA4A",
-     "vid": "n00292jybjp",
+     "vid": "",
      "rank": "45"
     },
     {
@@ -14864,7 +14945,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003op9da1xKT97.jpg",
      "mid": "0002DB992Fq1tL",
      "albummid": "003op9da1xKT97",
-     "vid": "n0030r5ez5g",
+     "vid": "",
      "rank": "46"
     },
     {
@@ -14881,7 +14962,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002yYUb22MmYPE.jpg",
      "mid": "003E7snn2vrWqj",
      "albummid": "002yYUb22MmYPE",
-     "vid": "z0030w0f4zk",
+     "vid": "",
      "rank": "47"
     },
     {
@@ -14919,7 +15000,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000n0ch30oy0eo.jpg",
      "mid": "004Dekps2VofHi",
      "albummid": "000n0ch30oy0eo",
-     "vid": "x00306fi87a",
+     "vid": "",
      "rank": "49"
     },
     {
@@ -14936,7 +15017,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000UU6UH28Fj3M.jpg",
      "mid": "000gwirl06SMV6",
      "albummid": "000UU6UH28Fj3M",
-     "vid": "m0033aydsmt",
+     "vid": "",
      "rank": "50"
     },
     {
@@ -14953,7 +15034,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002TBPwr3dJTgA.jpg",
      "mid": "0003KyW84Er0jg",
      "albummid": "002TBPwr3dJTgA",
-     "vid": "l00307hv6nw",
+     "vid": "",
      "rank": "51"
     },
     {
@@ -14987,7 +15068,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001ZpFEj3vpHsE.jpg",
      "mid": "002q68Hh46Bbtu",
      "albummid": "001ZpFEj3vpHsE",
-     "vid": "n0030ly7tel",
+     "vid": "",
      "rank": "53"
     },
     {
@@ -15008,7 +15089,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Uhoz62lguWN.jpg",
      "mid": "0026GUpa3rzszd",
      "albummid": "002Uhoz62lguWN",
-     "vid": "e0029hqh5rl",
+     "vid": "",
      "rank": "54"
     },
     {
@@ -15029,7 +15110,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000h3cVF3klXhe.jpg",
      "mid": "003o84om3A320v",
      "albummid": "000h3cVF3klXhe",
-     "vid": "z00291im6q8",
+     "vid": "",
      "rank": "55"
     },
     {
@@ -15046,7 +15127,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003jfPxA3QWoac.jpg",
      "mid": "001F4Umd22oeiU",
      "albummid": "003jfPxA3QWoac",
-     "vid": "u0030u62n95",
+     "vid": "",
      "rank": "56"
     },
     {
@@ -15063,7 +15144,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003oPAb64HhE10.jpg",
      "mid": "002C4J8V3UPB9X",
      "albummid": "003oPAb64HhE10",
-     "vid": "m0035hcdj85",
+     "vid": "",
      "rank": "57"
     },
     {
@@ -15084,7 +15165,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002dEUit1QRife.jpg",
      "mid": "002Dopnu2Msztm",
      "albummid": "002dEUit1QRife",
-     "vid": "h0029rgvfw6",
+     "vid": "",
      "rank": "58"
     },
     {
@@ -15101,7 +15182,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000o2TBz3xnwaB.jpg",
      "mid": "002R1h0h2ISnmq",
      "albummid": "000o2TBz3xnwaB",
-     "vid": "z0030q2mu5t",
+     "vid": "",
      "rank": "59"
     },
     {
@@ -15118,7 +15199,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003BWytW1xvFnO.jpg",
      "mid": "001nbE5j0fwjJT",
      "albummid": "003BWytW1xvFnO",
-     "vid": "w00306vdsme",
+     "vid": "",
      "rank": "60"
     },
     {
@@ -15135,7 +15216,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000EIWI13phbxF.jpg",
      "mid": "001yTeBp17wyNl",
      "albummid": "000EIWI13phbxF",
-     "vid": "a0030t55lfw",
+     "vid": "",
      "rank": "61"
     },
     {
@@ -15152,7 +15233,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001NdwfR4R6JPC.jpg",
      "mid": "002Pjrra14govM",
      "albummid": "001NdwfR4R6JPC",
-     "vid": "z0030u1k7j3",
+     "vid": "",
      "rank": "62"
     },
     {
@@ -15173,7 +15254,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003XJzxp0Ven6B.jpg",
      "mid": "003vEEwz1Ole3i",
      "albummid": "003XJzxp0Ven6B",
-     "vid": "e0030wqlat6",
+     "vid": "",
      "rank": "63"
     },
     {
@@ -15207,7 +15288,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000s2AR834wssm.jpg",
      "mid": "000Uv0fe0vYg6l",
      "albummid": "000s2AR834wssm",
-     "vid": "r0030mzgyx3",
+     "vid": "",
      "rank": "65"
     },
     {
@@ -15224,7 +15305,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002s9cGx3fdkft.jpg",
      "mid": "000By7Jv3rb739",
      "albummid": "002s9cGx3fdkft",
-     "vid": "l00303cpkni",
+     "vid": "",
      "rank": "66"
     },
     {
@@ -15241,7 +15322,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001yJUlP1IQPBo.jpg",
      "mid": "002ya1ey2yGWRI",
      "albummid": "001yJUlP1IQPBo",
-     "vid": "010d8moU2Ppohp",
+     "vid": "",
      "rank": "67"
     },
     {
@@ -15270,7 +15351,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004QyQ6P0DFLlR.jpg",
      "mid": "0014MIxL3HgU1J",
      "albummid": "004QyQ6P0DFLlR",
-     "vid": "w0030ie5fe2",
+     "vid": "",
      "rank": "68"
     },
     {
@@ -15287,7 +15368,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002qz9240ImgjD.jpg",
      "mid": "001GK50l2SwbVP",
      "albummid": "002qz9240ImgjD",
-     "vid": "r0030xffcg8",
+     "vid": "",
      "rank": "69"
     },
     {
@@ -15304,7 +15385,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003E4UM03L9rZL.jpg",
      "mid": "004DZHoN1wNYen",
      "albummid": "003E4UM03L9rZL",
-     "vid": "000BonY53vhkj1",
+     "vid": "",
      "rank": "70"
     },
     {
@@ -15329,7 +15410,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002XwsTa4FYrhx.jpg",
      "mid": "0035Ag6V219jYH",
      "albummid": "002XwsTa4FYrhx",
-     "vid": "x0030r0ujjd",
+     "vid": "",
      "rank": "71"
     },
     {
@@ -15346,7 +15427,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004NtZHQ1m3qSj.jpg",
      "mid": "004Wn2S62dGpDN",
      "albummid": "004NtZHQ1m3qSj",
-     "vid": "j0029fisoyt",
+     "vid": "",
      "rank": "72"
     },
     {
@@ -15363,7 +15444,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000023vQlD34YUAa.jpg",
      "mid": "002K1rjN1EvOWM",
      "albummid": "0023vQlD34YUAa",
-     "vid": "o00325kw2fa",
+     "vid": "",
      "rank": "73"
     },
     {
@@ -15380,7 +15461,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002gBryX1lS7et.jpg",
      "mid": "000sR6HB0bUgNy",
      "albummid": "002gBryX1lS7et",
-     "vid": "q0030e9zylh",
+     "vid": "",
      "rank": "74"
     },
     {
@@ -15414,7 +15495,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000L8bNC0sT90C.jpg",
      "mid": "001sTnlO1aEAIg",
      "albummid": "000L8bNC0sT90C",
-     "vid": "x0031di951u",
+     "vid": "",
      "rank": "76"
     },
     {
@@ -15431,7 +15512,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003i4oKA336lVP.jpg",
      "mid": "000d8djO1T2JQg",
      "albummid": "003i4oKA336lVP",
-     "vid": "m0030g99isj",
+     "vid": "",
      "rank": "77"
     },
     {
@@ -15448,7 +15529,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Yb7Ag0XKLXI.jpg",
      "mid": "0020TRBb1ALKLe",
      "albummid": "000Yb7Ag0XKLXI",
-     "vid": "e0033i0oauu",
+     "vid": "",
      "rank": "78"
     },
     {
@@ -15465,7 +15546,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003TCUZp0Eq1vj.jpg",
      "mid": "004Pq87R4Yz0dh",
      "albummid": "003TCUZp0Eq1vj",
-     "vid": "u0029cpp9of",
+     "vid": "",
      "rank": "79"
     },
     {
@@ -15482,7 +15563,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001oqfD407C4lT.jpg",
      "mid": "003Y8WAb1Xiuw3",
      "albummid": "001oqfD407C4lT",
-     "vid": "c0030bnf2ku",
+     "vid": "",
      "rank": "80"
     },
     {
@@ -15507,7 +15588,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000faMYn3Eaakj.jpg",
      "mid": "001q63Hs1X7Ls9",
      "albummid": "000faMYn3Eaakj",
-     "vid": "m0029rk6rfz",
+     "vid": "",
      "rank": "81"
     },
     {
@@ -15545,7 +15626,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001PsiIF2M5INF.jpg",
      "mid": "0046iqli4JRAYa",
      "albummid": "001PsiIF2M5INF",
-     "vid": "m002943z7cj",
+     "vid": "",
      "rank": "83"
     },
     {
@@ -15596,7 +15677,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000bbLxs43gVG3.jpg",
      "mid": "0027wVSy0NEfsH",
      "albummid": "000bbLxs43gVG3",
-     "vid": "i0030p9qg2b",
+     "vid": "",
      "rank": "86"
     },
     {
@@ -15613,7 +15694,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000023vQlD34YUAa.jpg",
      "mid": "001u2xYk2Yo10d",
      "albummid": "0023vQlD34YUAa",
-     "vid": "d0030jdayzg",
+     "vid": "",
      "rank": "87"
     },
     {
@@ -15647,7 +15728,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002nnluM3AS8RR.jpg",
      "mid": "004fnB2F482Ucw",
      "albummid": "002nnluM3AS8RR",
-     "vid": "p0030xod3ll",
+     "vid": "",
      "rank": "89"
     },
     {
@@ -15689,7 +15770,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001NdwfR4R6JPC.jpg",
      "mid": "001EwJjh0gNHzI",
      "albummid": "001NdwfR4R6JPC",
-     "vid": "y0030set9b7",
+     "vid": "",
      "rank": "91"
     },
     {
@@ -15710,7 +15791,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003tIkYN1oZKia.jpg",
      "mid": "0043fsBf2cDhRC",
      "albummid": "003tIkYN1oZKia",
-     "vid": "k0030oxrokq",
+     "vid": "",
      "rank": "92"
     },
     {
@@ -15744,7 +15825,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000008NFqf1IesxP.jpg",
      "mid": "002IDUDk2LKdZ3",
      "albummid": "0008NFqf1IesxP",
-     "vid": "r0034jutisi",
+     "vid": "",
      "rank": "94"
     },
     {
@@ -15778,7 +15859,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001jOPNz3fybyo.jpg",
      "mid": "003IgNsm2seu1Z",
      "albummid": "001jOPNz3fybyo",
-     "vid": "j0029i3pvn0",
+     "vid": "",
      "rank": "96"
     },
     {
@@ -15812,7 +15893,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000023vQlD34YUAa.jpg",
      "mid": "001pViU32tUGnY",
      "albummid": "0023vQlD34YUAa",
-     "vid": "c0031lbbldy",
+     "vid": "",
      "rank": "98"
     },
     {
@@ -15829,7 +15910,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000023vQlD34YUAa.jpg",
      "mid": "003RkemM12sSzp",
      "albummid": "0023vQlD34YUAa",
-     "vid": "f0031vc4i73",
+     "vid": "",
      "rank": "99"
     },
     {
@@ -15846,7 +15927,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002212hM4R5UA1.jpg",
      "mid": "001K6JXM15uxPK",
      "albummid": "002212hM4R5UA1",
-     "vid": "x0030oxqptp",
+     "vid": "",
      "rank": "100"
     }
    ]
@@ -15870,7 +15951,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000fE6OB1bWCSk.jpg",
      "mid": "001C5QWr4bvY1A",
      "albummid": "000fE6OB1bWCSk",
-     "vid": "003DFdKV0vNRaE",
+     "vid": "",
      "rank": "1"
     },
     {
@@ -15980,7 +16061,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003aQDFI0dskN4.jpg",
      "mid": "004JzQDk0atTvs",
      "albummid": "003aQDFI0dskN4",
-     "vid": "012JtEUV2OTzrq",
+     "vid": "",
      "rank": "7"
     },
     {
@@ -16337,7 +16418,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001we6oL1LhqRk.jpg",
      "mid": "003FTSHw0AAWBX",
      "albummid": "001we6oL1LhqRk",
-     "vid": "001w6cGo4blmMW",
+     "vid": "",
      "rank": "24"
     },
     {
@@ -16523,7 +16604,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004bGiq72VxoEM.jpg",
      "mid": "001bvNxO11TewQ",
      "albummid": "004bGiq72VxoEM",
-     "vid": "000GHnus3Gj2gq",
+     "vid": "",
      "rank": "34"
     },
     {
@@ -16739,7 +16820,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001dxrWo0ISfH9.jpg",
      "mid": "000FfGmL0s8nEe",
      "albummid": "001dxrWo0ISfH9",
-     "vid": "002edSrh0Qc771",
+     "vid": "",
      "rank": "46"
     },
     {
@@ -16773,7 +16854,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001XKnH81jf4EH.jpg",
      "mid": "0030Eo2a2uXsow",
      "albummid": "001XKnH81jf4EH",
-     "vid": "00193nJa0oZRNY",
+     "vid": "",
      "rank": "48"
     },
     {
@@ -16832,7 +16913,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000KZ2t11PVRz0.jpg",
      "mid": "002OcYuc3TCupU",
      "albummid": "000KZ2t11PVRz0",
-     "vid": "001xx0s60MVxc9",
+     "vid": "",
      "rank": "51"
     },
     {
@@ -16870,7 +16951,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001MNdgF2RZxVX.jpg",
      "mid": "000V4K2c3meg78",
      "albummid": "001MNdgF2RZxVX",
-     "vid": "003HvTCz1XTobe",
+     "vid": "",
      "rank": "53"
     },
     {
@@ -16925,7 +17006,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002LeoBj3oUQeZ.jpg",
      "mid": "003L0drw03Qtpz",
      "albummid": "002LeoBj3oUQeZ",
-     "vid": "002Gqemb1kBy3N",
+     "vid": "",
      "rank": "56"
     },
     {
@@ -17275,7 +17356,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000021qn1g0tjuaG.jpg",
      "mid": "000W78CI386X8X",
      "albummid": "0021qn1g0tjuaG",
-     "vid": "i0032l08ixw",
+     "vid": "",
      "rank": "74"
     },
     {
@@ -17368,7 +17449,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000224Wzr3tYYue.jpg",
      "mid": "000DU5lv0XypdV",
      "albummid": "00224Wzr3tYYue",
-     "vid": "004NzKRl2kmxp2",
+     "vid": "",
      "rank": "79"
     },
     {
@@ -17385,7 +17466,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000000XFF02v8PBC.jpg",
      "mid": "001gwjl30GxX54",
      "albummid": "0000XFF02v8PBC",
-     "vid": "001WAQoV0hevzz",
+     "vid": "",
      "rank": "80"
     },
     {
@@ -17461,7 +17542,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002pWapr2pzTLR.jpg",
      "mid": "001SsHxw1Tuxs9",
      "albummid": "002pWapr2pzTLR",
-     "vid": "000yBDJG3zY2pA",
+     "vid": "",
      "rank": "84"
     },
     {
@@ -17533,7 +17614,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003vh6MS2fUxkx.jpg",
      "mid": "004d0UhG3Y5wiW",
      "albummid": "003vh6MS2fUxkx",
-     "vid": "g00179rwfyw",
+     "vid": "",
      "rank": "88"
     },
     {
@@ -17703,7 +17784,7 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001cJxnb2zQfXJ.jpg",
      "mid": "001LWNmZ1ix9S9",
      "albummid": "001cJxnb2zQfXJ",
-     "vid": "000HodbX1qGytb",
+     "vid": "",
      "rank": "98"
     },
     {
