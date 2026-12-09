@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:04:26Z",
+ "updated": "2026-12-09T13:06:33Z",
  "hotkeys": [
   {
    "k": "我们的歌",
@@ -4769,7 +4769,7 @@
      "rank": "268"
     },
     {
-     "title": "赤と青",
+     "title": "赤と青 (赤与青)",
      "singer": "ROTH BART BARON (ロットバルトバロン)",
      "singers": [
       {
@@ -8011,7 +8011,7 @@
      "rank": "8792"
     },
     {
-     "title": "赤と青",
+     "title": "赤と青 (赤与青)",
      "singer": "ROTH BART BARON (ロットバルトバロン)",
      "singers": [
       {
@@ -8166,23 +8166,6 @@
      "albummid": "0041nJMw4J6S1o",
      "vid": "",
      "rank": "30801"
-    },
-    {
-     "title": "敷衍（你为何认为我太敷衍） (你为何认为我太敷衍)",
-     "singer": "MAX VP",
-     "singers": [
-      {
-       "name": "MAX VP",
-       "mid": "004P9fDP1tOORX"
-      }
-     ],
-     "album": "到底怎样才能把你接住hold",
-     "duration": 199,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ghkrw3nbH6f.jpg",
-     "mid": "001zAZdV0CuEUn",
-     "albummid": "003ghkrw3nbH6f",
-     "vid": "",
-     "rank": "5895"
     },
     {
      "title": "Right Now",
@@ -8853,6 +8836,23 @@
      "albummid": "001Dp4r216cqJL",
      "vid": "",
      "rank": "26431"
+    },
+    {
+     "title": "谢谢陪我这些年",
+     "singer": "项乐宏",
+     "singers": [
+      {
+       "name": "项乐宏",
+       "mid": "0007eRjV1qyIFH"
+      }
+     ],
+     "album": "谢谢陪我这些年",
+     "duration": 218,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001I170y3xbVda.jpg",
+     "mid": "003WQwer2mQyK1",
+     "albummid": "001I170y3xbVda",
+     "vid": "",
+     "rank": "4217"
     }
    ]
   },
