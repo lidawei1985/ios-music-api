@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-10T04:30:01Z",
- "hotkeys": [],
+ "updated": "2026-12-10T07:40:34Z",
+ "hotkeys": [
+  {
+   "k": "我们的歌",
+   "n": 765562
+  },
+  {
+   "k": "冰雪奇缘2",
+   "n": 587404
+  },
+  {
+   "k": "张杰",
+   "n": 323823
+  },
+  {
+   "k": "桥边姑娘",
+   "n": 287637
+  },
+  {
+   "k": "星辰大海",
+   "n": 202868
+  },
+  {
+   "k": "哪咤 李宇春",
+   "n": 192652
+  },
+  {
+   "k": "左手指月",
+   "n": 164609
+  },
+  {
+   "k": "邓紫棋",
+   "n": 155475
+  },
+  {
+   "k": "酒醉的蝴蝶",
+   "n": 154236
+  },
+  {
+   "k": "左肩",
+   "n": 139814
+  },
+  {
+   "k": "从前有座灵剑山",
+   "n": 133861
+  },
+  {
+   "k": "下山",
+   "n": 122423
+  },
+  {
+   "k": "肖战",
+   "n": 107837
+  },
+  {
+   "k": "DANCE MONKEY",
+   "n": 103401
+  },
+  {
+   "k": "句号",
+   "n": 76584
+  },
+  {
+   "k": "冰雪奇缘",
+   "n": 76530
+  },
+  {
+   "k": "心似烟火",
+   "n": 69945
+  },
+  {
+   "k": "酒醉的蝴蝶原唱",
+   "n": 69664
+  },
+  {
+   "k": "句号邓紫棋",
+   "n": 68767
+  },
+  {
+   "k": "IU",
+   "n": 67439
+  }
+ ],
  "lists": [
   {
    "topid": "26",
@@ -5370,23 +5451,6 @@
      "rank": "85071"
     },
     {
-     "title": "冷空气的气味 掺杂些许心碎",
-     "singer": "小壮壮",
-     "singers": [
-      {
-       "name": "小壮壮",
-       "mid": "000u4wGZ0skPoy"
-      }
-     ],
-     "album": "冷空气的气味 掺杂些许心碎",
-     "duration": 148,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001A4pmS1OZ0Kq.jpg",
-     "mid": "003EpPSa2cEf20",
-     "albummid": "001A4pmS1OZ0Kq",
-     "vid": "",
-     "rank": "93828"
-    },
-    {
      "title": "一眼万年",
      "singer": "林俊杰",
      "singers": [
@@ -7017,6 +7081,27 @@
      "albummid": "004J4JeB3MndvQ",
      "vid": "",
      "rank": "28024"
+    },
+    {
+     "title": "espero (等着你)",
+     "singer": "曼尼洛夫/小白羊HUSH",
+     "singers": [
+      {
+       "name": "曼尼洛夫",
+       "mid": "003THIs406yqwv"
+      },
+      {
+       "name": "小白羊HUSH",
+       "mid": "000yY2Py1QXQv0"
+      }
+     ],
+     "album": "espero (等着你)",
+     "duration": 230,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mI1074dQXJ3.jpg",
+     "mid": "001SiaON0TGTt7",
+     "albummid": "002mI1074dQXJ3",
+     "vid": "",
+     "rank": "18101"
     }
    ]
   },
@@ -15905,23 +15990,6 @@
    "count": 100,
    "songs": [
     {
-     "title": "DEPENDS",
-     "singer": "XG",
-     "singers": [
-      {
-       "name": "XG",
-       "mid": "001SMJiK1x8lKY"
-      }
-     ],
-     "album": "DEPENDS",
-     "duration": 185,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000fE6OB1bWCSk.jpg",
-     "mid": "001C5QWr4bvY1A",
-     "albummid": "000fE6OB1bWCSk",
-     "vid": "",
-     "rank": "1"
-    },
-    {
      "title": "Go Easy",
      "singer": "Dua Lipa",
      "singers": [
@@ -15936,69 +16004,10 @@
      "mid": "004ZbbXy0m3phA",
      "albummid": "003UXrYG3rN3w0",
      "vid": "",
-     "rank": "2"
+     "rank": "1"
     },
     {
-     "title": "Dients",
-     "singer": "Nicholas Witt",
-     "singers": [
-      {
-       "name": "Nicholas Witt",
-       "mid": "003eco0E0pYPtk"
-      }
-     ],
-     "album": "Dients",
-     "duration": 124,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003j84cO17uN6R.jpg",
-     "mid": "0036C2Mm3RjeMd",
-     "albummid": "003j84cO17uN6R",
-     "vid": "",
-     "rank": "3"
-    },
-    {
-     "title": "西西亚，登上舞台！ (Cicia, Take The Stage!)",
-     "singer": "Grace Kinstler/无限暖暖/FoldEcho",
-     "singers": [
-      {
-       "name": "Grace Kinstler",
-       "mid": "001YmgK30dSCyK"
-      },
-      {
-       "name": "无限暖暖",
-       "mid": "003XFeRM1OqW2Z"
-      },
-      {
-       "name": "FoldEcho",
-       "mid": "004YZlIA1drQH5"
-      }
-     ],
-     "album": "西西亚，登上舞台！",
-     "duration": 189,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001FN7RF0Z0kVx.jpg",
-     "mid": "004CCfkz0Nm3N9",
-     "albummid": "001FN7RF0Z0kVx",
-     "vid": "",
-     "rank": "4"
-    },
-    {
-     "title": "An Hour With You",
-     "singer": "Gregory Porter",
-     "singers": [
-      {
-       "name": "Gregory Porter",
-       "mid": "002BSrMK3zPJ2S"
-      }
-     ],
-     "album": "An Hour With You",
-     "duration": 244,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000002KDed2ZdTdr.jpg",
-     "mid": "001UKdoq39KmMR",
-     "albummid": "0002KDed2ZdTdr",
-     "vid": "",
-     "rank": "5"
-    },
-    {
-     "title": "Crazy For You",
+     "title": "Calico Christmas",
      "singer": "Lana Del Rey",
      "singers": [
       {
@@ -16006,181 +16015,34 @@
        "mid": "0040HbAd0HG7N5"
       }
      ],
-     "album": "Grand Theft Auto VI: The Album (Explicit)",
-     "duration": 223,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003UXrYG3rN3w0.jpg",
-     "mid": "004bvNVI1I5mpF",
-     "albummid": "003UXrYG3rN3w0",
+     "album": "Calico Christmas",
+     "duration": 257,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000032fs221MuxVP.jpg",
+     "mid": "003gpjxh3a5lWH",
+     "albummid": "0032fs221MuxVP",
      "vid": "",
-     "rank": "6"
+     "rank": "2"
     },
     {
-     "title": "Say My Name",
-     "singer": "Mike Candys",
+     "title": "CENTERSTAGE (feat. Roy Blair) (Explicit)",
+     "singer": "Don Toliver/Roy Blair",
      "singers": [
       {
-       "name": "Mike Candys",
-       "mid": "001GxgEP0IlucW"
-      }
-     ],
-     "album": "Say My Name",
-     "duration": 134,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003aQDFI0dskN4.jpg",
-     "mid": "004JzQDk0atTvs",
-     "albummid": "003aQDFI0dskN4",
-     "vid": "",
-     "rank": "7"
-    },
-    {
-     "title": "Good Karma (Explicit)",
-     "singer": "ARDN",
-     "singers": [
-      {
-       "name": "ARDN",
-       "mid": "000wuM4E1ceO0q"
-      }
-     ],
-     "album": "Good Karma (Explicit)",
-     "duration": 187,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000043G6Qv4830CN.jpg",
-     "mid": "000vYMcT08sJ8N",
-     "albummid": "0043G6Qv4830CN",
-     "vid": "",
-     "rank": "8"
-    },
-    {
-     "title": "NEON ON MY SKIN",
-     "singer": "VTSTYOY/AJIYEMA/阿吉野马/L4NE",
-     "singers": [
-      {
-       "name": "VTSTYOY",
-       "mid": "000hgEis3IU4bW"
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
       },
       {
-       "name": "AJIYEMA",
-       "mid": "002yHy8v2obxv4"
-      },
-      {
-       "name": "阿吉野马",
-       "mid": "004IgE0H0aUARH"
-      },
-      {
-       "name": "L4NE",
-       "mid": "003vAvh62inbES"
+       "name": "Roy Blair",
+       "mid": "001ZDsu111jqeW"
       }
      ],
-     "album": "Almost Over You",
-     "duration": 211,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003s7WyN2eYgv9.jpg",
-     "mid": "002rD9CD2qFnvm",
-     "albummid": "003s7WyN2eYgv9",
+     "album": "NITROUS (Explicit)",
+     "duration": 135,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "004JzCbO339X62",
+     "albummid": "004ajDzx1tuqHe",
      "vid": "",
-     "rank": "9"
-    },
-    {
-     "title": "Never Let The Moment Fade1",
-     "singer": "VTSTYOY/AJIYEMA/阿吉野马/L4NE",
-     "singers": [
-      {
-       "name": "VTSTYOY",
-       "mid": "000hgEis3IU4bW"
-      },
-      {
-       "name": "AJIYEMA",
-       "mid": "002yHy8v2obxv4"
-      },
-      {
-       "name": "阿吉野马",
-       "mid": "004IgE0H0aUARH"
-      },
-      {
-       "name": "L4NE",
-       "mid": "003vAvh62inbES"
-      }
-     ],
-     "album": "Almost Over You",
-     "duration": 174,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003s7WyN2eYgv9.jpg",
-     "mid": "000JAHaQ0DLMEi",
-     "albummid": "003s7WyN2eYgv9",
-     "vid": "",
-     "rank": "10"
-    },
-    {
-     "title": "Starting From Zero (feat. Michael McDonald)",
-     "singer": "Justice/Michael Mcdonald",
-     "singers": [
-      {
-       "name": "Justice",
-       "mid": "002jTl5U0dQmfC"
-      },
-      {
-       "name": "Michael Mcdonald",
-       "mid": "0017wo1I0NgdrB"
-      }
-     ],
-     "album": "Grand Theft Auto VI: The Album (Explicit)",
-     "duration": 189,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003UXrYG3rN3w0.jpg",
-     "mid": "003HUtWg17DiNu",
-     "albummid": "003UXrYG3rN3w0",
-     "vid": "",
-     "rank": "11"
-    },
-    {
-     "title": "SIN RETROCEDER",
-     "singer": "bxkq/axeos",
-     "singers": [
-      {
-       "name": "bxkq",
-       "mid": "001kgmeq3LYGit"
-      },
-      {
-       "name": "axeos",
-       "mid": "000T0iKn06Uong"
-      }
-     ],
-     "album": "SIN RETROCEDER",
-     "duration": 93,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ZYlI83PG4KT.jpg",
-     "mid": "002UXbu23CEZLs",
-     "albummid": "004ZYlI83PG4KT",
-     "vid": "",
-     "rank": "12"
-    },
-    {
-     "title": "Just Because",
-     "singer": "Christopher",
-     "singers": [
-      {
-       "name": "Christopher",
-       "mid": "002KE8fC4FYzsy"
-      }
-     ],
-     "album": "나인 투 식스 OST Part.2 (Nine to Six, Pt. 2 (Original Soundtrack))",
-     "duration": 190,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mtagQ1aidt9.jpg",
-     "mid": "0008Juwh0GIYbm",
-     "albummid": "002mtagQ1aidt9",
-     "vid": "",
-     "rank": "13"
-    },
-    {
-     "title": "Morning Song of Love",
-     "singer": "Gregory Porter",
-     "singers": [
-      {
-       "name": "Gregory Porter",
-       "mid": "002BSrMK3zPJ2S"
-      }
-     ],
-     "album": "Morning Song of Love",
-     "duration": 348,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004L5Un00zLzpg.jpg",
-     "mid": "0047kDyW1di3V0",
-     "albummid": "004L5Un00zLzpg",
-     "vid": "",
-     "rank": "14"
+     "rank": "3"
     },
     {
      "title": "Smalltown Boy",
@@ -16201,74 +16063,74 @@
      "mid": "00086aiq19tWUP",
      "albummid": "002wmyGC38lOuI",
      "vid": "",
-     "rank": "15"
+     "rank": "4"
     },
     {
-     "title": "MONTAGEM SEM PARA (DOUYIN VERSION)",
-     "singer": "DJ FKU/DJ MOIGUS/DJ PETYA/CHAXZER",
+     "title": "SOLITAIRE",
+     "singer": "Alan Walker/Khalid/Era",
      "singers": [
       {
-       "name": "DJ FKU",
-       "mid": "003uMExd4TQMNj"
+       "name": "Alan Walker",
+       "mid": "0020PeOh4ZaCw1"
       },
       {
-       "name": "DJ MOIGUS",
-       "mid": "000zlDEk0uFS6t"
+       "name": "Khalid",
+       "mid": "001oNiEK0wYQqH"
       },
       {
-       "name": "DJ PETYA",
-       "mid": "004Aq9R23qUXke"
-      },
-      {
-       "name": "CHAXZER",
-       "mid": "0016zDTA3zm2od"
+       "name": "Era",
+       "mid": "0037i1Fj1EKCOx"
       }
      ],
-     "album": "MONTAGEM SEM PARA (DOUYIN VERSION)",
-     "duration": 105,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001VE5ea49IoKv.jpg",
-     "mid": "003hBg374AfAAC",
-     "albummid": "001VE5ea49IoKv",
+     "album": "SOLITAIRE",
+     "duration": 209,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eQJJ00QWGR3.jpg",
+     "mid": "002yDy8C2KDiMK",
+     "albummid": "000eQJJ00QWGR3",
      "vid": "",
-     "rank": "16"
+     "rank": "5"
     },
     {
-     "title": "Public Figure (Explicit)",
-     "singer": "Lil Tjay",
+     "title": "VOGUE (feat. Tame Impala & FKA Twigs) (Explicit)",
+     "singer": "Don Toliver/Tame Impala/FKA twigs",
      "singers": [
       {
-       "name": "Lil Tjay",
-       "mid": "000wdSg506bMOy"
-      }
-     ],
-     "album": "Intro / Public Figure (Explicit)",
-     "duration": 181,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002lhU3K0FvNBg.jpg",
-     "mid": "0004GrP40eljYw",
-     "albummid": "002lhU3K0FvNBg",
-     "vid": "",
-     "rank": "17"
-    },
-    {
-     "title": "There's No Goin' Back",
-     "singer": "BEAUZ/Triángel",
-     "singers": [
-      {
-       "name": "BEAUZ",
-       "mid": "002h7GUY01YCG9"
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
       },
       {
-       "name": "Triángel",
-       "mid": "003Ossbt0rCVZV"
+       "name": "Tame Impala",
+       "mid": "004PHovo0nzKcl"
+      },
+      {
+       "name": "FKA twigs",
+       "mid": "002e3BK111BsKF"
       }
      ],
-     "album": "There's No Goin' Back",
-     "duration": 151,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002NZD4B3uMWv8.jpg",
-     "mid": "001JiwVN3RUme6",
-     "albummid": "002NZD4B3uMWv8",
+     "album": "NITROUS (Explicit)",
+     "duration": 187,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "0033LiMR27SjjP",
+     "albummid": "004ajDzx1tuqHe",
      "vid": "",
-     "rank": "18"
+     "rank": "6"
+    },
+    {
+     "title": "Don't You Stop It",
+     "singer": "Cristian Marchi",
+     "singers": [
+      {
+       "name": "Cristian Marchi",
+       "mid": "004HzOUv0LdhVL"
+      }
+     ],
+     "album": "Don't You Stop It",
+     "duration": 169,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RZQ71446Q8c.jpg",
+     "mid": "0041osGz0ABETM",
+     "albummid": "003RZQ71446Q8c",
+     "vid": "",
+     "rank": "7"
     },
     {
      "title": "Narcissist (feat. Viuta)",
@@ -16289,104 +16151,7 @@
      "mid": "002I5smO0rSSBp",
      "albummid": "0009aBaB4QktT3",
      "vid": "",
-     "rank": "19"
-    },
-    {
-     "title": "My Body Isn't Ready",
-     "singer": "Mentol/ADEN",
-     "singers": [
-      {
-       "name": "Mentol",
-       "mid": "000Ap73N1geBqH"
-      },
-      {
-       "name": "ADEN",
-       "mid": "0000WBta4fwKPb"
-      }
-     ],
-     "album": "My Body Isn't Ready",
-     "duration": 141,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RtkON0WgmF5.jpg",
-     "mid": "0015R5171Qyht3",
-     "albummid": "003RtkON0WgmF5",
-     "vid": "",
-     "rank": "20"
-    },
-    {
-     "title": "DJ Got Us Fallin' In Love",
-     "singer": "Mentol/Juliet",
-     "singers": [
-      {
-       "name": "Mentol",
-       "mid": "000Ap73N1geBqH"
-      },
-      {
-       "name": "Juliet",
-       "mid": "0006mND31S4yJq"
-      }
-     ],
-     "album": "DJ Got Us Fallin' In Love",
-     "duration": 192,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003I7a3e0UTKqg.jpg",
-     "mid": "000NZVmB0PDidc",
-     "albummid": "003I7a3e0UTKqg",
-     "vid": "",
-     "rank": "21"
-    },
-    {
-     "title": "INSECURITIES",
-     "singer": "bxkq/DJ MIETRA",
-     "singers": [
-      {
-       "name": "bxkq",
-       "mid": "001kgmeq3LYGit"
-      },
-      {
-       "name": "DJ MIETRA",
-       "mid": "001PCcXB0q6QtX"
-      }
-     ],
-     "album": "INSECURITIES",
-     "duration": 116,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001sesqw4T4AVA.jpg",
-     "mid": "000R544i1ej1v0",
-     "albummid": "001sesqw4T4AVA",
-     "vid": "",
-     "rank": "22"
-    },
-    {
-     "title": "S.A.D",
-     "singer": "XG",
-     "singers": [
-      {
-       "name": "XG",
-       "mid": "001SMJiK1x8lKY"
-      }
-     ],
-     "album": "DEPENDS",
-     "duration": 202,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000fE6OB1bWCSk.jpg",
-     "mid": "004UGHtr2eRTPg",
-     "albummid": "000fE6OB1bWCSk",
-     "vid": "",
-     "rank": "23"
-    },
-    {
-     "title": "Another Year",
-     "singer": "James Blunt",
-     "singers": [
-      {
-       "name": "James Blunt",
-       "mid": "000OYo204PAGqw"
-      }
-     ],
-     "album": "Another Year",
-     "duration": 225,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001we6oL1LhqRk.jpg",
-     "mid": "003FTSHw0AAWBX",
-     "albummid": "001we6oL1LhqRk",
-     "vid": "",
-     "rank": "24"
+     "rank": "8"
     },
     {
      "title": "Falling Slowly",
@@ -16403,58 +16168,121 @@
      "mid": "003KluMR2uhsYz",
      "albummid": "002vhQU71SbYnM",
      "vid": "",
-     "rank": "25"
+     "rank": "9"
     },
     {
-     "title": "Feel Only Love 2027",
-     "singer": "Klaas",
+     "title": "Crazy For You",
+     "singer": "Lana Del Rey",
      "singers": [
       {
-       "name": "Klaas",
-       "mid": "00420lwO1IOHVx"
+       "name": "Lana Del Rey",
+       "mid": "0040HbAd0HG7N5"
       }
      ],
-     "album": "Feel Only Love 2027",
-     "duration": 133,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002D12qA04AZQ1.jpg",
-     "mid": "002aytFt2OlyqC",
-     "albummid": "002D12qA04AZQ1",
+     "album": "Grand Theft Auto VI: The Album (Explicit)",
+     "duration": 223,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003UXrYG3rN3w0.jpg",
+     "mid": "004bvNVI1I5mpF",
+     "albummid": "003UXrYG3rN3w0",
      "vid": "",
-     "rank": "26"
+     "rank": "10"
     },
     {
-     "title": "stuck on you",
-     "singer": "Haley Smalls",
+     "title": "left/right",
+     "singer": "Ely Oaks/Lavinia",
      "singers": [
       {
-       "name": "Haley Smalls",
-       "mid": "003LlIFu2KzVx6"
+       "name": "Ely Oaks",
+       "mid": "002MkvMW3owbyJ"
+      },
+      {
+       "name": "Lavinia",
+       "mid": "001l30GU1hKjlv"
       }
      ],
-     "album": "stuck on you",
-     "duration": 207,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001YNko80A7sxx.jpg",
-     "mid": "001i2TD23OGhvH",
-     "albummid": "001YNko80A7sxx",
+     "album": "left/right",
+     "duration": 115,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003lpOy62jnLiu.jpg",
+     "mid": "000hSHQX2Zi3wr",
+     "albummid": "003lpOy62jnLiu",
      "vid": "",
-     "rank": "27"
+     "rank": "11"
     },
     {
-     "title": "Potential",
-     "singer": "salem ilese",
+     "title": "Nothing But This",
+     "singer": "Afrojack/Bart B More",
      "singers": [
       {
-       "name": "salem ilese",
-       "mid": "002NzmN34bNTLd"
+       "name": "Afrojack",
+       "mid": "000C83oK0HBrYo"
+      },
+      {
+       "name": "Bart B More",
+       "mid": "003jWFqA2yM3ef"
       }
      ],
-     "album": "(I Should Probably Let You Go)",
+     "album": "Nothing But This",
+     "duration": 138,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002lpoM50gwdKE.jpg",
+     "mid": "004Jyyvd0P3GeB",
+     "albummid": "002lpoM50gwdKE",
+     "vid": "",
+     "rank": "12"
+    },
+    {
+     "title": "NEW LIFE (feat. Ye)",
+     "singer": "Don Toliver/Ye (侃爷)",
+     "singers": [
+      {
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
+      },
+      {
+       "name": "Ye (侃爷)",
+       "mid": "0023MslA1UR6YR"
+      }
+     ],
+     "album": "NITROUS (Explicit)",
+     "duration": 231,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "000jMskL2T5DAd",
+     "albummid": "004ajDzx1tuqHe",
+     "vid": "",
+     "rank": "13"
+    },
+    {
+     "title": "Everyone's Invited",
+     "singer": "Mark Ambor",
+     "singers": [
+      {
+       "name": "Mark Ambor",
+       "mid": "000HGDVm3tsn7S"
+      }
+     ],
+     "album": "East Houston Tapes",
      "duration": 150,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000456V8V3KFbG3.jpg",
-     "mid": "004DjLko4O0Yzv",
-     "albummid": "00456V8V3KFbG3",
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000005bLrN33vZK6.jpg",
+     "mid": "001xdYYK4dZsfN",
+     "albummid": "0005bLrN33vZK6",
      "vid": "",
-     "rank": "28"
+     "rank": "14"
+    },
+    {
+     "title": "Got U Speed",
+     "singer": "Nicholas Witt",
+     "singers": [
+      {
+       "name": "Nicholas Witt",
+       "mid": "003eco0E0pYPtk"
+      }
+     ],
+     "album": "Got U",
+     "duration": 147,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004DkVzz1QL3PN.jpg",
+     "mid": "002Gi4LK2gvIwi",
+     "albummid": "004DkVzz1QL3PN",
+     "vid": "",
+     "rank": "15"
     },
     {
      "title": "The Book",
@@ -16479,28 +16307,150 @@
      "mid": "001mQXmu4TKrle",
      "albummid": "003sOrwd2GWMUj",
      "vid": "",
-     "rank": "29"
+     "rank": "16"
     },
     {
-     "title": "Nothing But This",
-     "singer": "Afrojack/Bart B More",
+     "title": "Never Say Lose (Slap House)",
+     "singer": "Now O Beat/Ли Цзясин",
      "singers": [
       {
-       "name": "Afrojack",
-       "mid": "000C83oK0HBrYo"
+       "name": "Now O Beat",
+       "mid": "003rm1Gr3LanWN"
       },
       {
-       "name": "Bart B More",
-       "mid": "003jWFqA2yM3ef"
+       "name": "Ли Цзясин",
+       "mid": "000MLCFF3TYwhE"
       }
      ],
-     "album": "Nothing But This",
-     "duration": 138,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002lpoM50gwdKE.jpg",
-     "mid": "004Jyyvd0P3GeB",
-     "albummid": "002lpoM50gwdKE",
+     "album": "Never Say Lose",
+     "duration": 131,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000009yOy813Df79.jpg",
+     "mid": "003UOfUS17PMPE",
+     "albummid": "0009yOy813Df79",
      "vid": "",
-     "rank": "30"
+     "rank": "17"
+    },
+    {
+     "title": "Joy to the World(Live at The Cathedral of St. John The Divine (Remastered 2024))",
+     "singer": "Mariah Carey",
+     "singers": [
+      {
+       "name": "Mariah Carey",
+       "mid": "000zzzra2D2Stn"
+      }
+     ],
+     "album": "Mariah Carey: Christmas Favorites",
+     "duration": 340,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000033ynAJ1xvaru.jpg",
+     "mid": "003W7HHF40Hkuq",
+     "albummid": "0033ynAJ1xvaru",
+     "vid": "",
+     "rank": "18"
+    },
+    {
+     "title": "Run Free (chill edit)",
+     "singer": "Deep Chills/IVIE",
+     "singers": [
+      {
+       "name": "Deep Chills",
+       "mid": "001xLFNZ4eIwTn"
+      },
+      {
+       "name": "IVIE",
+       "mid": "001xWSmo4aAm8Z"
+      }
+     ],
+     "album": "Sunset to Midnight",
+     "duration": 165,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000orgCw1Delud.jpg",
+     "mid": "000vk6y91pu3QQ",
+     "albummid": "000orgCw1Delud",
+     "vid": "",
+     "rank": "19"
+    },
+    {
+     "title": "There's No Goin' Back",
+     "singer": "BEAUZ/Triángel",
+     "singers": [
+      {
+       "name": "BEAUZ",
+       "mid": "002h7GUY01YCG9"
+      },
+      {
+       "name": "Triángel",
+       "mid": "003Ossbt0rCVZV"
+      }
+     ],
+     "album": "There's No Goin' Back",
+     "duration": 151,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002NZD4B3uMWv8.jpg",
+     "mid": "001JiwVN3RUme6",
+     "albummid": "002NZD4B3uMWv8",
+     "vid": "",
+     "rank": "20"
+    },
+    {
+     "title": "2 MUCH $ (feat. THE-DREAM) (Explicit)",
+     "singer": "Don Toliver/The-Dream",
+     "singers": [
+      {
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
+      },
+      {
+       "name": "The-Dream",
+       "mid": "004fjroD3C5otf"
+      }
+     ],
+     "album": "NITROUS (Explicit)",
+     "duration": 186,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "003McEqb0kSYYX",
+     "albummid": "004ajDzx1tuqHe",
+     "vid": "",
+     "rank": "21"
+    },
+    {
+     "title": "西西亚，登上舞台！ (Cicia, Take The Stage!)",
+     "singer": "Grace Kinstler/无限暖暖/FoldEcho",
+     "singers": [
+      {
+       "name": "Grace Kinstler",
+       "mid": "001YmgK30dSCyK"
+      },
+      {
+       "name": "无限暖暖",
+       "mid": "003XFeRM1OqW2Z"
+      },
+      {
+       "name": "FoldEcho",
+       "mid": "004YZlIA1drQH5"
+      }
+     ],
+     "album": "西西亚，登上舞台！",
+     "duration": 189,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001FN7RF0Z0kVx.jpg",
+     "mid": "004CCfkz0Nm3N9",
+     "albummid": "001FN7RF0Z0kVx",
+     "vid": "",
+     "rank": "22"
+    },
+    {
+     "title": "Public Figure (Explicit)",
+     "singer": "Lil Tjay",
+     "singers": [
+      {
+       "name": "Lil Tjay",
+       "mid": "000wdSg506bMOy"
+      }
+     ],
+     "album": "Intro / Public Figure (Explicit)",
+     "duration": 181,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002lhU3K0FvNBg.jpg",
+     "mid": "0004GrP40eljYw",
+     "albummid": "002lhU3K0FvNBg",
+     "vid": "",
+     "rank": "23"
     },
     {
      "title": "Call Me You Love",
@@ -16521,477 +16471,7 @@
      "mid": "000QKkrW4czVF3",
      "albummid": "003OruIe3ZzmYd",
      "vid": "",
-     "rank": "31"
-    },
-    {
-     "title": "About You Now",
-     "singer": "Dream Tunes",
-     "singers": [
-      {
-       "name": "Dream Tunes",
-       "mid": "001dUh8o1NHIlK"
-      }
-     ],
-     "album": "About You Now",
-     "duration": 177,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004EpzGI3e8WVb.jpg",
-     "mid": "000PJK573vg1M1",
-     "albummid": "004EpzGI3e8WVb",
-     "vid": "",
-     "rank": "32"
-    },
-    {
-     "title": "Got U",
-     "singer": "Nicholas Witt",
-     "singers": [
-      {
-       "name": "Nicholas Witt",
-       "mid": "003eco0E0pYPtk"
-      }
-     ],
-     "album": "Got U",
-     "duration": 140,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004DkVzz1QL3PN.jpg",
-     "mid": "004Iqze52vggx1",
-     "albummid": "004DkVzz1QL3PN",
-     "vid": "",
-     "rank": "33"
-    },
-    {
-     "title": "Rather Be You",
-     "singer": "Charlie Jeer",
-     "singers": [
-      {
-       "name": "Charlie Jeer",
-       "mid": "000ONBNm2PwShq"
-      }
-     ],
-     "album": "Dance Away Your Problems",
-     "duration": 256,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004bGiq72VxoEM.jpg",
-     "mid": "001bvNxO11TewQ",
-     "albummid": "004bGiq72VxoEM",
-     "vid": "",
-     "rank": "34"
-    },
-    {
-     "title": "Guts (Explicit)",
-     "singer": "LAUV",
-     "singers": [
-      {
-       "name": "LAUV",
-       "mid": "004XSOkU0yCLih"
-      }
-     ],
-     "album": "Guts (Explicit)",
-     "duration": 172,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002VqnN94RwaqY.jpg",
-     "mid": "002YnObF3mkOru",
-     "albummid": "002VqnN94RwaqY",
-     "vid": "",
-     "rank": "35"
-    },
-    {
-     "title": "Out of Nowhere",
-     "singer": "Gracie Abrams",
-     "singers": [
-      {
-       "name": "Gracie Abrams",
-       "mid": "004aObBU1n5WYc"
-      }
-     ],
-     "album": "Daughter from Hell (Deluxe) [Explicit]",
-     "duration": 172,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004c2cdl1LzeEl.jpg",
-     "mid": "003UVrCH09pTVD",
-     "albummid": "004c2cdl1LzeEl",
-     "vid": "",
-     "rank": "36"
-    },
-    {
-     "title": "Take What You Need",
-     "singer": "The Chainsmokers",
-     "singers": [
-      {
-       "name": "The Chainsmokers",
-       "mid": "004ABIFV1EZUAj"
-      }
-     ],
-     "album": "Take What You Need",
-     "duration": 164,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004MlMem0WUEDk.jpg",
-     "mid": "002okuq3409pzp",
-     "albummid": "004MlMem0WUEDk",
-     "vid": "",
-     "rank": "37"
-    },
-    {
-     "title": "Try a Little Kindness Today",
-     "singer": "Gregory Porter",
-     "singers": [
-      {
-       "name": "Gregory Porter",
-       "mid": "002BSrMK3zPJ2S"
-      }
-     ],
-     "album": "Try a Little Kindness Today",
-     "duration": 294,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000mVisR4ezjWa.jpg",
-     "mid": "001R41Zh3fBBbq",
-     "albummid": "000mVisR4ezjWa",
-     "vid": "",
-     "rank": "38"
-    },
-    {
-     "title": "Into You (高燃鼓点版)",
-     "singer": "Acreix/La Mer",
-     "singers": [
-      {
-       "name": "Acreix",
-       "mid": "0046tUuY0UhoZy"
-      },
-      {
-       "name": "La Mer",
-       "mid": "000IjThf0CevJv"
-      }
-     ],
-     "album": "Letter Beat",
-     "duration": 98,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003KLo9A1okTfH.jpg",
-     "mid": "002gvhPt1Zw1IC",
-     "albummid": "003KLo9A1okTfH",
-     "vid": "",
-     "rank": "39"
-    },
-    {
-     "title": "Bigger",
-     "singer": "Burna Boy",
-     "singers": [
-      {
-       "name": "Burna Boy",
-       "mid": "000toPHW3otaSa"
-      }
-     ],
-     "album": "Grand Theft Auto VI: The Album (Explicit)",
-     "duration": 169,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003UXrYG3rN3w0.jpg",
-     "mid": "003JyuIl2lZatC",
-     "albummid": "003UXrYG3rN3w0",
-     "vid": "",
-     "rank": "40"
-    },
-    {
-     "title": "Summertime in Nevada",
-     "singer": "Rio Romeo",
-     "singers": [
-      {
-       "name": "Rio Romeo",
-       "mid": "001nrXUP1rJEON"
-      }
-     ],
-     "album": "Summertime in Nevada",
-     "duration": 226,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003691IH16pXL5.jpg",
-     "mid": "0036668A1AifEU",
-     "albummid": "003691IH16pXL5",
-     "vid": "",
-     "rank": "41"
-    },
-    {
-     "title": "Don't You Stop It",
-     "singer": "Cristian Marchi",
-     "singers": [
-      {
-       "name": "Cristian Marchi",
-       "mid": "004HzOUv0LdhVL"
-      }
-     ],
-     "album": "Don't You Stop It",
-     "duration": 169,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RZQ71446Q8c.jpg",
-     "mid": "0041osGz0ABETM",
-     "albummid": "003RZQ71446Q8c",
-     "vid": "",
-     "rank": "42"
-    },
-    {
-     "title": "Counting Stars",
-     "singer": "TommyMuzzic/Luke Muzzic",
-     "singers": [
-      {
-       "name": "TommyMuzzic",
-       "mid": "0009UBrt4Cf94n"
-      },
-      {
-       "name": "Luke Muzzic",
-       "mid": "0006POS31D0533"
-      }
-     ],
-     "album": "Counting Stars",
-     "duration": 255,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003nWPHl3hTynM.jpg",
-     "mid": "004U8f5w0BPtJM",
-     "albummid": "003nWPHl3hTynM",
-     "vid": "",
-     "rank": "43"
-    },
-    {
-     "title": "The Moon",
-     "singer": "Conor Matthews",
-     "singers": [
-      {
-       "name": "Conor Matthews",
-       "mid": "003WickQ2HCTkB"
-      }
-     ],
-     "album": "The Moon",
-     "duration": 192,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000017MjBA2sduPF.jpg",
-     "mid": "0035jpeU0qBGsU",
-     "albummid": "0017MjBA2sduPF",
-     "vid": "",
-     "rank": "44"
-    },
-    {
-     "title": "Lost in It",
-     "singer": "Gracie Abrams",
-     "singers": [
-      {
-       "name": "Gracie Abrams",
-       "mid": "004aObBU1n5WYc"
-      }
-     ],
-     "album": "Daughter from Hell (Deluxe) [Explicit]",
-     "duration": 175,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004c2cdl1LzeEl.jpg",
-     "mid": "001UGxKg1Cxzfl",
-     "albummid": "004c2cdl1LzeEl",
-     "vid": "",
-     "rank": "45"
-    },
-    {
-     "title": "YUME",
-     "singer": "Alan Walker/ラウール",
-     "singers": [
-      {
-       "name": "Alan Walker",
-       "mid": "0020PeOh4ZaCw1"
-      },
-      {
-       "name": "ラウール",
-       "mid": "002KZA7T2LLYMp"
-      }
-     ],
-     "album": "YUME",
-     "duration": 212,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001dxrWo0ISfH9.jpg",
-     "mid": "000FfGmL0s8nEe",
-     "albummid": "001dxrWo0ISfH9",
-     "vid": "",
-     "rank": "46"
-    },
-    {
-     "title": "Unconditional Love",
-     "singer": "Gregory Porter",
-     "singers": [
-      {
-       "name": "Gregory Porter",
-       "mid": "002BSrMK3zPJ2S"
-      }
-     ],
-     "album": "Unconditional Love",
-     "duration": 325,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003wiA6B4d5dIf.jpg",
-     "mid": "0024yAYl0JX7uh",
-     "albummid": "003wiA6B4d5dIf",
-     "vid": "",
-     "rank": "47"
-    },
-    {
-     "title": "Leave You (Never)",
-     "singer": "FLO",
-     "singers": [
-      {
-       "name": "FLO",
-       "mid": "004CDEfk2JjgEM"
-      }
-     ],
-     "album": "Leave You (Never)",
-     "duration": 168,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001XKnH81jf4EH.jpg",
-     "mid": "0030Eo2a2uXsow",
-     "albummid": "001XKnH81jf4EH",
-     "vid": "",
-     "rank": "48"
-    },
-    {
-     "title": "Be The One",
-     "singer": "Cascada",
-     "singers": [
-      {
-       "name": "Cascada",
-       "mid": "000NjTkt2UwAV9"
-      }
-     ],
-     "album": "Be The One",
-     "duration": 125,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000003E8Wt4Thwcz.jpg",
-     "mid": "004ZBkYW35tBKv",
-     "albummid": "0003E8Wt4Thwcz",
-     "vid": "",
-     "rank": "49"
-    },
-    {
-     "title": "Everyone's Invited",
-     "singer": "Mark Ambor",
-     "singers": [
-      {
-       "name": "Mark Ambor",
-       "mid": "000HGDVm3tsn7S"
-      }
-     ],
-     "album": "East Houston Tapes",
-     "duration": 150,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000005bLrN33vZK6.jpg",
-     "mid": "001xdYYK4dZsfN",
-     "albummid": "0005bLrN33vZK6",
-     "vid": "",
-     "rank": "50"
-    },
-    {
-     "title": "WELCOME",
-     "singer": "IDK/Eminem/J Dilla",
-     "singers": [
-      {
-       "name": "IDK",
-       "mid": "001Q7IRn3xrRE9"
-      },
-      {
-       "name": "Eminem",
-       "mid": "000yDAjj2TE9j8"
-      },
-      {
-       "name": "J Dilla",
-       "mid": "0001OPLJ3OIEFJ"
-      }
-     ],
-     "album": "WELCOME",
-     "duration": 162,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000KZ2t11PVRz0.jpg",
-     "mid": "002OcYuc3TCupU",
-     "albummid": "000KZ2t11PVRz0",
-     "vid": "",
-     "rank": "51"
-    },
-    {
-     "title": "Crumbs",
-     "singer": "Mark Ambor",
-     "singers": [
-      {
-       "name": "Mark Ambor",
-       "mid": "000HGDVm3tsn7S"
-      }
-     ],
-     "album": "East Houston Tapes",
-     "duration": 142,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000005bLrN33vZK6.jpg",
-     "mid": "001TIdwN3WIwdW",
-     "albummid": "0005bLrN33vZK6",
-     "vid": "",
-     "rank": "52"
-    },
-    {
-     "title": "ORIGAMI (&TEAM)",
-     "singer": "SANTOS BRAVOS/&TEAM",
-     "singers": [
-      {
-       "name": "SANTOS BRAVOS",
-       "mid": "002Fr8zw4PlFOA"
-      },
-      {
-       "name": "&TEAM",
-       "mid": "0042gpL9421UGP"
-      }
-     ],
-     "album": "ORIGAMI",
-     "duration": 184,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001MNdgF2RZxVX.jpg",
-     "mid": "000V4K2c3meg78",
-     "albummid": "001MNdgF2RZxVX",
-     "vid": "",
-     "rank": "53"
-    },
-    {
-     "title": "Around You",
-     "singer": "WizTheMC",
-     "singers": [
-      {
-       "name": "WizTheMC",
-       "mid": "001Pd7FO1wVE6T"
-      }
-     ],
-     "album": "Around You",
-     "duration": 124,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000009oXFY37nj32.jpg",
-     "mid": "0038Fp7J3efxgX",
-     "albummid": "0009oXFY37nj32",
-     "vid": "",
-     "rank": "54"
-    },
-    {
-     "title": "roi did i tell u that i miss u",
-     "singer": "TommyMuzzic/Luke Muzzic",
-     "singers": [
-      {
-       "name": "TommyMuzzic",
-       "mid": "0009UBrt4Cf94n"
-      },
-      {
-       "name": "Luke Muzzic",
-       "mid": "0006POS31D0533"
-      }
-     ],
-     "album": "roi did i tell u that i miss u",
-     "duration": 199,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004bXaxH2ZS6Qq.jpg",
-     "mid": "002lZkyc2zbLZM",
-     "albummid": "004bXaxH2ZS6Qq",
-     "vid": "",
-     "rank": "55"
-    },
-    {
-     "title": "Killing The Mood (Explicit)",
-     "singer": "Holly Humberstone",
-     "singers": [
-      {
-       "name": "Holly Humberstone",
-       "mid": "0029tv9A1hpXc1"
-      }
-     ],
-     "album": "Cruel World…So It Ends (Explicit)",
-     "duration": 203,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002LeoBj3oUQeZ.jpg",
-     "mid": "003L0drw03Qtpz",
-     "albummid": "002LeoBj3oUQeZ",
-     "vid": "",
-     "rank": "56"
-    },
-    {
-     "title": "No Tears In Paradise",
-     "singer": "Klaas",
-     "singers": [
-      {
-       "name": "Klaas",
-       "mid": "00420lwO1IOHVx"
-      }
-     ],
-     "album": "No Tears In Paradise",
-     "duration": 169,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001WoJbH3ui88v.jpg",
-     "mid": "000eccTe14gFNo",
-     "albummid": "001WoJbH3ui88v",
-     "vid": "",
-     "rank": "57"
+     "rank": "24"
     },
     {
      "title": "Born To Make You Happy",
@@ -17012,7 +16492,222 @@
      "mid": "003RQtJz1Rqmn6",
      "albummid": "002Y1mkT2rQjmV",
      "vid": "",
-     "rank": "58"
+     "rank": "25"
+    },
+    {
+     "title": "MSG (feat. SZA) (Explicit)",
+     "singer": "Don Toliver/SZA",
+     "singers": [
+      {
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
+      },
+      {
+       "name": "SZA",
+       "mid": "000Y8Ox33WKXcW"
+      }
+     ],
+     "album": "NITROUS (Explicit)",
+     "duration": 160,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "002pndbV0vSfu9",
+     "albummid": "004ajDzx1tuqHe",
+     "vid": "",
+     "rank": "26"
+    },
+    {
+     "title": "stuck on you",
+     "singer": "Haley Smalls",
+     "singers": [
+      {
+       "name": "Haley Smalls",
+       "mid": "003LlIFu2KzVx6"
+      }
+     ],
+     "album": "stuck on you",
+     "duration": 207,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001YNko80A7sxx.jpg",
+     "mid": "001i2TD23OGhvH",
+     "albummid": "001YNko80A7sxx",
+     "vid": "",
+     "rank": "27"
+    },
+    {
+     "title": "Another Year",
+     "singer": "James Blunt",
+     "singers": [
+      {
+       "name": "James Blunt",
+       "mid": "000OYo204PAGqw"
+      }
+     ],
+     "album": "Another Year",
+     "duration": 225,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001we6oL1LhqRk.jpg",
+     "mid": "003FTSHw0AAWBX",
+     "albummid": "001we6oL1LhqRk",
+     "vid": "",
+     "rank": "28"
+    },
+    {
+     "title": "INSECURITIES",
+     "singer": "bxkq/DJ MIETRA",
+     "singers": [
+      {
+       "name": "bxkq",
+       "mid": "001kgmeq3LYGit"
+      },
+      {
+       "name": "DJ MIETRA",
+       "mid": "001PCcXB0q6QtX"
+      }
+     ],
+     "album": "INSECURITIES",
+     "duration": 116,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001sesqw4T4AVA.jpg",
+     "mid": "000R544i1ej1v0",
+     "albummid": "001sesqw4T4AVA",
+     "vid": "",
+     "rank": "29"
+    },
+    {
+     "title": "Starting From Zero (feat. Michael McDonald)",
+     "singer": "Justice/Michael Mcdonald",
+     "singers": [
+      {
+       "name": "Justice",
+       "mid": "002jTl5U0dQmfC"
+      },
+      {
+       "name": "Michael Mcdonald",
+       "mid": "0017wo1I0NgdrB"
+      }
+     ],
+     "album": "Grand Theft Auto VI: The Album (Explicit)",
+     "duration": 189,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003UXrYG3rN3w0.jpg",
+     "mid": "003HUtWg17DiNu",
+     "albummid": "003UXrYG3rN3w0",
+     "vid": "",
+     "rank": "30"
+    },
+    {
+     "title": "Around The World (La La La La La)",
+     "singer": "Maddix/Olly James",
+     "singers": [
+      {
+       "name": "Maddix",
+       "mid": "004cGshA1U2DYS"
+      },
+      {
+       "name": "Olly James",
+       "mid": "004TSrLb1AnPHT"
+      }
+     ],
+     "album": "Around The World (La La La La La)",
+     "duration": 137,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003vc3hy05QA72.jpg",
+     "mid": "001kvNTO1Xd4Zn",
+     "albummid": "003vc3hy05QA72",
+     "vid": "",
+     "rank": "31"
+    },
+    {
+     "title": "Summertime in Nevada",
+     "singer": "Rio Romeo",
+     "singers": [
+      {
+       "name": "Rio Romeo",
+       "mid": "001nrXUP1rJEON"
+      }
+     ],
+     "album": "Summertime in Nevada",
+     "duration": 226,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003691IH16pXL5.jpg",
+     "mid": "0036668A1AifEU",
+     "albummid": "003691IH16pXL5",
+     "vid": "",
+     "rank": "32"
+    },
+    {
+     "title": "Long Island",
+     "singer": "Hoodie Allen/Adam Pastel",
+     "singers": [
+      {
+       "name": "Hoodie Allen",
+       "mid": "001uduiQ0IckeM"
+      },
+      {
+       "name": "Adam Pastel",
+       "mid": "001VRgKq3A67sN"
+      }
+     ],
+     "album": "Long Island",
+     "duration": 204,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000hspbD16FLQz.jpg",
+     "mid": "003WcX3533D1yd",
+     "albummid": "000hspbD16FLQz",
+     "vid": "",
+     "rank": "33"
+    },
+    {
+     "title": "That Easy",
+     "singer": "Alex Siegel",
+     "singers": [
+      {
+       "name": "Alex Siegel",
+       "mid": "00297EFs4X0NJZ"
+      }
+     ],
+     "album": "Home in Every Heartbeat",
+     "duration": 142,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002s0iAR1Md8dN.jpg",
+     "mid": "003Z51VT1h0Q8e",
+     "albummid": "002s0iAR1Md8dN",
+     "vid": "",
+     "rank": "34"
+    },
+    {
+     "title": "Dancing In Dreams",
+     "singer": "John Michael Howell/Zak Azoury",
+     "singers": [
+      {
+       "name": "John Michael Howell",
+       "mid": "003b0Zsz3VzkYB"
+      },
+      {
+       "name": "Zak Azoury",
+       "mid": "004FTcl14OFaCJ"
+      }
+     ],
+     "album": "Dancing In Dreams",
+     "duration": 132,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002G1hYB15wyKt.jpg",
+     "mid": "004e4JkL0nWsdP",
+     "albummid": "002G1hYB15wyKt",
+     "vid": "",
+     "rank": "35"
+    },
+    {
+     "title": "LET THE LIGHT IN (feat. JVKE)",
+     "singer": "Forrest Frank/JVKE",
+     "singers": [
+      {
+       "name": "Forrest Frank",
+       "mid": "003oiNCH0kZRmR"
+      },
+      {
+       "name": "JVKE",
+       "mid": "002npDu54NXkj5"
+      }
+     ],
+     "album": "THE JESUS GENERATION",
+     "duration": 164,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000jCNTg2bdVvy.jpg",
+     "mid": "001z5qt82FEnlu",
+     "albummid": "000jCNTg2bdVvy",
+     "vid": "",
+     "rank": "36"
     },
     {
      "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
@@ -17037,28 +16732,286 @@
      ],
      "album": "Grand Theft Auto VI: The Album (Deluxe Edition) [Explicit]",
      "duration": 221,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004L1Aut085MlQ.jpg",
-     "mid": "002zLiCr0EARm7",
-     "albummid": "004L1Aut085MlQ",
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004UO3SO3Qu1xb.jpg",
+     "mid": "002jPxRY4HDrVA",
+     "albummid": "004UO3SO3Qu1xb",
      "vid": "",
-     "rank": "59"
+     "rank": "37"
     },
     {
-     "title": "Ave Maria (Schubert)",
-     "singer": "Richard Clayderman",
+     "title": "Just Because",
+     "singer": "Christopher",
      "singers": [
       {
-       "name": "Richard Clayderman",
-       "mid": "0038poo73TW3Pa"
+       "name": "Christopher",
+       "mid": "002KE8fC4FYzsy"
       }
      ],
-     "album": "Christmas by Candlelight: Relaxing Dinner Party Music",
-     "duration": 159,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002pI6Ck41xxpK.jpg",
-     "mid": "002XhRoy16Rf34",
-     "albummid": "002pI6Ck41xxpK",
+     "album": "나인 투 식스 OST Part.2 (Nine to Six, Pt. 2 (Original Soundtrack))",
+     "duration": 190,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mtagQ1aidt9.jpg",
+     "mid": "0008Juwh0GIYbm",
+     "albummid": "002mtagQ1aidt9",
      "vid": "",
-     "rank": "60"
+     "rank": "38"
+    },
+    {
+     "title": "Crumbs",
+     "singer": "Mark Ambor",
+     "singers": [
+      {
+       "name": "Mark Ambor",
+       "mid": "000HGDVm3tsn7S"
+      }
+     ],
+     "album": "East Houston Tapes",
+     "duration": 142,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000005bLrN33vZK6.jpg",
+     "mid": "001TIdwN3WIwdW",
+     "albummid": "0005bLrN33vZK6",
+     "vid": "",
+     "rank": "39"
+    },
+    {
+     "title": "Potential",
+     "singer": "salem ilese",
+     "singers": [
+      {
+       "name": "salem ilese",
+       "mid": "002NzmN34bNTLd"
+      }
+     ],
+     "album": "(I Should Probably Let You Go)",
+     "duration": 150,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000456V8V3KFbG3.jpg",
+     "mid": "004DjLko4O0Yzv",
+     "albummid": "00456V8V3KFbG3",
+     "vid": "",
+     "rank": "40"
+    },
+    {
+     "title": "Guts (Explicit)",
+     "singer": "LAUV",
+     "singers": [
+      {
+       "name": "LAUV",
+       "mid": "004XSOkU0yCLih"
+      }
+     ],
+     "album": "Guts (Explicit)",
+     "duration": 172,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002VqnN94RwaqY.jpg",
+     "mid": "002YnObF3mkOru",
+     "albummid": "002VqnN94RwaqY",
+     "vid": "",
+     "rank": "41"
+    },
+    {
+     "title": "The Moon",
+     "singer": "Conor Matthews",
+     "singers": [
+      {
+       "name": "Conor Matthews",
+       "mid": "003WickQ2HCTkB"
+      }
+     ],
+     "album": "The Moon",
+     "duration": 192,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000017MjBA2sduPF.jpg",
+     "mid": "0035jpeU0qBGsU",
+     "albummid": "0017MjBA2sduPF",
+     "vid": "",
+     "rank": "42"
+    },
+    {
+     "title": "Hey Macarena",
+     "singer": "Los Del Rio/shonci/mc pl alves/Fxrce",
+     "singers": [
+      {
+       "name": "Los Del Rio",
+       "mid": "002Tndxe0wEByt"
+      },
+      {
+       "name": "shonci",
+       "mid": "004MH0dv3oGdFo"
+      },
+      {
+       "name": "mc pl alves",
+       "mid": "002SlL9v0UvK5Z"
+      },
+      {
+       "name": "Fxrce",
+       "mid": "004JZAK43EdwNz"
+      }
+     ],
+     "album": "Hey Macarena",
+     "duration": 107,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002KLW9P0dcq8s.jpg",
+     "mid": "001vg4rZ1d11mA",
+     "albummid": "002KLW9P0dcq8s",
+     "vid": "",
+     "rank": "43"
+    },
+    {
+     "title": "Run These Roads",
+     "singer": "Elijah Woods",
+     "singers": [
+      {
+       "name": "Elijah Woods",
+       "mid": "004AHhYy00O5KF"
+      }
+     ],
+     "album": "Run These Roads",
+     "duration": 163,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002WWwNb3AKgpg.jpg",
+     "mid": "0044yDBI1BMliE",
+     "albummid": "002WWwNb3AKgpg",
+     "vid": "",
+     "rank": "44"
+    },
+    {
+     "title": "Not Giving Up On Us",
+     "singer": "Martin Garrix/Aitana",
+     "singers": [
+      {
+       "name": "Martin Garrix",
+       "mid": "003gHa6S2vmcbq"
+      },
+      {
+       "name": "Aitana",
+       "mid": "003xagzL2ss3fL"
+      }
+     ],
+     "album": "Not Giving Up On Us",
+     "duration": 225,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001aVBOw2tIi7c.jpg",
+     "mid": "004YW81f1H4zwN",
+     "albummid": "001aVBOw2tIi7c",
+     "vid": "",
+     "rank": "45"
+    },
+    {
+     "title": "Got U",
+     "singer": "Nicholas Witt",
+     "singers": [
+      {
+       "name": "Nicholas Witt",
+       "mid": "003eco0E0pYPtk"
+      }
+     ],
+     "album": "Got U",
+     "duration": 140,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004DkVzz1QL3PN.jpg",
+     "mid": "004Iqze52vggx1",
+     "albummid": "004DkVzz1QL3PN",
+     "vid": "",
+     "rank": "46"
+    },
+    {
+     "title": "Take What You Need",
+     "singer": "The Chainsmokers",
+     "singers": [
+      {
+       "name": "The Chainsmokers",
+       "mid": "004ABIFV1EZUAj"
+      }
+     ],
+     "album": "Take What You Need",
+     "duration": 164,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004MlMem0WUEDk.jpg",
+     "mid": "002okuq3409pzp",
+     "albummid": "004MlMem0WUEDk",
+     "vid": "",
+     "rank": "47"
+    },
+    {
+     "title": "Be The One",
+     "singer": "Cascada",
+     "singers": [
+      {
+       "name": "Cascada",
+       "mid": "000NjTkt2UwAV9"
+      }
+     ],
+     "album": "Be The One",
+     "duration": 125,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000003E8Wt4Thwcz.jpg",
+     "mid": "004ZBkYW35tBKv",
+     "albummid": "0003E8Wt4Thwcz",
+     "vid": "",
+     "rank": "48"
+    },
+    {
+     "title": "brand new chanel$ (Explicit)",
+     "singer": "Slayyyter",
+     "singers": [
+      {
+       "name": "Slayyyter",
+       "mid": "001LkQob2TNkjb"
+      }
+     ],
+     "album": "WOR$T GIRL IN AMERICA / wor$t man in america (Explicit)",
+     "duration": 238,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002zq72R0U38fc.jpg",
+     "mid": "002UxV910oIMg3",
+     "albummid": "002zq72R0U38fc",
+     "vid": "",
+     "rank": "49"
+    },
+    {
+     "title": "Out of Nowhere",
+     "singer": "Gracie Abrams",
+     "singers": [
+      {
+       "name": "Gracie Abrams",
+       "mid": "004aObBU1n5WYc"
+      }
+     ],
+     "album": "Daughter from Hell (Deluxe) [Explicit]",
+     "duration": 172,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004c2cdl1LzeEl.jpg",
+     "mid": "003UVrCH09pTVD",
+     "albummid": "004c2cdl1LzeEl",
+     "vid": "",
+     "rank": "50"
+    },
+    {
+     "title": "Let Me Drive",
+     "singer": "Hugel/SEGA ofc",
+     "singers": [
+      {
+       "name": "Hugel",
+       "mid": "001EctY51l5Sbm"
+      },
+      {
+       "name": "SEGA ofc",
+       "mid": "003vAF680stLsv"
+      }
+     ],
+     "album": "Let Me Drive",
+     "duration": 131,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000dkbK023CKq8.jpg",
+     "mid": "003IcxdR1y8eu7",
+     "albummid": "000dkbK023CKq8",
+     "vid": "",
+     "rank": "51"
+    },
+    {
+     "title": "Rather Be You",
+     "singer": "Charlie Jeer",
+     "singers": [
+      {
+       "name": "Charlie Jeer",
+       "mid": "000ONBNm2PwShq"
+      }
+     ],
+     "album": "Dance Away Your Problems",
+     "duration": 256,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004bGiq72VxoEM.jpg",
+     "mid": "001bvNxO11TewQ",
+     "albummid": "004bGiq72VxoEM",
+     "vid": "",
+     "rank": "52"
     },
     {
      "title": "Balloons",
@@ -17075,58 +17028,75 @@
      "mid": "003nHAJ828agp7",
      "albummid": "001xwt041BBkHH",
      "vid": "",
-     "rank": "61"
+     "rank": "53"
     },
     {
-     "title": "Painkiller (Explicit)",
-     "singer": "Masetti",
+     "title": "whiplash",
+     "singer": "Gabriela Bee",
      "singers": [
       {
-       "name": "Masetti",
-       "mid": "0047DB1p4UwXQ9"
+       "name": "Gabriela Bee",
+       "mid": "0030aJ8C32vZ7R"
       }
      ],
-     "album": "Painkiller (Explicit)",
-     "duration": 156,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001OwIVo0HgvtL.jpg",
-     "mid": "0015g42N3bxdd4",
-     "albummid": "001OwIVo0HgvtL",
+     "album": "whiplash",
+     "duration": 158,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001SxhuJ0hobif.jpg",
+     "mid": "000qcsvh3CX2aF",
+     "albummid": "001SxhuJ0hobif",
      "vid": "",
-     "rank": "62"
+     "rank": "54"
     },
     {
-     "title": "Properly (Explicit)",
-     "singer": "Luh Kel",
+     "title": "Lost in It",
+     "singer": "Gracie Abrams",
      "singers": [
       {
-       "name": "Luh Kel",
-       "mid": "002r9rwq1Ia6Hn"
+       "name": "Gracie Abrams",
+       "mid": "004aObBU1n5WYc"
       }
      ],
-     "album": "Properly (Explicit)",
-     "duration": 129,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Rstvw2eFJwR.jpg",
-     "mid": "000KKzNK3OsJlg",
-     "albummid": "001Rstvw2eFJwR",
+     "album": "Daughter from Hell (Deluxe) [Explicit]",
+     "duration": 175,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004c2cdl1LzeEl.jpg",
+     "mid": "001UGxKg1Cxzfl",
+     "albummid": "004c2cdl1LzeEl",
      "vid": "",
-     "rank": "63"
+     "rank": "55"
     },
     {
-     "title": "Sweet Like Candy",
-     "singer": "Camila Cabello",
+     "title": "Click",
+     "singer": "yeule",
      "singers": [
       {
-       "name": "Camila Cabello",
-       "mid": "003Q2a8W21Zv1q"
+       "name": "yeule",
+       "mid": "002lVaj83PvTNe"
       }
      ],
-     "album": "Grand Theft Auto VI: The Album (Explicit)",
-     "duration": 184,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003UXrYG3rN3w0.jpg",
-     "mid": "001uZHix4FN02k",
-     "albummid": "003UXrYG3rN3w0",
+     "album": "a+e (Explicit)",
+     "duration": 185,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001qWL251JfQlg.jpg",
+     "mid": "003RhfPS0QamjI",
+     "albummid": "001qWL251JfQlg",
      "vid": "",
-     "rank": "64"
+     "rank": "56"
+    },
+    {
+     "title": "Cinema",
+     "singer": "Christian Kuria",
+     "singers": [
+      {
+       "name": "Christian Kuria",
+       "mid": "000y7SDB3X9fcD"
+      }
+     ],
+     "album": "EAST (Explicit)",
+     "duration": 213,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Zf8wx33RJ7D.jpg",
+     "mid": "0043eUYR4M6CQu",
+     "albummid": "002Zf8wx33RJ7D",
+     "vid": "",
+     "rank": "57"
     },
     {
      "title": "London (feat. Tinie Tempah)",
@@ -17151,7 +17121,7 @@
      "mid": "003RQYuX1kQL1k",
      "albummid": "002brJvz2IJhgq",
      "vid": "",
-     "rank": "65"
+     "rank": "58"
     },
     {
      "title": "Fallin’ For You (solo version)",
@@ -17168,163 +17138,28 @@
      "mid": "000Wke4i4M43aA",
      "albummid": "001HVg5E0AbJhO",
      "vid": "",
-     "rank": "66"
+     "rank": "59"
     },
     {
-     "title": "Rudolph, the Red Nosed Reindeer",
-     "singer": "Richard Clayderman",
+     "title": "LD90 (feat. Kasane Teto)",
+     "singer": "Yowane/Kasane Teto",
      "singers": [
       {
-       "name": "Richard Clayderman",
-       "mid": "0038poo73TW3Pa"
-      }
-     ],
-     "album": "Warm Winter Christmas Jazz: Cozy and Timeless Standards",
-     "duration": 136,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000jZNNs2ARfeJ.jpg",
-     "mid": "001nwXXL34mS1D",
-     "albummid": "000jZNNs2ARfeJ",
-     "vid": "",
-     "rank": "67"
-    },
-    {
-     "title": "No Stay (纯享氛围版)",
-     "singer": "Acreix/La Mer",
-     "singers": [
-      {
-       "name": "Acreix",
-       "mid": "0046tUuY0UhoZy"
+       "name": "Yowane",
+       "mid": "000x3t2G1DPzh4"
       },
       {
-       "name": "La Mer",
-       "mid": "000IjThf0CevJv"
+       "name": "Kasane Teto",
+       "mid": "001yQoeI3awUno"
       }
      ],
-     "album": "Insincere",
-     "duration": 112,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000W3o8Q0pjqUf.jpg",
-     "mid": "0005tAg62u6UbO",
-     "albummid": "000W3o8Q0pjqUf",
+     "album": "LD90 (feat. Kasane Teto)",
+     "duration": 163,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001FK3az4ASA01.jpg",
+     "mid": "000H5vba0dLcbY",
+     "albummid": "001FK3az4ASA01",
      "vid": "",
-     "rank": "68"
-    },
-    {
-     "title": "Dancing In Dreams",
-     "singer": "John Michael Howell/Zak Azoury",
-     "singers": [
-      {
-       "name": "John Michael Howell",
-       "mid": "003b0Zsz3VzkYB"
-      },
-      {
-       "name": "Zak Azoury",
-       "mid": "004FTcl14OFaCJ"
-      }
-     ],
-     "album": "Dancing In Dreams",
-     "duration": 132,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002G1hYB15wyKt.jpg",
-     "mid": "004e4JkL0nWsdP",
-     "albummid": "002G1hYB15wyKt",
-     "vid": "",
-     "rank": "69"
-    },
-    {
-     "title": "Feel The Vibe (Dance Remix|Explicit)",
-     "singer": "Alonestar/DaBaby/Ed Sheeran",
-     "singers": [
-      {
-       "name": "Alonestar",
-       "mid": "000NTTHi3DPYly"
-      },
-      {
-       "name": "DaBaby",
-       "mid": "004ZSxGJ4OqRFt"
-      },
-      {
-       "name": "Ed Sheeran",
-       "mid": "0045p4Sz0LIwL5"
-      }
-     ],
-     "album": "Feel The Vibe (Dance Remix) [Explicit]",
-     "duration": 158,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002T7WHL47kbVk.jpg",
-     "mid": "000rDMPp0MPfO3",
-     "albummid": "002T7WHL47kbVk",
-     "vid": "",
-     "rank": "70"
-    },
-    {
-     "title": "A Handful Of Gold",
-     "singer": "Bryan Adams",
-     "singers": [
-      {
-       "name": "Bryan Adams",
-       "mid": "0004x9A01kRHe4"
-      }
-     ],
-     "album": "How's It Goin'",
-     "duration": 218,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000046VrTb0vfGFJ.jpg",
-     "mid": "003ZUhcq1i0fOv",
-     "albummid": "0046VrTb0vfGFJ",
-     "vid": "",
-     "rank": "71"
-    },
-    {
-     "title": "Cinema",
-     "singer": "Christian Kuria",
-     "singers": [
-      {
-       "name": "Christian Kuria",
-       "mid": "000y7SDB3X9fcD"
-      }
-     ],
-     "album": "EAST (Explicit)",
-     "duration": 213,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Zf8wx33RJ7D.jpg",
-     "mid": "0043eUYR4M6CQu",
-     "albummid": "002Zf8wx33RJ7D",
-     "vid": "",
-     "rank": "72"
-    },
-    {
-     "title": "Cookin (from GTAVI: The Album) (Explicit)",
-     "singer": "21 Savage/Grand Theft Auto VI",
-     "singers": [
-      {
-       "name": "21 Savage",
-       "mid": "004f2lSB162WIs"
-      },
-      {
-       "name": "Grand Theft Auto VI",
-       "mid": "003CAurj2wVWSV"
-      }
-     ],
-     "album": "Cookin (from GTAVI: The Album) [Explicit]",
-     "duration": 162,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002J5lya2amMzI.jpg",
-     "mid": "002TYSAh3We35C",
-     "albummid": "002J5lya2amMzI",
-     "vid": "",
-     "rank": "73"
-    },
-    {
-     "title": "Cozy Little Christmas",
-     "singer": "Katy Perry",
-     "singers": [
-      {
-       "name": "Katy Perry",
-       "mid": "004PTEQR3C16SV"
-      }
-     ],
-     "album": "Cozy Little Christmas: Unwrapped",
-     "duration": 182,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000021qn1g0tjuaG.jpg",
-     "mid": "000W78CI386X8X",
-     "albummid": "0021qn1g0tjuaG",
-     "vid": "",
-     "rank": "74"
+     "rank": "60"
     },
     {
      "title": "Sarah",
@@ -17345,206 +17180,413 @@
      "mid": "000TkZH10Jm4qT",
      "albummid": "002o2UcY4FY8WZ",
      "vid": "",
+     "rank": "61"
+    },
+    {
+     "title": "Pick U Up on Sunday",
+     "singer": "Lil Mosey",
+     "singers": [
+      {
+       "name": "Lil Mosey",
+       "mid": "0039REki1JwjIq"
+      }
+     ],
+     "album": "Pick U Up on Sunday",
+     "duration": 150,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001wpHmE3w7SVB.jpg",
+     "mid": "003FMCfG0s58Dr",
+     "albummid": "001wpHmE3w7SVB",
+     "vid": "",
+     "rank": "62"
+    },
+    {
+     "title": "Body Splash",
+     "singer": "CERES/BEAUZ",
+     "singers": [
+      {
+       "name": "CERES",
+       "mid": "0031rbVD36YUFA"
+      },
+      {
+       "name": "BEAUZ",
+       "mid": "002h7GUY01YCG9"
+      }
+     ],
+     "album": "Body Splash",
+     "duration": 166,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Uqmtp3JpovM.jpg",
+     "mid": "003ELZ0Z1VQzEi",
+     "albummid": "004Uqmtp3JpovM",
+     "vid": "",
+     "rank": "63"
+    },
+    {
+     "title": "Crème Brûlée (feat. YoungBoy Never Broke Again) (Explicit)",
+     "singer": "Don Toliver/Youngboy Never Broke Again",
+     "singers": [
+      {
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
+      },
+      {
+       "name": "Youngboy Never Broke Again",
+       "mid": "0020j2nV45LnzB"
+      }
+     ],
+     "album": "NITROUS (Explicit)",
+     "duration": 145,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "003mOpwm0yLgEt",
+     "albummid": "004ajDzx1tuqHe",
+     "vid": "",
+     "rank": "64"
+    },
+    {
+     "title": "MONTAGEM ZUMAYA (sped up)",
+     "singer": "NUEKI",
+     "singers": [
+      {
+       "name": "NUEKI",
+       "mid": "003zuKCs4JN087"
+      }
+     ],
+     "album": "MONTAGEM ZUMAYA",
+     "duration": 106,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000U0cbi3XadRS.jpg",
+     "mid": "0028MJZe2EypIg",
+     "albummid": "000U0cbi3XadRS",
+     "vid": "",
+     "rank": "65"
+    },
+    {
+     "title": "7 Miles High (Tritonia 546) (Alex Adair Remix)",
+     "singer": "Audien/Luke Alexander",
+     "singers": [
+      {
+       "name": "Audien",
+       "mid": "000zRhli1rsQC0"
+      },
+      {
+       "name": "Luke Alexander",
+       "mid": "003Ww4O403chgn"
+      }
+     ],
+     "album": "Tritonia 546",
+     "duration": 139,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003qsUeA0453ol.jpg",
+     "mid": "003VmBkG0nhauq",
+     "albummid": "003qsUeA0453ol",
+     "vid": "",
+     "rank": "66"
+    },
+    {
+     "title": "Surrender",
+     "singer": "Labrinth",
+     "singers": [
+      {
+       "name": "Labrinth",
+       "mid": "001XLFlR0LH6qO"
+      }
+     ],
+     "album": "Surrender",
+     "duration": 227,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eHRb93iFB9o.jpg",
+     "mid": "002kNo8s2P62FT",
+     "albummid": "000eHRb93iFB9o",
+     "vid": "",
+     "rank": "67"
+    },
+    {
+     "title": "Unrequited",
+     "singer": "Kian/Kristian Kostov",
+     "singers": [
+      {
+       "name": "Kian",
+       "mid": ""
+      },
+      {
+       "name": "Kristian Kostov",
+       "mid": "0020MVQX0FEoiE"
+      }
+     ],
+     "album": "Unrequited",
+     "duration": 175,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002fm9D11lHk0L.jpg",
+     "mid": "002Vvz9z3Yvptc",
+     "albummid": "002fm9D11lHk0L",
+     "vid": "",
+     "rank": "68"
+    },
+    {
+     "title": "Company Pt. 4 (feat. USHER) (Explicit)",
+     "singer": "Don Toliver/Usher",
+     "singers": [
+      {
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
+      },
+      {
+       "name": "Usher",
+       "mid": "002U3frd3qx69a"
+      }
+     ],
+     "album": "NITROUS (Explicit)",
+     "duration": 151,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "001KroOo0VMRMi",
+     "albummid": "004ajDzx1tuqHe",
+     "vid": "",
+     "rank": "69"
+    },
+    {
+     "title": "Dance Trance",
+     "singer": "Gregory Porter",
+     "singers": [
+      {
+       "name": "Gregory Porter",
+       "mid": "002BSrMK3zPJ2S"
+      }
+     ],
+     "album": "Dance Trance",
+     "duration": 233,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Qt2IQ2b8y1E.jpg",
+     "mid": "002d7wKE2Yqqz4",
+     "albummid": "004Qt2IQ2b8y1E",
+     "vid": "",
+     "rank": "70"
+    },
+    {
+     "title": "I'm Not a Girl, Not Yet a Woman (A cappella)",
+     "singer": "Britney Spears",
+     "singers": [
+      {
+       "name": "Britney Spears",
+       "mid": "002EYdg22Ts0BV"
+      }
+     ],
+     "album": "I'm Not A Girl, Not Yet A Woman (Remixes)",
+     "duration": 216,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001CLQaq2WsGBa.jpg",
+     "mid": "002mdONe1RXPuV",
+     "albummid": "001CLQaq2WsGBa",
+     "vid": "",
+     "rank": "71"
+    },
+    {
+     "title": "Properly (Explicit)",
+     "singer": "Luh Kel",
+     "singers": [
+      {
+       "name": "Luh Kel",
+       "mid": "002r9rwq1Ia6Hn"
+      }
+     ],
+     "album": "Properly (Explicit)",
+     "duration": 129,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Rstvw2eFJwR.jpg",
+     "mid": "000KKzNK3OsJlg",
+     "albummid": "001Rstvw2eFJwR",
+     "vid": "",
+     "rank": "72"
+    },
+    {
+     "title": "$100,000,000 (Explicit)",
+     "singer": "Don Toliver",
+     "singers": [
+      {
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
+      }
+     ],
+     "album": "NITROUS (Explicit)",
+     "duration": 147,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "002URIvW1h3j19",
+     "albummid": "004ajDzx1tuqHe",
+     "vid": "",
+     "rank": "73"
+    },
+    {
+     "title": "Leave You (Never)",
+     "singer": "FLO",
+     "singers": [
+      {
+       "name": "FLO",
+       "mid": "004CDEfk2JjgEM"
+      }
+     ],
+     "album": "Leave You (Never)",
+     "duration": 168,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001XKnH81jf4EH.jpg",
+     "mid": "0030Eo2a2uXsow",
+     "albummid": "001XKnH81jf4EH",
+     "vid": "",
+     "rank": "74"
+    },
+    {
+     "title": "Piece of Your Love",
+     "singer": "MEDUZA",
+     "singers": [
+      {
+       "name": "MEDUZA",
+       "mid": "000uOqEI1POpfk"
+      }
+     ],
+     "album": "Piece of Your Love",
+     "duration": 127,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002nCldQ4f1Jlc.jpg",
+     "mid": "000MG3sm49qP3V",
+     "albummid": "002nCldQ4f1Jlc",
+     "vid": "",
      "rank": "75"
     },
     {
-     "title": "Fast Emotion",
-     "singer": "Zara Larsson",
+     "title": "WELCOME",
+     "singer": "IDK/Eminem/J Dilla",
      "singers": [
       {
-       "name": "Zara Larsson",
-       "mid": "003bCOTr22eAyZ"
+       "name": "IDK",
+       "mid": "001Q7IRn3xrRE9"
+      },
+      {
+       "name": "Eminem",
+       "mid": "000yDAjj2TE9j8"
+      },
+      {
+       "name": "J Dilla",
+       "mid": "0001OPLJ3OIEFJ"
       }
      ],
-     "album": "Grand Theft Auto VI: The Album (Explicit)",
-     "duration": 173,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003UXrYG3rN3w0.jpg",
-     "mid": "003Por0V4KwqEX",
-     "albummid": "003UXrYG3rN3w0",
+     "album": "WELCOME",
+     "duration": 162,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000KZ2t11PVRz0.jpg",
+     "mid": "002OcYuc3TCupU",
+     "albummid": "000KZ2t11PVRz0",
      "vid": "",
      "rank": "76"
     },
     {
-     "title": "That Easy",
-     "singer": "Alex Siegel",
+     "title": "Try a Little Kindness Today",
+     "singer": "Gregory Porter",
      "singers": [
       {
-       "name": "Alex Siegel",
-       "mid": "00297EFs4X0NJZ"
+       "name": "Gregory Porter",
+       "mid": "002BSrMK3zPJ2S"
       }
      ],
-     "album": "Home in Every Heartbeat",
-     "duration": 142,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002s0iAR1Md8dN.jpg",
-     "mid": "003Z51VT1h0Q8e",
-     "albummid": "002s0iAR1Md8dN",
+     "album": "Try a Little Kindness Today",
+     "duration": 294,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000mVisR4ezjWa.jpg",
+     "mid": "001R41Zh3fBBbq",
+     "albummid": "000mVisR4ezjWa",
      "vid": "",
      "rank": "77"
     },
     {
-     "title": "Sajna Say Yes To The Dres（律动节拍）",
-     "singer": "Acreix/La Mer",
+     "title": "dirty white tee (Explicit)",
+     "singer": "Sophie Powers",
      "singers": [
       {
-       "name": "Acreix",
-       "mid": "0046tUuY0UhoZy"
-      },
-      {
-       "name": "La Mer",
-       "mid": "000IjThf0CevJv"
+       "name": "Sophie Powers",
+       "mid": "000NrJuM4FvDI7"
       }
      ],
-     "album": "一切终归徒劳",
-     "duration": 92,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003W46CQ1Db6Kb.jpg",
-     "mid": "003m8Mui3NspgR",
-     "albummid": "003W46CQ1Db6Kb",
+     "album": "dirty white tee (Explicit)",
+     "duration": 175,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000A1kO21eNXtx.jpg",
+     "mid": "004Nz5NT2GCjkD",
+     "albummid": "000A1kO21eNXtx",
      "vid": "",
      "rank": "78"
     },
     {
-     "title": "take me home (4 christmas)",
-     "singer": "Olivia Rodrigo",
+     "title": "SURREAL (feat. SAILORR) (Explicit)",
+     "singer": "Don Toliver/SAILORR",
      "singers": [
       {
-       "name": "Olivia Rodrigo",
-       "mid": "0006dHNu4UKZyl"
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
+      },
+      {
+       "name": "SAILORR",
+       "mid": "001z9Kop3MYozC"
       }
      ],
-     "album": "take me home (4 christmas)",
-     "duration": 177,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000224Wzr3tYYue.jpg",
-     "mid": "000DU5lv0XypdV",
-     "albummid": "00224Wzr3tYYue",
+     "album": "NITROUS (Explicit)",
+     "duration": 145,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "00407jkP3QaErL",
+     "albummid": "004ajDzx1tuqHe",
      "vid": "",
      "rank": "79"
     },
     {
-     "title": "MISS ME (Orchestral)",
-     "singer": "keshi",
+     "title": "WWYG (Where Would You Go) (Explicit)",
+     "singer": "6LACK",
      "singers": [
       {
-       "name": "keshi",
-       "mid": "001MptjX2RoF5s"
+       "name": "6LACK",
+       "mid": "001bqik12cu2gK"
       }
      ],
-     "album": "MISS ME (Orchestral)",
-     "duration": 194,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000000XFF02v8PBC.jpg",
-     "mid": "001gwjl30GxX54",
-     "albummid": "0000XFF02v8PBC",
+     "album": "WWYG (Where Would You Go) [Explicit]",
+     "duration": 147,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Z29ND3D5YhU.jpg",
+     "mid": "004achCA1cAo4x",
+     "albummid": "001Z29ND3D5YhU",
      "vid": "",
      "rank": "80"
     },
     {
-     "title": "Wash",
-     "singer": "Tori Kelly/Hillari",
+     "title": "Killing The Mood (Explicit)",
+     "singer": "Holly Humberstone",
      "singers": [
       {
-       "name": "Tori Kelly",
-       "mid": "0033BEyG0rpzVP"
-      },
-      {
-       "name": "Hillari",
-       "mid": "003cQyvC15l3bH"
+       "name": "Holly Humberstone",
+       "mid": "0029tv9A1hpXc1"
       }
      ],
-     "album": "Wash",
-     "duration": 193,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Oe8jM4DINOg.jpg",
-     "mid": "004bSinx2X6Ig0",
-     "albummid": "000Oe8jM4DINOg",
+     "album": "Cruel World…So It Ends (Explicit)",
+     "duration": 203,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002LeoBj3oUQeZ.jpg",
+     "mid": "003L0drw03Qtpz",
+     "albummid": "002LeoBj3oUQeZ",
      "vid": "",
      "rank": "81"
     },
     {
-     "title": "Let It Snow",
-     "singer": "Tamia",
+     "title": "Around You",
+     "singer": "WizTheMC",
      "singers": [
       {
-       "name": "Tamia",
-       "mid": "001e0vPN4EsGEi"
+       "name": "WizTheMC",
+       "mid": "001Pd7FO1wVE6T"
       }
      ],
-     "album": "Let It Snow",
-     "duration": 218,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003XZPUb2T8Roi.jpg",
-     "mid": "003ex8A52QOCkn",
-     "albummid": "003XZPUb2T8Roi",
+     "album": "Around You",
+     "duration": 124,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000009oXFY37nj32.jpg",
+     "mid": "0038Fp7J3efxgX",
+     "albummid": "0009oXFY37nj32",
      "vid": "",
      "rank": "82"
     },
     {
-     "title": "Story Of A Warrior",
-     "singer": "John Michael Howell",
+     "title": "DONCHELLA (Explicit)",
+     "singer": "Don Toliver",
      "singers": [
       {
-       "name": "John Michael Howell",
-       "mid": "003b0Zsz3VzkYB"
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
       }
      ],
-     "album": "The Poet",
-     "duration": 129,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000194lNl0iIX96.jpg",
-     "mid": "001I0evo2U6AVV",
-     "albummid": "00194lNl0iIX96",
+     "album": "NITROUS (Explicit)",
+     "duration": 172,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "003LgiUs0S9QnW",
+     "albummid": "004ajDzx1tuqHe",
      "vid": "",
      "rank": "83"
-    },
-    {
-     "title": "Through Fire & Ashes",
-     "singer": "Within Temptation 诱惑本质/S10",
-     "singers": [
-      {
-       "name": "Within Temptation 诱惑本质",
-       "mid": "0023LTbh2CtHnV"
-      },
-      {
-       "name": "S10",
-       "mid": "002dq7Lb2RcGpV"
-      }
-     ],
-     "album": "Through Fire & Ashes",
-     "duration": 268,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002pWapr2pzTLR.jpg",
-     "mid": "001SsHxw1Tuxs9",
-     "albummid": "002pWapr2pzTLR",
-     "vid": "",
-     "rank": "84"
-    },
-    {
-     "title": "Forever in My Heart",
-     "singer": "EuroMartina",
-     "singers": [
-      {
-       "name": "EuroMartina",
-       "mid": "001MxKzm2jCOlM"
-      }
-     ],
-     "album": "Forever in My Heart",
-     "duration": 266,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000026gZj120tMwf.jpg",
-     "mid": "0017xYlU2I6bJx",
-     "albummid": "0026gZj120tMwf",
-     "vid": "",
-     "rank": "85"
-    },
-    {
-     "title": "Seasonal Flavor",
-     "singer": "salem ilese",
-     "singers": [
-      {
-       "name": "salem ilese",
-       "mid": "002NzmN34bNTLd"
-      }
-     ],
-     "album": "(I Should Probably Let You Go)",
-     "duration": 181,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000456V8V3KFbG3.jpg",
-     "mid": "003fQSTB2oeneW",
-     "albummid": "00456V8V3KFbG3",
-     "vid": "",
-     "rank": "86"
     },
     {
      "title": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
@@ -17565,226 +17607,313 @@
      "mid": "004Iur6V4PTUdt",
      "albummid": "003QB1Vo0WYRCY",
      "vid": "",
+     "rank": "84"
+    },
+    {
+     "title": "How Will I Know",
+     "singer": "Conor Maynard",
+     "singers": [
+      {
+       "name": "Conor Maynard",
+       "mid": "004fW1lZ1t6XaQ"
+      }
+     ],
+     "album": "How Will I Know",
+     "duration": 173,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003LFVBu1Q9Yhl.jpg",
+     "mid": "000FNPPF22CE0a",
+     "albummid": "003LFVBu1Q9Yhl",
+     "vid": "",
+     "rank": "85"
+    },
+    {
+     "title": "Party With The Boys (Explicit)",
+     "singer": "Don Toliver",
+     "singers": [
+      {
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
+      }
+     ],
+     "album": "NITROUS (Explicit)",
+     "duration": 155,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "004fex383LPDqY",
+     "albummid": "004ajDzx1tuqHe",
+     "vid": "",
+     "rank": "86"
+    },
+    {
+     "title": "YUME",
+     "singer": "Alan Walker/ラウール",
+     "singers": [
+      {
+       "name": "Alan Walker",
+       "mid": "0020PeOh4ZaCw1"
+      },
+      {
+       "name": "ラウール",
+       "mid": "002KZA7T2LLYMp"
+      }
+     ],
+     "album": "YUME",
+     "duration": 212,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001dxrWo0ISfH9.jpg",
+     "mid": "000FfGmL0s8nEe",
+     "albummid": "001dxrWo0ISfH9",
+     "vid": "",
      "rank": "87"
     },
     {
-     "title": "Run Away With Me",
-     "singer": "Carly Rae Jepsen",
+     "title": "Are You In Love? (Explicit)",
+     "singer": "Don Toliver",
      "singers": [
       {
-       "name": "Carly Rae Jepsen",
-       "mid": "004cnBXB1OBN7m"
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
       }
      ],
-     "album": "Run Away With Me",
-     "duration": 251,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003vh6MS2fUxkx.jpg",
-     "mid": "004d0UhG3Y5wiW",
-     "albummid": "003vh6MS2fUxkx",
+     "album": "NITROUS (Explicit)",
+     "duration": 190,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "002AmE043kdQVm",
+     "albummid": "004ajDzx1tuqHe",
      "vid": "",
      "rank": "88"
     },
     {
-     "title": "HOW IT'S GOTTA BE",
-     "singer": "NEFFEX",
+     "title": "Try (solo version)",
+     "singer": "Colbie Caillat",
      "singers": [
       {
-       "name": "NEFFEX",
-       "mid": "000aElNc2slB40"
+       "name": "Colbie Caillat",
+       "mid": "001Y2VLp2aswI9"
       }
      ],
-     "album": "HOW IT'S GOTTA BE",
-     "duration": 178,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001u8Q9S1GtBxl.jpg",
-     "mid": "004Tsb303aDwuZ",
-     "albummid": "001u8Q9S1GtBxl",
+     "album": "This Time Around (Deluxe)",
+     "duration": 224,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001HVg5E0AbJhO.jpg",
+     "mid": "003Z3yNw116VBJ",
+     "albummid": "001HVg5E0AbJhO",
      "vid": "",
      "rank": "89"
     },
     {
-     "title": "(I Just) Died in Your Arms",
-     "singer": "Boyce Avenue",
+     "title": "Mr. Know It All (From Preservation Hall)",
+     "singer": "Teddy Swims/Preservation Hall Jazz Band",
      "singers": [
       {
-       "name": "Boyce Avenue",
-       "mid": "0035bDEn0Pypru"
+       "name": "Teddy Swims",
+       "mid": "003BiWMI2M50oZ"
+      },
+      {
+       "name": "Preservation Hall Jazz Band",
+       "mid": "000rJSPH03eQQB"
       }
      ],
-     "album": "(I Just) Died in Your Arms",
-     "duration": 208,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002BNlV1044aX1.jpg",
-     "mid": "000YmBb31D58N2",
-     "albummid": "002BNlV1044aX1",
+     "album": "Mr. Know It All (From Preservation Hall)",
+     "duration": 312,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003A8jpD0mWW3X.jpg",
+     "mid": "001dTxAr3F2A0s",
+     "albummid": "003A8jpD0mWW3X",
      "vid": "",
      "rank": "90"
     },
     {
-     "title": "Surrender",
-     "singer": "Labrinth",
+     "title": "underneath",
+     "singer": "Amie Blu",
      "singers": [
       {
-       "name": "Labrinth",
-       "mid": "001XLFlR0LH6qO"
+       "name": "Amie Blu",
+       "mid": "0015Gag33cB0Ya"
       }
      ],
-     "album": "Surrender",
-     "duration": 227,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eHRb93iFB9o.jpg",
-     "mid": "002kNo8s2P62FT",
-     "albummid": "000eHRb93iFB9o",
+     "album": "underneath",
+     "duration": 209,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001SH4km0TyQ4n.jpg",
+     "mid": "002wfiVD10ZcuU",
+     "albummid": "001SH4km0TyQ4n",
      "vid": "",
      "rank": "91"
     },
     {
-     "title": "breaks open",
-     "singer": "Dove Cameron",
+     "title": "The Beat",
+     "singer": "Dubdogz",
      "singers": [
       {
-       "name": "Dove Cameron",
-       "mid": "000UNAEe1XxB2u"
+       "name": "Dubdogz",
+       "mid": "003DnSgv2YYVOk"
       }
      ],
-     "album": "breaks open",
-     "duration": 225,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002q5dZG3rUw3Y.jpg",
-     "mid": "004d5h5r1FwYz7",
-     "albummid": "002q5dZG3rUw3Y",
+     "album": "The Beat",
+     "duration": 185,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001281Ff0l88JV.jpg",
+     "mid": "004H0JEO0oDo4K",
+     "albummid": "001281Ff0l88JV",
      "vid": "",
      "rank": "92"
     },
     {
-     "title": "I'm Not a Girl, Not Yet a Woman (A cappella)",
-     "singer": "Britney Spears",
+     "title": "Birky (Explicit)",
+     "singer": "Tyga",
      "singers": [
       {
-       "name": "Britney Spears",
-       "mid": "002EYdg22Ts0BV"
+       "name": "Tyga",
+       "mid": "002XoSji1xjoJF"
       }
      ],
-     "album": "I'm Not A Girl, Not Yet A Woman (Remixes)",
-     "duration": 216,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001CLQaq2WsGBa.jpg",
-     "mid": "002mdONe1RXPuV",
-     "albummid": "001CLQaq2WsGBa",
+     "album": "Birky (Explicit)",
+     "duration": 151,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002hOrNc0bUtBd.jpg",
+     "mid": "004RtalF1V5gx1",
+     "albummid": "002hOrNc0bUtBd",
      "vid": "",
      "rank": "93"
     },
     {
-     "title": "Crazy Girl",
-     "singer": "Gracie Abrams",
+     "title": "Missing (Gabry Ponte Version)",
+     "singer": "Gabry Ponte/Frankyeffe",
      "singers": [
       {
-       "name": "Gracie Abrams",
-       "mid": "004aObBU1n5WYc"
+       "name": "Gabry Ponte",
+       "mid": "000PU4ik2EyDPG"
+      },
+      {
+       "name": "Frankyeffe",
+       "mid": "000gmqKc3pnPEW"
       }
      ],
-     "album": "Daughter from Hell (Deluxe) [Explicit]",
-     "duration": 174,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004c2cdl1LzeEl.jpg",
-     "mid": "000vR8iy4BKcJo",
-     "albummid": "004c2cdl1LzeEl",
+     "album": "Missing (Gabry Ponte Version)",
+     "duration": 192,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003SmA3R38fKIu.jpg",
+     "mid": "003bksVY4AFWmJ",
+     "albummid": "003SmA3R38fKIu",
      "vid": "",
      "rank": "94"
     },
     {
-     "title": "Heartbeat (From “Lyle, Lyle, Crocodile”  Soundtrack)",
-     "singer": "Shawn Mendes",
+     "title": "Afterlife",
+     "singer": "Kastra/Mingue",
      "singers": [
       {
-       "name": "Shawn Mendes",
-       "mid": "001NODJ71LGPD5"
+       "name": "Kastra",
+       "mid": "0000i1W50RNmEf"
+      },
+      {
+       "name": "Mingue",
+       "mid": "003QphsK2zNs8n"
       }
      ],
-     "album": "Canciones de Animales",
-     "duration": 140,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000F36pv4amsGb.jpg",
-     "mid": "000v76Qc1JHiZ9",
-     "albummid": "000F36pv4amsGb",
+     "album": "Afterlife",
+     "duration": 193,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002MK3Np2YGGJR.jpg",
+     "mid": "000prXOf031AxR",
+     "albummid": "002MK3Np2YGGJR",
      "vid": "",
      "rank": "95"
     },
     {
-     "title": "Ego",
-     "singer": "Anjulie",
+     "title": "Anything You Want",
+     "singer": "2 Chainz/Muni Long/6LACK",
      "singers": [
       {
-       "name": "Anjulie",
-       "mid": "0032yFhS1e1kvY"
+       "name": "2 Chainz",
+       "mid": "003e1NfB2C4iqi"
+      },
+      {
+       "name": "Muni Long",
+       "mid": "002M5IuP2j66wj"
+      },
+      {
+       "name": "6LACK",
+       "mid": "001bqik12cu2gK"
       }
      ],
-     "album": "Ego",
-     "duration": 162,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000YARCa1Huvp7.jpg",
-     "mid": "0047Fy2o0QKnzM",
-     "albummid": "000YARCa1Huvp7",
+     "album": "Playaz Only Live Once",
+     "duration": 196,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003mahKY1yEs7Z.jpg",
+     "mid": "001AgAe92ZDOzX",
+     "albummid": "003mahKY1yEs7Z",
      "vid": "",
      "rank": "96"
     },
     {
-     "title": "Fast Asleep",
-     "singer": "GIVĒON",
+     "title": "ORIGAMI (&TEAM)",
+     "singer": "SANTOS BRAVOS/&TEAM",
      "singers": [
       {
-       "name": "GIVĒON",
-       "mid": "001WIPL02muTyN"
+       "name": "SANTOS BRAVOS",
+       "mid": "002Fr8zw4PlFOA"
+      },
+      {
+       "name": "&TEAM",
+       "mid": "0042gpL9421UGP"
       }
      ],
-     "album": "Fast Asleep",
-     "duration": 180,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000000uIBj1iI818.jpg",
-     "mid": "004TYwdq1B4sgX",
-     "albummid": "0000uIBj1iI818",
+     "album": "ORIGAMI",
+     "duration": 184,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001MNdgF2RZxVX.jpg",
+     "mid": "000V4K2c3meg78",
+     "albummid": "001MNdgF2RZxVX",
      "vid": "",
      "rank": "97"
     },
     {
-     "title": "Hey, People",
-     "singer": "James Blunt",
+     "title": "Through Fire & Ashes",
+     "singer": "Within Temptation 诱惑本质/S10",
      "singers": [
       {
-       "name": "James Blunt",
-       "mid": "000OYo204PAGqw"
+       "name": "Within Temptation 诱惑本质",
+       "mid": "0023LTbh2CtHnV"
+      },
+      {
+       "name": "S10",
+       "mid": "002dq7Lb2RcGpV"
       }
      ],
-     "album": "Airplane Mode",
-     "duration": 220,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001cJxnb2zQfXJ.jpg",
-     "mid": "001LWNmZ1ix9S9",
-     "albummid": "001cJxnb2zQfXJ",
+     "album": "Through Fire & Ashes",
+     "duration": 268,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002pWapr2pzTLR.jpg",
+     "mid": "001SsHxw1Tuxs9",
+     "albummid": "002pWapr2pzTLR",
      "vid": "",
      "rank": "98"
     },
     {
-     "title": "Bonnie's Song",
-     "singer": "Passenger",
+     "title": "Need You Close (Slowed Down)",
+     "singer": "MD Dj/Oliver D",
      "singers": [
       {
-       "name": "Passenger",
-       "mid": "004XAGWw2pOrha"
+       "name": "MD Dj",
+       "mid": "0032cnPx3nFpZU"
+      },
+      {
+       "name": "Oliver D",
+       "mid": "002B89uh1QsI33"
       }
      ],
-     "album": "Wild Love",
-     "duration": 235,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000047HVJr2OaFny.jpg",
-     "mid": "001Myf1n3414Gs",
-     "albummid": "0047HVJr2OaFny",
+     "album": "Deep Emotions (Slowed Down)",
+     "duration": 182,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003DSLTa17gX5x.jpg",
+     "mid": "0043xEWG3Zkf2b",
+     "albummid": "003DSLTa17gX5x",
      "vid": "",
      "rank": "99"
     },
     {
-     "title": "dirty white tee (Explicit)",
-     "singer": "Sophie Powers",
+     "title": "All I Want for Christmas Is You",
+     "singer": "Mariah Carey",
      "singers": [
       {
-       "name": "Sophie Powers",
-       "mid": "000NrJuM4FvDI7"
+       "name": "Mariah Carey",
+       "mid": "000zzzra2D2Stn"
       }
      ],
-     "album": "dirty white tee (Explicit)",
-     "duration": 175,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000A1kO21eNXtx.jpg",
-     "mid": "004Nz5NT2GCjkD",
-     "albummid": "000A1kO21eNXtx",
+     "album": "Mariah Carey: Christmas Favorites",
+     "duration": 242,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000033ynAJ1xvaru.jpg",
+     "mid": "001wNXRH40eieO",
+     "albummid": "0033ynAJ1xvaru",
      "vid": "",
      "rank": "100"
     }
