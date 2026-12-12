@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-12T03:27:08Z",
- "count": 4238,
+ "updated": "2026-12-12T11:57:59Z",
+ "count": 4240,
  "shardSize": 500,
  "shards": [
   {
    "file": "shard-0000.js",
    "count": 500,
    "from": "+*say*+|tree",
-   "to": "latinzumbadance|一颗丸"
+   "to": "latenightdrive|dlss"
   },
   {
    "file": "shard-0001.js",
    "count": 500,
-   "from": "lavitaè|nek",
-   "to": "youknowslaphouse|broken/trispect"
+   "from": "latinzumbadance|一颗丸",
+   "to": "youknow3phonk|trispect"
   },
   {
    "file": "shard-0002.js",
    "count": 500,
-   "from": "youloveme|tangtian",
-   "to": "倒带一辈子|张方钊"
+   "from": "youknowslaphouse|broken/trispect",
+   "to": "修得孤独淡寂寞|乔洋/周林枫"
   },
   {
    "file": "shard-0003.js",
    "count": 500,
-   "from": "倔强|五月天",
-   "to": "太极|高翔kaimo7"
+   "from": "倒带一辈子|张方钊",
+   "to": "太平洋沙漠|ljz329/饺子"
   },
   {
    "file": "shard-0004.js",
    "count": 500,
-   "from": "太阳爷爷|丹真罗布/pupten",
-   "to": "我无法做到的是为你写最后一首歌|郑润泽/黄礼格/杨豪"
+   "from": "太极|高翔kaimo7",
+   "to": "我才懂爱|lbi利比"
   },
   {
    "file": "shard-0005.js",
    "count": 500,
-   "from": "我无法再爱第二个人|藤竹京/鯨/dy",
-   "to": "沟|mr16罗隽永"
+   "from": "我把想念忍住|余翊",
+   "to": "沉溺|浣迩"
   },
   {
    "file": "shard-0006.js",
    "count": 500,
-   "from": "没出息|王搏/王蓉",
-   "to": "绣花针|祥嘞嘞/礼越"
+   "from": "沉溺的光|刘梓旋",
+   "to": "绝体绝命|洛天依"
   },
   {
    "file": "shard-0007.js",
    "count": 500,
-   "from": "绯闻女孩|内心深处乐队",
-   "to": "重色轻友|tizzyt"
+   "from": "绝缘体|minos米诺斯",
+   "to": "重写宇宙|世界之外"
   },
   {
    "file": "shard-0008.js",
-   "count": 238,
-   "from": "重逢之约|周深",
+   "count": 240,
+   "from": "重庆|白昼星bzx",
    "to": "퇴사할게여|饼饼有礼"
   }
  ]
