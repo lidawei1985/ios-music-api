@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-16T06:52:35Z",
- "hotkeys": [],
+ "updated": "2026-12-16T12:28:25Z",
+ "hotkeys": [
+  {
+   "k": "我们的歌",
+   "n": 765562
+  },
+  {
+   "k": "冰雪奇缘2",
+   "n": 587404
+  },
+  {
+   "k": "张杰",
+   "n": 323823
+  },
+  {
+   "k": "桥边姑娘",
+   "n": 287637
+  },
+  {
+   "k": "星辰大海",
+   "n": 202868
+  },
+  {
+   "k": "哪咤 李宇春",
+   "n": 192652
+  },
+  {
+   "k": "左手指月",
+   "n": 164609
+  },
+  {
+   "k": "邓紫棋",
+   "n": 155475
+  },
+  {
+   "k": "酒醉的蝴蝶",
+   "n": 154236
+  },
+  {
+   "k": "左肩",
+   "n": 139814
+  },
+  {
+   "k": "从前有座灵剑山",
+   "n": 133861
+  },
+  {
+   "k": "下山",
+   "n": 122423
+  },
+  {
+   "k": "肖战",
+   "n": 107837
+  },
+  {
+   "k": "DANCE MONKEY",
+   "n": 103401
+  },
+  {
+   "k": "句号",
+   "n": 76584
+  },
+  {
+   "k": "冰雪奇缘",
+   "n": 76530
+  },
+  {
+   "k": "心似烟火",
+   "n": 69945
+  },
+  {
+   "k": "酒醉的蝴蝶原唱",
+   "n": 69664
+  },
+  {
+   "k": "句号邓紫棋",
+   "n": 68767
+  },
+  {
+   "k": "IU",
+   "n": 67439
+  }
+ ],
  "lists": [
   {
    "topid": "26",
@@ -16395,23 +16476,6 @@
      "rank": "22"
     },
     {
-     "title": "Public Figure (Explicit)",
-     "singer": "Lil Tjay",
-     "singers": [
-      {
-       "name": "Lil Tjay",
-       "mid": "000wdSg506bMOy"
-      }
-     ],
-     "album": "Intro / Public Figure (Explicit)",
-     "duration": 181,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002lhU3K0FvNBg.jpg",
-     "mid": "0004GrP40eljYw",
-     "albummid": "002lhU3K0FvNBg",
-     "vid": "",
-     "rank": "23"
-    },
-    {
      "title": "Call Me You Love",
      "singer": "Imazee/Abekone",
      "singers": [
@@ -17875,6 +17939,23 @@
      "albummid": "0033ynAJ1xvaru",
      "vid": "",
      "rank": "100"
+    },
+    {
+     "title": "About You Now",
+     "singer": "Dream Tunes",
+     "singers": [
+      {
+       "name": "Dream Tunes",
+       "mid": "001dUh8o1NHIlK"
+      }
+     ],
+     "album": "About You Now",
+     "duration": 177,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004EpzGI3e8WVb.jpg",
+     "mid": "000PJK573vg1M1",
+     "albummid": "004EpzGI3e8WVb",
+     "vid": "",
+     "rank": "101"
     }
    ]
   }
