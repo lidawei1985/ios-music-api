@@ -1,11 +1,92 @@
 {
- "updated": "2026-12-17T14:36:46Z",
- "hotkeys": [],
+ "updated": "2026-12-17T16:49:19Z",
+ "hotkeys": [
+  {
+   "k": "我们的歌",
+   "n": 765562
+  },
+  {
+   "k": "冰雪奇缘2",
+   "n": 587404
+  },
+  {
+   "k": "张杰",
+   "n": 323823
+  },
+  {
+   "k": "桥边姑娘",
+   "n": 287637
+  },
+  {
+   "k": "星辰大海",
+   "n": 202868
+  },
+  {
+   "k": "哪咤 李宇春",
+   "n": 192652
+  },
+  {
+   "k": "左手指月",
+   "n": 164609
+  },
+  {
+   "k": "邓紫棋",
+   "n": 155475
+  },
+  {
+   "k": "酒醉的蝴蝶",
+   "n": 154236
+  },
+  {
+   "k": "左肩",
+   "n": 139814
+  },
+  {
+   "k": "从前有座灵剑山",
+   "n": 133861
+  },
+  {
+   "k": "下山",
+   "n": 122423
+  },
+  {
+   "k": "肖战",
+   "n": 107837
+  },
+  {
+   "k": "DANCE MONKEY",
+   "n": 103401
+  },
+  {
+   "k": "句号",
+   "n": 76584
+  },
+  {
+   "k": "冰雪奇缘",
+   "n": 76530
+  },
+  {
+   "k": "心似烟火",
+   "n": 69945
+  },
+  {
+   "k": "酒醉的蝴蝶原唱",
+   "n": 69664
+  },
+  {
+   "k": "句号邓紫棋",
+   "n": 68767
+  },
+  {
+   "k": "IU",
+   "n": 67439
+  }
+ ],
  "lists": [
   {
    "topid": "26",
    "name": "热歌榜",
-   "count": 300,
+   "count": 298,
    "songs": [
     {
      "title": "一眼万年",
@@ -2983,23 +3064,6 @@
      "rank": "171"
     },
     {
-     "title": "纷飞的记忆",
-     "singer": "江林野",
-     "singers": [
-      {
-       "name": "江林野",
-       "mid": "002hPOwN2TDVp7"
-      }
-     ],
-     "album": "纷飞的记忆（背影似月儿）",
-     "duration": 233,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001rZwYM0PASuX.jpg",
-     "mid": "002Wegwu3axQyR",
-     "albummid": "001rZwYM0PASuX",
-     "vid": "",
-     "rank": "172"
-    },
-    {
      "title": "只对你有感觉",
      "singer": "飞轮海/田馥甄",
      "singers": [
@@ -3635,27 +3699,6 @@
      "albummid": "004DkVzz1QL3PN",
      "vid": "",
      "rank": "209"
-    },
-    {
-     "title": "窗外的雨淋湿我心",
-     "singer": "楚灵灵/王小雨",
-     "singers": [
-      {
-       "name": "楚灵灵",
-       "mid": "000NYxkz0w3F1c"
-      },
-      {
-       "name": "王小雨",
-       "mid": "002WVxWv1JKLMd"
-      }
-     ],
-     "album": "窗外的雨淋湿我心（此刻生活）",
-     "duration": 219,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000wD63A1AStOO.jpg",
-     "mid": "001qhdXb1Btgk3",
-     "albummid": "000wD63A1AStOO",
-     "vid": "",
-     "rank": "210"
     },
     {
      "title": "想你的风吹到了冬",
@@ -5272,7 +5315,7 @@
   {
    "topid": "4",
    "name": "流行指数",
-   "count": 100,
+   "count": 99,
    "songs": [
     {
      "title": "尘埃",
@@ -6830,23 +6873,6 @@
      "rank": "26253"
     },
     {
-     "title": "纷飞的记忆",
-     "singer": "江林野",
-     "singers": [
-      {
-       "name": "江林野",
-       "mid": "002hPOwN2TDVp7"
-      }
-     ],
-     "album": "纷飞的记忆（背影似月儿）",
-     "duration": 233,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001rZwYM0PASuX.jpg",
-     "mid": "002Wegwu3axQyR",
-     "albummid": "001rZwYM0PASuX",
-     "vid": "",
-     "rank": "26189"
-    },
-    {
      "title": "一直下雨的星期天",
      "singer": "很美味",
      "singers": [
@@ -7251,23 +7277,6 @@
      "albummid": "001KCGcF29Na3i",
      "vid": "",
      "rank": "117931"
-    },
-    {
-     "title": "纷飞的记忆",
-     "singer": "江林野",
-     "singers": [
-      {
-       "name": "江林野",
-       "mid": "002hPOwN2TDVp7"
-      }
-     ],
-     "album": "纷飞的记忆（背影似月儿）",
-     "duration": 233,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001rZwYM0PASuX.jpg",
-     "mid": "002Wegwu3axQyR",
-     "albummid": "001rZwYM0PASuX",
-     "vid": "",
-     "rank": "46474"
     },
     {
      "title": "绿洲",
@@ -8002,27 +8011,6 @@
      "albummid": "002A9iy31qkFPH",
      "vid": "",
      "rank": "7086"
-    },
-    {
-     "title": "窗外的雨淋湿我心",
-     "singer": "楚灵灵/王小雨",
-     "singers": [
-      {
-       "name": "楚灵灵",
-       "mid": "000NYxkz0w3F1c"
-      },
-      {
-       "name": "王小雨",
-       "mid": "002WVxWv1JKLMd"
-      }
-     ],
-     "album": "窗外的雨淋湿我心（此刻生活）",
-     "duration": 219,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000wD63A1AStOO.jpg",
-     "mid": "001qhdXb1Btgk3",
-     "albummid": "000wD63A1AStOO",
-     "vid": "",
-     "rank": "38871"
     },
     {
      "title": "盗墓笔记·十年人间",
@@ -8808,13 +8796,47 @@
      "albummid": "001IwpN21BxLbF",
      "vid": "",
      "rank": "28875"
+    },
+    {
+     "title": "缺点",
+     "singer": "汪苏泷",
+     "singers": [
+      {
+       "name": "汪苏泷",
+       "mid": "001z2JmX09LLgL"
+      }
+     ],
+     "album": "传世乐章",
+     "duration": 240,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000CMxvP3yRuvR.jpg",
+     "mid": "002JJQR13g6aMM",
+     "albummid": "000CMxvP3yRuvR",
+     "vid": "",
+     "rank": "6284"
+    },
+    {
+     "title": "江南",
+     "singer": "林俊杰",
+     "singers": [
+      {
+       "name": "林俊杰",
+       "mid": "001BLpXF2DyJe2"
+      }
+     ],
+     "album": "第二天堂",
+     "duration": 267,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000y5gq7449K9I.jpg",
+     "mid": "004TXEXY2G2c7C",
+     "albummid": "000y5gq7449K9I",
+     "vid": "",
+     "rank": "264048"
     }
    ]
   },
   {
    "topid": "27",
    "name": "新歌榜",
-   "count": 100,
+   "count": 98,
    "songs": [
     {
      "title": "尘埃",
@@ -9369,23 +9391,6 @@
      "rank": "32"
     },
     {
-     "title": "纷飞的记忆",
-     "singer": "江林野",
-     "singers": [
-      {
-       "name": "江林野",
-       "mid": "002hPOwN2TDVp7"
-      }
-     ],
-     "album": "纷飞的记忆（背影似月儿）",
-     "duration": 233,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001rZwYM0PASuX.jpg",
-     "mid": "002Wegwu3axQyR",
-     "albummid": "001rZwYM0PASuX",
-     "vid": "",
-     "rank": "33"
-    },
-    {
      "title": "八千里路明月照",
      "singer": "浅影阿",
      "singers": [
@@ -9732,27 +9737,6 @@
      "albummid": "004KsXG54Sumcp",
      "vid": "",
      "rank": "53"
-    },
-    {
-     "title": "窗外的雨淋湿我心",
-     "singer": "楚灵灵/王小雨",
-     "singers": [
-      {
-       "name": "楚灵灵",
-       "mid": "000NYxkz0w3F1c"
-      },
-      {
-       "name": "王小雨",
-       "mid": "002WVxWv1JKLMd"
-      }
-     ],
-     "album": "窗外的雨淋湿我心（此刻生活）",
-     "duration": 219,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000wD63A1AStOO.jpg",
-     "mid": "001qhdXb1Btgk3",
-     "albummid": "000wD63A1AStOO",
-     "vid": "",
-     "rank": "54"
     },
     {
      "title": "宿命之外",
@@ -10689,27 +10673,6 @@
      "albummid": "000eVDt443v1GX",
      "vid": "",
      "rank": "7"
-    },
-    {
-     "title": "窗外的雨淋湿我心",
-     "singer": "楚灵灵/王小雨",
-     "singers": [
-      {
-       "name": "楚灵灵",
-       "mid": "000NYxkz0w3F1c"
-      },
-      {
-       "name": "王小雨",
-       "mid": "002WVxWv1JKLMd"
-      }
-     ],
-     "album": "窗外的雨淋湿我心（此刻生活）",
-     "duration": 219,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000wD63A1AStOO.jpg",
-     "mid": "001qhdXb1Btgk3",
-     "albummid": "000wD63A1AStOO",
-     "vid": "",
-     "rank": "8"
     },
     {
      "title": "大雪落满天",
@@ -12286,6 +12249,23 @@
      "albummid": "0012SNS72jZiAK",
      "vid": "",
      "rank": "100"
+    },
+    {
+     "title": "故乡的灯火",
+     "singer": "张妙格",
+     "singers": [
+      {
+       "name": "张妙格",
+       "mid": "003JzFDg1hUYMk"
+      }
+     ],
+     "album": "故乡的灯火",
+     "duration": 188,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004OPQqi2kdW5H.jpg",
+     "mid": "003u9WLM28iuUB",
+     "albummid": "004OPQqi2kdW5H",
+     "vid": "",
+     "rank": "101"
     }
    ]
   },
@@ -13550,27 +13530,6 @@
      "rank": "71"
     },
     {
-     "title": "窗外的雨淋湿我心",
-     "singer": "楚灵灵/王小雨",
-     "singers": [
-      {
-       "name": "楚灵灵",
-       "mid": "000NYxkz0w3F1c"
-      },
-      {
-       "name": "王小雨",
-       "mid": "002WVxWv1JKLMd"
-      }
-     ],
-     "album": "窗外的雨淋湿我心（此刻生活）",
-     "duration": 219,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000wD63A1AStOO.jpg",
-     "mid": "001qhdXb1Btgk3",
-     "albummid": "000wD63A1AStOO",
-     "vid": "",
-     "rank": "72"
-    },
-    {
      "title": "二十岁和淀粉肠",
      "singer": "不二DoubleD",
      "singers": [
@@ -14065,6 +14024,23 @@
      "albummid": "002EUgfx4CeJTQ",
      "vid": "",
      "rank": "100"
+    },
+    {
+     "title": "时间线",
+     "singer": "于冬然",
+     "singers": [
+      {
+       "name": "于冬然",
+       "mid": "002FheWK0LSMMY"
+      }
+     ],
+     "album": "时间线",
+     "duration": 189,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RmXnZ3kan44.jpg",
+     "mid": "001lVP1700Fxgw",
+     "albummid": "003RmXnZ3kan44",
+     "vid": "",
+     "rank": "101"
     }
    ]
   },
