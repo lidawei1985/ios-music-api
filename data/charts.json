@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:55:20Z",
+ "updated": "2026-12-18T08:44:59Z",
  "hotkeys": [
   {
    "k": "我们的歌",
@@ -86,7 +86,7 @@
   {
    "topid": "26",
    "name": "热歌榜",
-   "count": 300,
+   "count": 299,
    "songs": [
     {
      "title": "一眼万年",
@@ -4420,23 +4420,6 @@
      "albummid": "002W6O1v15gUaa",
      "vid": "",
      "rank": "249"
-    },
-    {
-     "title": "就让风吹啊吹",
-     "singer": "DJ李颉",
-     "singers": [
-      {
-       "name": "DJ李颉",
-       "mid": "000rz65K0w2uOp"
-      }
-     ],
-     "album": "就让风吹呀吹",
-     "duration": 188,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qXlIi2blOn4.jpg",
-     "mid": "002f7HRr4OJHPH",
-     "albummid": "000qXlIi2blOn4",
-     "vid": "",
-     "rank": "250"
     },
     {
      "title": "明媚如她",
@@ -12975,23 +12958,6 @@
      "rank": "31"
     },
     {
-     "title": "就让风吹啊吹",
-     "singer": "DJ李颉",
-     "singers": [
-      {
-       "name": "DJ李颉",
-       "mid": "000rz65K0w2uOp"
-      }
-     ],
-     "album": "就让风吹呀吹",
-     "duration": 188,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000qXlIi2blOn4.jpg",
-     "mid": "002f7HRr4OJHPH",
-     "albummid": "000qXlIi2blOn4",
-     "vid": "",
-     "rank": "32"
-    },
-    {
      "title": "My Time",
      "singer": "钟俊辰/巅峰少年Peak Boys",
      "singers": [
@@ -14198,6 +14164,23 @@
      "albummid": "003RmXnZ3kan44",
      "vid": "",
      "rank": "101"
+    },
+    {
+     "title": "时间会回答",
+     "singer": "七元",
+     "singers": [
+      {
+       "name": "七元",
+       "mid": "003HUF9Z1kL0MU"
+      }
+     ],
+     "album": "时间会回答",
+     "duration": 201,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Nydxc3ReaDR.jpg",
+     "mid": "002eom782x5HrI",
+     "albummid": "004Nydxc3ReaDR",
+     "vid": "",
+     "rank": "102"
     }
    ]
   },
