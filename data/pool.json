@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T08:27:40Z",
- "round": 480,
+ "updated": "2026-12-19T13:32:52Z",
+ "round": 481,
  "probes": [
   {
    "title": "稻香",
@@ -273,13 +273,9 @@
      "note": "搜索无结果"
     }
    ],
-   "score": 0.2,
+   "score": 0.0,
    "status": "quarantined",
    "history": [
-    [
-     1797124036,
-     32.0
-    ],
     [
      1797153124,
      4.8
@@ -435,6 +431,10 @@
     [
      1797668530,
      0.2
+    ],
+    [
+     1797686624,
+     0.0
     ]
    ]
   },
@@ -444,12 +444,12 @@
    "kind": "platform",
    "homepage": "https://www.bilibili.com/",
    "role": "backstop",
-   "chain_ok": 0.2,
+   "chain_ok": 0.25,
    "search_ok": 1.0,
-   "match_ok": 0.2,
-   "latency_ms": 1047,
-   "quality_score": 0.6,
-   "ok_count": 4,
+   "match_ok": 0.25,
+   "latency_ms": 1063,
+   "quality_score": 0.62,
+   "ok_count": 5,
    "total": 20,
    "note": "无匹配(共20条)",
    "details": [
@@ -466,7 +466,7 @@
      "s": "邓紫棋",
      "ok": true,
      "q": "127kbps",
-     "ms": 1091,
+     "ms": 1213,
      "note": "HTTP 206 4096B m4a"
     },
     {
@@ -530,7 +530,7 @@
      "s": "黄霄雲",
      "ok": true,
      "q": "329kbps",
-     "ms": 1003,
+     "ms": 909,
      "note": "HTTP 206 4096B m4a"
     },
     {
@@ -552,10 +552,10 @@
     {
      "t": "海阔天空",
      "s": "BEYOND",
-     "ok": false,
-     "q": null,
-     "ms": 0,
-     "note": "无匹配(共20条)"
+     "ok": true,
+     "q": "167kbps",
+     "ms": 1063,
+     "note": "HTTP 206 4096B m4a"
     },
     {
      "t": "消愁",
@@ -586,7 +586,7 @@
      "s": "王心凌",
      "ok": true,
      "q": "104kbps",
-     "ms": 1000,
+     "ms": 1326,
      "note": "HTTP 206 4096B m4a"
     },
     {
@@ -602,7 +602,7 @@
      "s": "刀郎",
      "ok": true,
      "q": "145kbps",
-     "ms": 1590,
+     "ms": 905,
      "note": "HTTP 206 4096B m4a"
     },
     {
@@ -614,13 +614,9 @@
      "note": "无匹配(共20条)"
     }
    ],
-   "score": 39.8,
+   "score": 43.4,
    "status": "quarantined",
    "history": [
-    [
-     1797124040,
-     40.7
-    ],
     [
      1797153128,
      39.0
@@ -776,6 +772,10 @@
     [
      1797668534,
      39.8
+    ],
+    [
+     1797686628,
+     43.4
     ]
    ]
   },
@@ -788,7 +788,7 @@
    "chain_ok": 0.15,
    "search_ok": 1.0,
    "match_ok": 0.9,
-   "latency_ms": 3318,
+   "latency_ms": 2434,
    "quality_score": 0.7,
    "ok_count": 3,
    "total": 20,
@@ -799,7 +799,7 @@
      "s": "卢冠廷",
      "ok": false,
      "q": null,
-     "ms": 8814,
+     "ms": 7431,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -807,7 +807,7 @@
      "s": "邓紫棋",
      "ok": false,
      "q": null,
-     "ms": 8678,
+     "ms": 7483,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -815,7 +815,7 @@
      "s": "刘若英",
      "ok": false,
      "q": null,
-     "ms": 8889,
+     "ms": 7489,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -823,7 +823,7 @@
      "s": "周杰伦",
      "ok": true,
      "q": "mp3",
-     "ms": 2210,
+     "ms": 1926,
      "note": "HTTP 206 4096B mp3"
     },
     {
@@ -839,7 +839,7 @@
      "s": "陈奕迅",
      "ok": false,
      "q": null,
-     "ms": 5891,
+     "ms": 4799,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -847,7 +847,7 @@
      "s": "筷子兄弟",
      "ok": false,
      "q": null,
-     "ms": 2909,
+     "ms": 2594,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -855,7 +855,7 @@
      "s": "朴树",
      "ok": false,
      "q": null,
-     "ms": 8772,
+     "ms": 7312,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -863,7 +863,7 @@
      "s": "赵雷",
      "ok": false,
      "q": null,
-     "ms": 8781,
+     "ms": 7598,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -871,7 +871,7 @@
      "s": "黄霄雲",
      "ok": false,
      "q": null,
-     "ms": 8861,
+     "ms": 7335,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -887,7 +887,7 @@
      "s": "邓丽君",
      "ok": false,
      "q": null,
-     "ms": 8774,
+     "ms": 7371,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -895,7 +895,7 @@
      "s": "BEYOND",
      "ok": false,
      "q": null,
-     "ms": 8835,
+     "ms": 7649,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -903,7 +903,7 @@
      "s": "毛不易",
      "ok": false,
      "q": null,
-     "ms": 8972,
+     "ms": 7579,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -911,7 +911,7 @@
      "s": "薛之谦",
      "ok": true,
      "q": "mp3",
-     "ms": 8275,
+     "ms": 7016,
      "note": "HTTP 206 4096B mp3"
     },
     {
@@ -919,7 +919,7 @@
      "s": "柳爽",
      "ok": false,
      "q": null,
-     "ms": 9074,
+     "ms": 7502,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -927,7 +927,7 @@
      "s": "王心凌",
      "ok": false,
      "q": null,
-     "ms": 8847,
+     "ms": 7325,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -935,7 +935,7 @@
      "s": "周杰伦",
      "ok": true,
      "q": "mp3",
-     "ms": 3318,
+     "ms": 2434,
      "note": "HTTP 206 4096B mp3"
     },
     {
@@ -943,7 +943,7 @@
      "s": "刀郎",
      "ok": false,
      "q": null,
-     "ms": 5877,
+     "ms": 5806,
      "note": "VIP/版权受限（outer 无跳转）"
     },
     {
@@ -951,17 +951,13 @@
      "s": "买辣椒也用券",
      "ok": false,
      "q": null,
-     "ms": 8906,
+     "ms": 7336,
      "note": "VIP/版权受限（outer 无跳转）"
     }
    ],
-   "score": 21.4,
+   "score": 29.0,
    "status": "quarantined",
    "history": [
-    [
-     1797124062,
-     30.2
-    ],
     [
      1797153155,
      30.4
@@ -1117,6 +1113,10 @@
     [
      1797668564,
      21.4
+    ],
+    [
+     1797686653,
+     29.0
     ]
    ]
   },
@@ -1296,13 +1296,9 @@
      "note": "搜索无结果"
     }
    ],
-   "score": 0.0,
+   "score": 9.0,
    "status": "quarantined",
    "history": [
-    [
-     1797124077,
-     9.0
-    ],
     [
      1797153180,
      1.4
@@ -1458,6 +1454,10 @@
     [
      1797668577,
      0.0
+    ],
+    [
+     1797686667,
+     9.0
     ]
    ]
   },
@@ -1481,7 +1481,7 @@
      "s": "卢冠廷",
      "ok": false,
      "q": null,
-     "ms": 2568,
+     "ms": 1648,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1489,7 +1489,7 @@
      "s": "邓紫棋",
      "ok": false,
      "q": null,
-     "ms": 2465,
+     "ms": 2022,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1497,7 +1497,7 @@
      "s": "刘若英",
      "ok": false,
      "q": null,
-     "ms": 2386,
+     "ms": 1548,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1505,7 +1505,7 @@
      "s": "周杰伦",
      "ok": false,
      "q": null,
-     "ms": 2659,
+     "ms": 2103,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1513,7 +1513,7 @@
      "s": "周杰伦",
      "ok": false,
      "q": null,
-     "ms": 1455,
+     "ms": 1091,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1521,7 +1521,7 @@
      "s": "陈奕迅",
      "ok": false,
      "q": null,
-     "ms": 1502,
+     "ms": 1187,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1529,7 +1529,7 @@
      "s": "筷子兄弟",
      "ok": false,
      "q": null,
-     "ms": 2202,
+     "ms": 1549,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1537,7 +1537,7 @@
      "s": "朴树",
      "ok": false,
      "q": null,
-     "ms": 2025,
+     "ms": 1327,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1545,7 +1545,7 @@
      "s": "赵雷",
      "ok": false,
      "q": null,
-     "ms": 2856,
+     "ms": 1762,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1553,7 +1553,7 @@
      "s": "黄霄雲",
      "ok": false,
      "q": null,
-     "ms": 1810,
+     "ms": 1772,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1561,7 +1561,7 @@
      "s": "周杰伦",
      "ok": false,
      "q": null,
-     "ms": 1895,
+     "ms": 1590,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1569,7 +1569,7 @@
      "s": "邓丽君",
      "ok": false,
      "q": null,
-     "ms": 2094,
+     "ms": 1327,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1577,7 +1577,7 @@
      "s": "BEYOND",
      "ok": false,
      "q": null,
-     "ms": 2545,
+     "ms": 1584,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1585,7 +1585,7 @@
      "s": "毛不易",
      "ok": false,
      "q": null,
-     "ms": 2088,
+     "ms": 1320,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1593,7 +1593,7 @@
      "s": "薛之谦",
      "ok": false,
      "q": null,
-     "ms": 2043,
+     "ms": 1510,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1601,7 +1601,7 @@
      "s": "柳爽",
      "ok": false,
      "q": null,
-     "ms": 1643,
+     "ms": 1238,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1609,7 +1609,7 @@
      "s": "王心凌",
      "ok": false,
      "q": null,
-     "ms": 2040,
+     "ms": 1446,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1617,7 +1617,7 @@
      "s": "周杰伦",
      "ok": false,
      "q": null,
-     "ms": 2340,
+     "ms": 1060,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1625,7 +1625,7 @@
      "s": "刀郎",
      "ok": false,
      "q": null,
-     "ms": 711,
+     "ms": 689,
      "note": "err=None（需登录 token）"
     },
     {
@@ -1633,17 +1633,13 @@
      "s": "买辣椒也用券",
      "ok": false,
      "q": null,
-     "ms": 2105,
+     "ms": 1340,
      "note": "err=None（需登录 token）"
     }
    ],
-   "score": 0.0,
+   "score": 9.0,
    "status": "needs_auth",
    "history": [
-    [
-     1797124090,
-     9.0
-    ],
     [
      1797153212,
      1.4
@@ -1799,6 +1795,10 @@
     [
      1797668592,
      0.0
+    ],
+    [
+     1797686681,
+     9.0
     ]
    ]
   }
