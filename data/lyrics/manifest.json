@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-20T16:04:44Z",
- "count": 4278,
+ "updated": "2026-12-21T20:01:54Z",
+ "count": 4279,
  "shardSize": 500,
  "shards": [
   {
    "file": "shard-0000.js",
    "count": 500,
    "from": "+*say*+|tree",
-   "to": "kusurabakma|gangster"
+   "to": "kunupbiraymu|nureliturgun"
   },
   {
    "file": "shard-0001.js",
    "count": 500,
-   "from": "lanlansboy|99god",
-   "to": "yok|kamiljelil"
+   "from": "kusurabakma|gangster",
+   "to": "yokalmuhabbat|ghulamjanyakup"
   },
   {
    "file": "shard-0002.js",
    "count": 500,
-   "from": "yok|小伊erpan/sirkul",
-   "to": "佳人如梦令|hita"
+   "from": "yok|kamiljelil",
+   "to": "佤咖啡|王云宏"
   },
   {
    "file": "shard-0003.js",
    "count": 500,
-   "from": "佳期桃夭|assen捷",
-   "to": "天生鬼才x初音ミク|sl4sh/初音ミク"
+   "from": "佳人如梦令|hita",
+   "to": "天生痛苦|therewillbetearssss/f1sher4lg"
   },
   {
    "file": "shard-0004.js",
    "count": 500,
-   "from": "天空城|王子zione",
-   "to": "我在坟前告诉你|mc派蒙"
+   "from": "天生鬼才x初音ミク|sl4sh/初音ミク",
+   "to": "我在南边|许钊豪"
   },
   {
    "file": "shard-0005.js",
    "count": 500,
-   "from": "我在昨天的梦里又看见了你|枯木逢春",
-   "to": "气温差|裘德"
+   "from": "我在坟前告诉你|mc派蒙",
+   "to": "气泡泡|加木"
   },
   {
    "file": "shard-0006.js",
    "count": 500,
-   "from": "气球|apmozart/topbarry",
-   "to": "纳西姑娘|ghost耿耿"
+   "from": "气温差|裘德",
+   "to": "约会大作战|成嶋亮"
   },
   {
    "file": "shard-0007.js",
    "count": 500,
-   "from": "纵容|capper/leggo/toddmalone",
-   "to": "那天下雨了林俊杰|裤裤"
+   "from": "纳西姑娘|ghost耿耿",
+   "to": "那又如何|应嘉俐"
   },
   {
    "file": "shard-0008.js",
-   "count": 278,
-   "from": "那就当我们没认识过吧|直到凌晨也无法安眠/洛天依",
+   "count": 279,
+   "from": "那天下雨了林俊杰|裤裤",
    "to": "퇴사할게여|饼饼有礼"
   }
  ]
