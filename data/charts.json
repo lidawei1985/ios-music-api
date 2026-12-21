@@ -1,11 +1,92 @@
 {
- "updated": "2026-12-21T07:31:38Z",
- "hotkeys": [],
+ "updated": "2026-12-21T16:04:56Z",
+ "hotkeys": [
+  {
+   "k": "我们的歌",
+   "n": 765562
+  },
+  {
+   "k": "冰雪奇缘2",
+   "n": 587404
+  },
+  {
+   "k": "张杰",
+   "n": 323823
+  },
+  {
+   "k": "桥边姑娘",
+   "n": 287637
+  },
+  {
+   "k": "星辰大海",
+   "n": 202868
+  },
+  {
+   "k": "哪咤 李宇春",
+   "n": 192652
+  },
+  {
+   "k": "左手指月",
+   "n": 164609
+  },
+  {
+   "k": "邓紫棋",
+   "n": 155475
+  },
+  {
+   "k": "酒醉的蝴蝶",
+   "n": 154236
+  },
+  {
+   "k": "左肩",
+   "n": 139814
+  },
+  {
+   "k": "从前有座灵剑山",
+   "n": 133861
+  },
+  {
+   "k": "下山",
+   "n": 122423
+  },
+  {
+   "k": "肖战",
+   "n": 107837
+  },
+  {
+   "k": "DANCE MONKEY",
+   "n": 103401
+  },
+  {
+   "k": "句号",
+   "n": 76584
+  },
+  {
+   "k": "冰雪奇缘",
+   "n": 76530
+  },
+  {
+   "k": "心似烟火",
+   "n": 69945
+  },
+  {
+   "k": "酒醉的蝴蝶原唱",
+   "n": 69664
+  },
+  {
+   "k": "句号邓紫棋",
+   "n": 68767
+  },
+  {
+   "k": "IU",
+   "n": 67439
+  }
+ ],
  "lists": [
   {
    "topid": "26",
    "name": "热歌榜",
-   "count": 300,
+   "count": 298,
    "songs": [
     {
      "title": "一眼万年",
@@ -4506,23 +4587,6 @@
      "rank": "258"
     },
     {
-     "title": "蛮蛮也西子-想走还是想留",
-     "singer": "蛮蛮也西子",
-     "singers": [
-      {
-       "name": "蛮蛮也西子",
-       "mid": "00197Wsh24rWhp"
-      }
-     ],
-     "album": "想走还是想留",
-     "duration": 127,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000028buOr0ADfBY.jpg",
-     "mid": "003j0NN40x3g2q",
-     "albummid": "0028buOr0ADfBY",
-     "vid": "",
-     "rank": "259"
-    },
-    {
      "title": "Love Story",
      "singer": "Ghost (王琳凯)",
      "singers": [
@@ -4833,23 +4897,6 @@
      "albummid": "002mHNSC3AMxG0",
      "vid": "",
      "rank": "275"
-    },
-    {
-     "title": "雪花多舍不得冬天 (氛围版)",
-     "singer": "刘艺哲",
-     "singers": [
-      {
-       "name": "刘艺哲",
-       "mid": "003SbBYW3W6UfY"
-      }
-     ],
-     "album": "雪花多舍不得冬天(氛围版)",
-     "duration": 134,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002VYNkd0x9w80.jpg",
-     "mid": "0028QtKC1wfVNY",
-     "albummid": "002VYNkd0x9w80",
-     "vid": "",
-     "rank": "276"
     },
     {
      "title": "BABY ANGEL",
@@ -5276,7 +5323,7 @@
   {
    "topid": "4",
    "name": "流行指数",
-   "count": 100,
+   "count": 98,
    "songs": [
     {
      "title": "葡萄成熟时",
@@ -5842,23 +5889,6 @@
      "rank": "95143"
     },
     {
-     "title": "雪花多舍不得冬天 (氛围版)",
-     "singer": "刘艺哲",
-     "singers": [
-      {
-       "name": "刘艺哲",
-       "mid": "003SbBYW3W6UfY"
-      }
-     ],
-     "album": "雪花多舍不得冬天(氛围版)",
-     "duration": 134,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002VYNkd0x9w80.jpg",
-     "mid": "0028QtKC1wfVNY",
-     "albummid": "002VYNkd0x9w80",
-     "vid": "",
-     "rank": "39241"
-    },
-    {
      "title": "Stranger Than Heaven",
      "singer": "Snoop Dogg/藤原聡 (ふじはら さとし)/Ado/Tori Kelly",
      "singers": [
@@ -6216,23 +6246,6 @@
      "albummid": "0048pWY92Ex9T4",
      "vid": "",
      "rank": "35222"
-    },
-    {
-     "title": "蛮蛮也西子-想走还是想留",
-     "singer": "蛮蛮也西子",
-     "singers": [
-      {
-       "name": "蛮蛮也西子",
-       "mid": "00197Wsh24rWhp"
-      }
-     ],
-     "album": "想走还是想留",
-     "duration": 127,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000028buOr0ADfBY.jpg",
-     "mid": "003j0NN40x3g2q",
-     "albummid": "0028buOr0ADfBY",
-     "vid": "",
-     "rank": "33412"
     },
     {
      "title": "滚滚红尘 (Live)",
