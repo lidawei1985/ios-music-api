@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-26T16:30:30Z",
- "count": 4319,
+ "updated": "2026-12-27T17:11:10Z",
+ "count": 4328,
  "shardSize": 500,
  "shards": [
   {
    "file": "shard-0000.js",
    "count": 500,
    "from": "+*say*+|tree",
-   "to": "knowyouphonk|wehti/blackegg/yakio/trispect"
+   "to": "knowmyname|vinzt/macdiego迪椰果"
   },
   {
    "file": "shard-0001.js",
    "count": 500,
-   "from": "koglumnidap|umarjanahat",
-   "to": "xinđừngnhấcmáy|irxd7/lucy/sail/leaf/brownreco"
+   "from": "knowyouphonk|wehti/blackegg/yakio/trispect",
+   "to": "xikayat倾诉|wanam/bahtiyar"
   },
   {
    "file": "shard-0002.js",
    "count": 500,
-   "from": "xionsthemesadnessembrace|kingdomheartsisangelic",
-   "to": "你的谎|徐梓淳"
+   "from": "xinđừngnhấcmáy|irxd7/lucy/sail/leaf/brownreco",
+   "to": "你的眼神typebeat氛围|陸禄鹿/dear挚爱"
   },
   {
    "file": "shard-0003.js",
    "count": 500,
-   "from": "你的轮廓|叶琼琳",
-   "to": "天上飞|李承铉"
+   "from": "你的眼神|kagchuu",
+   "to": "大雨中|是二智呀"
   },
   {
    "file": "shard-0004.js",
    "count": 500,
-   "from": "天下局|忘川风华录/赤羽",
-   "to": "我们再重蹈覆辙好不好|lulusweety"
+   "from": "大雾|张一乔/未知音素",
+   "to": "我不要一直想你|杨胖雨/yihuik苡慧"
   },
   {
    "file": "shard-0005.js",
    "count": 500,
-   "from": "我们向往着哪里|马潇/鹿先森乐队/房东的猫",
-   "to": "正在退出人類遊戲▁▂▃|seto"
+   "from": "我亏欠|s1ent",
+   "to": "欠虐|江辰"
   },
   {
    "file": "shard-0006.js",
    "count": 500,
-   "from": "正当少年时|皖语1204",
-   "to": "等我们老了就定居在重庆|房东的猫"
+   "from": "欢|苏琛",
+   "to": "第七个愿|梶"
   },
   {
    "file": "shard-0007.js",
    "count": 500,
-   "from": "等等|apmozart/topbarry",
-   "to": "逃离不开|mocker44/洛天依/乐正绫"
+   "from": "第五大道|828",
+   "to": "追|陈壹千"
   },
   {
    "file": "shard-0008.js",
-   "count": 319,
-   "from": "逃避现实feat洛天依|qgray/洛天依",
+   "count": 328,
+   "from": "追晚风的人|徐薇",
    "to": "퇴사할게여|饼饼有礼"
   }
  ]
