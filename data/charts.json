@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:05:52Z",
+ "updated": "2026-12-28T19:25:49Z",
  "hotkeys": [
   {
    "k": "我们的歌",
@@ -86,7 +86,7 @@
   {
    "topid": "26",
    "name": "热歌榜",
-   "count": 300,
+   "count": 298,
    "songs": [
     {
      "title": "一眼万年",
@@ -3731,23 +3731,6 @@
      "rank": "210"
     },
     {
-     "title": "戒断",
-     "singer": "Dark 3",
-     "singers": [
-      {
-       "name": "Dark 3",
-       "mid": "002BNI4n1ewa9K"
-      }
-     ],
-     "album": "千万不要冻感冒cold",
-     "duration": 206,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Hu3eW0WQ0Gh.jpg",
-     "mid": "0046REcq0DQJNB",
-     "albummid": "002Hu3eW0WQ0Gh",
-     "vid": "",
-     "rank": "211"
-    },
-    {
      "title": "死了都要爱 (Live)",
      "singer": "陈楚生/万妮达Vinida Weng",
      "singers": [
@@ -3966,23 +3949,6 @@
      "albummid": "001ru0OH0rPFfu",
      "vid": "",
      "rank": "223"
-    },
-    {
-     "title": "想走还是想留(向左还是向右)",
-     "singer": "阿懒也失眠",
-     "singers": [
-      {
-       "name": "阿懒也失眠",
-       "mid": "001peVmN2jEly6"
-      }
-     ],
-     "album": "想走还是想留 (向左还是向右)",
-     "duration": 132,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001R93bm40FoPt.jpg",
-     "mid": "0011RATy49lCAg",
-     "albummid": "001R93bm40FoPt",
-     "vid": "",
-     "rank": "224"
     },
     {
      "title": "4EVER or Never (零或无限) (Live)",
@@ -7234,23 +7200,6 @@
      "rank": "234635"
     },
     {
-     "title": "戒断",
-     "singer": "Dark 3",
-     "singers": [
-      {
-       "name": "Dark 3",
-       "mid": "002BNI4n1ewa9K"
-      }
-     ],
-     "album": "千万不要冻感冒cold",
-     "duration": 206,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Hu3eW0WQ0Gh.jpg",
-     "mid": "0046REcq0DQJNB",
-     "albummid": "002Hu3eW0WQ0Gh",
-     "vid": "",
-     "rank": "32365"
-    },
-    {
      "title": "天份",
      "singer": "薛之谦",
      "singers": [
@@ -7300,23 +7249,6 @@
      "albummid": "004AhJHV3slLjN",
      "vid": "",
      "rank": "321415"
-    },
-    {
-     "title": "想走还是想留(向左还是向右)",
-     "singer": "阿懒也失眠",
-     "singers": [
-      {
-       "name": "阿懒也失眠",
-       "mid": "001peVmN2jEly6"
-      }
-     ],
-     "album": "想走还是想留 (向左还是向右)",
-     "duration": 132,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001R93bm40FoPt.jpg",
-     "mid": "0011RATy49lCAg",
-     "albummid": "001R93bm40FoPt",
-     "vid": "",
-     "rank": "35914"
     },
     {
      "title": "凡夫俗子",
@@ -8197,23 +8129,6 @@
      "rank": "48317"
     },
     {
-     "title": "戒断（你还在我眼前我就开始想念） (你还在我眼前我就开始想念)",
-     "singer": "MAX VP",
-     "singers": [
-      {
-       "name": "MAX VP",
-       "mid": "004P9fDP1tOORX"
-      }
-     ],
-     "album": "下次和你相遇是多久以后long",
-     "duration": 192,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Dchss1sWICU.jpg",
-     "mid": "0025clCy4flaNZ",
-     "albummid": "002Dchss1sWICU",
-     "vid": "",
-     "rank": "10628"
-    },
-    {
      "title": "男孩 (Live)",
      "singer": "梁博",
      "singers": [
@@ -8857,6 +8772,57 @@
      "albummid": "003V9RQC25xddw",
      "vid": "",
      "rank": "30132"
+    },
+    {
+     "title": "Always Online",
+     "singer": "林俊杰",
+     "singers": [
+      {
+       "name": "林俊杰",
+       "mid": "001BLpXF2DyJe2"
+      }
+     ],
+     "album": "JJ陆",
+     "duration": 225,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002g6zv02X7SNi.jpg",
+     "mid": "001N8e5Q4Gjxda",
+     "albummid": "002g6zv02X7SNi",
+     "vid": "",
+     "rank": "356745"
+    },
+    {
+     "title": "Cruel Summer",
+     "singer": "Taylor Swift",
+     "singers": [
+      {
+       "name": "Taylor Swift",
+       "mid": "000qrPik2w6lDr"
+      }
+     ],
+     "album": "Lover",
+     "duration": 178,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002MRY88057AhY.jpg",
+     "mid": "0013TCdl37SVzP",
+     "albummid": "002MRY88057AhY",
+     "vid": "",
+     "rank": "63999"
+    },
+    {
+     "title": "演员",
+     "singer": "薛之谦",
+     "singers": [
+      {
+       "name": "薛之谦",
+       "mid": "002J4UUk29y8BY"
+      }
+     ],
+     "album": "绅士",
+     "duration": 261,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003y8dsH2wBHlo.jpg",
+     "mid": "001Qu4I30eVFYb",
+     "albummid": "003y8dsH2wBHlo",
+     "vid": "",
+     "rank": "358718"
     }
    ]
   },
