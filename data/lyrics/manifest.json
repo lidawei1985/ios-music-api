@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-27T17:11:10Z",
- "count": 4328,
+ "updated": "2026-12-28T02:06:24Z",
+ "count": 4338,
  "shardSize": 500,
  "shards": [
   {
    "file": "shard-0000.js",
    "count": 500,
    "from": "+*say*+|tree",
-   "to": "knowmyname|vinzt/macdiego迪椰果"
+   "to": "knowme|siqe/siqe"
   },
   {
    "file": "shard-0001.js",
    "count": 500,
-   "from": "knowyouphonk|wehti/blackegg/yakio/trispect",
-   "to": "xikayat倾诉|wanam/bahtiyar"
+   "from": "knowmyname|vinzt/macdiego迪椰果",
+   "to": "xanny|sheepdog777"
   },
   {
    "file": "shard-0002.js",
    "count": 500,
-   "from": "xinđừngnhấcmáy|irxd7/lucy/sail/leaf/brownreco",
-   "to": "你的眼神typebeat氛围|陸禄鹿/dear挚爱"
+   "from": "xikayat倾诉|wanam/bahtiyar",
+   "to": "你的沉默你的离开全是我的错|xxlucas卢卡斯/音乐合伙人"
   },
   {
    "file": "shard-0003.js",
    "count": 500,
-   "from": "你的眼神|kagchuu",
-   "to": "大雨中|是二智呀"
+   "from": "你的海洋|大碗小面",
+   "to": "大户七哥+iqoov8|nurali小七/k—2563/王/会飞的鱼"
   },
   {
    "file": "shard-0004.js",
    "count": 500,
-   "from": "大雾|张一乔/未知音素",
-   "to": "我不要一直想你|杨胖雨/yihuik苡慧"
+   "from": "大梦|庄淇玟29#",
+   "to": "成都一夜|macovaseas/mulasakee/艾志恒asen/d"
   },
   {
    "file": "shard-0005.js",
    "count": 500,
-   "from": "我亏欠|s1ent",
-   "to": "欠虐|江辰"
+   "from": "我|莫龙丹",
+   "to": "楼下便利店|rezey/giic"
   },
   {
    "file": "shard-0006.js",
    "count": 500,
-   "from": "欢|苏琛",
-   "to": "第七个愿|梶"
+   "from": "楼顶或窗户|加木",
+   "to": "童话故事|璟年/段星宇"
   },
   {
    "file": "shard-0007.js",
    "count": 500,
-   "from": "第五大道|828",
-   "to": "追|陈壹千"
+   "from": "竹枝词粤语版|洪尘",
+   "to": "迷失在北京|文氓苏"
   },
   {
    "file": "shard-0008.js",
-   "count": 328,
-   "from": "追晚风的人|徐薇",
+   "count": 338,
+   "from": "迷失情感迷宫|曾舜晞",
    "to": "퇴사할게여|饼饼有礼"
   }
  ]
