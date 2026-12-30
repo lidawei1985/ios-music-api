@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:32:48Z",
+ "updated": "2026-12-30T03:00:37Z",
  "hotkeys": [
   {
    "k": "我们的歌",
@@ -8875,7 +8875,7 @@
   {
    "topid": "27",
    "name": "新歌榜",
-   "count": 100,
+   "count": 89,
    "songs": [
     {
      "title": "99%",
@@ -9764,23 +9764,6 @@
      "rank": "50"
     },
     {
-     "title": "吞",
-     "singer": "张靓颖",
-     "singers": [
-      {
-       "name": "张靓颖",
-       "mid": "000aw4WC2EQYTv"
-      }
-     ],
-     "album": "集简",
-     "duration": 228,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
-     "mid": "004K6r2C07ab5d",
-     "albummid": "001AFhMD208BNk",
-     "vid": "",
-     "rank": "51"
-    },
-    {
      "title": "生如歌",
      "singer": "周深",
      "singers": [
@@ -9795,24 +9778,41 @@
      "mid": "003n11nK0hOEJU",
      "albummid": "003xKBUC4JYnN5",
      "vid": "",
-     "rank": "52"
+     "rank": "55"
     },
     {
-     "title": "要多无聊有多美好",
-     "singer": "张靓颖",
+     "title": "入阵曲",
+     "singer": "告五人犬青",
      "singers": [
       {
-       "name": "张靓颖",
-       "mid": "000aw4WC2EQYTv"
+       "name": "告五人犬青",
+       "mid": "004axi1C2ms14k"
       }
      ],
-     "album": "集简",
-     "duration": 258,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
-     "mid": "0015YbfN2JEfwx",
-     "albummid": "001AFhMD208BNk",
+     "album": "女也 2",
+     "duration": 286,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002tE6Ri2Mx5qI.jpg",
+     "mid": "003rJl2t2WPoQj",
+     "albummid": "002tE6Ri2Mx5qI",
      "vid": "",
-     "rank": "53"
+     "rank": "57"
+    },
+    {
+     "title": "八千里路明月照",
+     "singer": "浅影阿",
+     "singers": [
+      {
+       "name": "浅影阿",
+       "mid": "000ekd2Z3h0mED"
+      }
+     ],
+     "album": "八千里路明月照",
+     "duration": 182,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000gtEdZ37n32h.jpg",
+     "mid": "000Fu6jk2DIHVH",
+     "albummid": "000gtEdZ37n32h",
+     "vid": "",
+     "rank": "58"
     },
     {
      "title": "巷口",
@@ -9829,7 +9829,160 @@
      "mid": "004N1WI313yVZh",
      "albummid": "002NxiF00T5YRT",
      "vid": "",
-     "rank": "54"
+     "rank": "59"
+    },
+    {
+     "title": "选择失忆",
+     "singer": "七元",
+     "singers": [
+      {
+       "name": "七元",
+       "mid": "003HUF9Z1kL0MU"
+      }
+     ],
+     "album": "选择失忆",
+     "duration": 249,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000017I21j3Jx2fm.jpg",
+     "mid": "003auaLU0twnel",
+     "albummid": "0017I21j3Jx2fm",
+     "vid": "",
+     "rank": "60"
+    },
+    {
+     "title": "팅팅 (TiNG TiNG)",
+     "singer": "UNCHILD",
+     "singers": [
+      {
+       "name": "UNCHILD",
+       "mid": "002TGtQK0pGV7f"
+      }
+     ],
+     "album": "TiNG TiNG",
+     "duration": 150,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000035TRrM2BQ59r.jpg",
+     "mid": "004dvrcZ4HmY70",
+     "albummid": "0035TRrM2BQ59r",
+     "vid": "",
+     "rank": "62"
+    },
+    {
+     "title": "Bananas",
+     "singer": "LNGSHOT",
+     "singers": [
+      {
+       "name": "LNGSHOT",
+       "mid": "003a3fgr23v6eS"
+      }
+     ],
+     "album": "S.W.I.S.H.",
+     "duration": 165,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Gpwyu4BMrkg.jpg",
+     "mid": "004G4IhQ30L8BO",
+     "albummid": "001Gpwyu4BMrkg",
+     "vid": "",
+     "rank": "64"
+    },
+    {
+     "title": "荒诞乐园",
+     "singer": "MaxY",
+     "singers": [
+      {
+       "name": "MaxY",
+       "mid": "004ATWeY0X70at"
+      }
+     ],
+     "album": "荒诞乐园（我的脑袋住着一座游乐园）",
+     "duration": 192,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002q3H7k0JDj0b.jpg",
+     "mid": "003eDntv3VMic4",
+     "albummid": "002q3H7k0JDj0b",
+     "vid": "",
+     "rank": "65"
+    },
+    {
+     "title": "Fall in Love with Your Friends",
+     "singer": "Neptunica",
+     "singers": [
+      {
+       "name": "Neptunica",
+       "mid": "003rWNFi431HAV"
+      }
+     ],
+     "album": "Fall in Love with Your Friends",
+     "duration": 120,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001jVnTh2HALYu.jpg",
+     "mid": "004EeJHc28Lvcb",
+     "albummid": "001jVnTh2HALYu",
+     "vid": "",
+     "rank": "67"
+    },
+    {
+     "title": "后海里没有海",
+     "singer": "吕口口",
+     "singers": [
+      {
+       "name": "吕口口",
+       "mid": "003c3Xse2ZvL2S"
+      }
+     ],
+     "album": "后海里没有海",
+     "duration": 210,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000u7s4s21K8EV.jpg",
+     "mid": "000UGs4p27TMgu",
+     "albummid": "000u7s4s21K8EV",
+     "vid": "",
+     "rank": "68"
+    },
+    {
+     "title": "抓住我",
+     "singer": "张靓颖",
+     "singers": [
+      {
+       "name": "张靓颖",
+       "mid": "000aw4WC2EQYTv"
+      }
+     ],
+     "album": "集简",
+     "duration": 287,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
+     "mid": "0044pXm30LIOp5",
+     "albummid": "001AFhMD208BNk",
+     "vid": "",
+     "rank": "70"
+    },
+    {
+     "title": "她好天真",
+     "singer": "正在进行石女士",
+     "singers": [
+      {
+       "name": "正在进行石女士",
+       "mid": "003Qrok80jMXLi"
+      }
+     ],
+     "album": "她好天真",
+     "duration": 213,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004YCUg31cdIFP.jpg",
+     "mid": "002ftkZ70VcbbW",
+     "albummid": "004YCUg31cdIFP",
+     "vid": "",
+     "rank": "71"
+    },
+    {
+     "title": "10000小时",
+     "singer": "TizzyT",
+     "singers": [
+      {
+       "name": "TizzyT",
+       "mid": "000UismY3Pa6Qh"
+      }
+     ],
+     "album": "10000小时",
+     "duration": 246,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001birLI0EgY8L.jpg",
+     "mid": "001TMSHz2HiZca",
+     "albummid": "001birLI0EgY8L",
+     "vid": "",
+     "rank": "72"
     },
     {
      "title": "小夜晚",
@@ -9850,312 +10003,7 @@
      "mid": "002LZUL103Gh1A",
      "albummid": "000VgPRY1iqSzS",
      "vid": "",
-     "rank": "55"
-    },
-    {
-     "title": "Some more",
-     "singer": "ONER岳岳",
-     "singers": [
-      {
-       "name": "ONER岳岳",
-       "mid": "002AVFSs3Q7qDD"
-      }
-     ],
-     "album": "Some more",
-     "duration": 177,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rtRMf0UPscw.jpg",
-     "mid": "001l7nwb2o8AKw",
-     "albummid": "003rtRMf0UPscw",
-     "vid": "",
-     "rank": "56"
-    },
-    {
-     "title": "生",
-     "singer": "许飞",
-     "singers": [
-      {
-       "name": "许飞",
-       "mid": "000ohzzi3esYiQ"
-      }
-     ],
-     "album": "生",
-     "duration": 253,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004CNnwp40IFQu.jpg",
-     "mid": "001YIRHo1zUcik",
-     "albummid": "004CNnwp40IFQu",
-     "vid": "",
-     "rank": "57"
-    },
-    {
-     "title": "爱了无所谓",
-     "singer": "A-Lin",
-     "singers": [
-      {
-       "name": "A-Lin",
-       "mid": "003ArN8Z0WpjTz"
-      }
-     ],
-     "album": "你",
-     "duration": 228,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000011xHgp3dCgNG.jpg",
-     "mid": "002vhaMD2OAK4b",
-     "albummid": "0011xHgp3dCgNG",
-     "vid": "",
-     "rank": "58"
-    },
-    {
-     "title": "入阵曲",
-     "singer": "告五人犬青",
-     "singers": [
-      {
-       "name": "告五人犬青",
-       "mid": "004axi1C2ms14k"
-      }
-     ],
-     "album": "女也 2",
-     "duration": 286,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002tE6Ri2Mx5qI.jpg",
-     "mid": "003rJl2t2WPoQj",
-     "albummid": "002tE6Ri2Mx5qI",
-     "vid": "",
-     "rank": "59"
-    },
-    {
-     "title": "纤维",
-     "singer": "单依纯",
-     "singers": [
-      {
-       "name": "单依纯",
-       "mid": "002ug9Ha2zYM1y"
-      }
-     ],
-     "album": "纯妹妹2.0巡回演唱会LIVE专辑",
-     "duration": 299,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rc4tq1Hx5lX.jpg",
-     "mid": "003SGIPr44FtHW",
-     "albummid": "003rc4tq1Hx5lX",
-     "vid": "",
-     "rank": "60"
-    },
-    {
-     "title": "Bananas",
-     "singer": "LNGSHOT",
-     "singers": [
-      {
-       "name": "LNGSHOT",
-       "mid": "003a3fgr23v6eS"
-      }
-     ],
-     "album": "S.W.I.S.H.",
-     "duration": 165,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Gpwyu4BMrkg.jpg",
-     "mid": "004G4IhQ30L8BO",
-     "albummid": "001Gpwyu4BMrkg",
-     "vid": "",
-     "rank": "61"
-    },
-    {
-     "title": "冬叶",
-     "singer": "刘思鉴",
-     "singers": [
-      {
-       "name": "刘思鉴",
-       "mid": "002HNTfl3Wekat"
-      }
-     ],
-     "album": "冬叶",
-     "duration": 183,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000b43j84Toont.jpg",
-     "mid": "000Hqvdy1qX2tI",
-     "albummid": "000b43j84Toont",
-     "vid": "",
-     "rank": "62"
-    },
-    {
-     "title": "你也成为苦瓜大王了吗 (氛围版)",
-     "singer": "周深深",
-     "singers": [
-      {
-       "name": "周深深",
-       "mid": "00352ilz0eBkEW"
-      }
-     ],
-     "album": "你也成为苦瓜大王了吗（氛围版）",
-     "duration": 180,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000zMHiE1C5Cx5.jpg",
-     "mid": "000boXHY3M2G6T",
-     "albummid": "000zMHiE1C5Cx5",
-     "vid": "",
-     "rank": "63"
-    },
-    {
-     "title": "过活",
-     "singer": "单依纯",
-     "singers": [
-      {
-       "name": "单依纯",
-       "mid": "002ug9Ha2zYM1y"
-      }
-     ],
-     "album": "独白",
-     "duration": 294,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
-     "mid": "004dKXKe4HlVaT",
-     "albummid": "002j0Cf12aqyOy",
-     "vid": "",
-     "rank": "64"
-    },
-    {
-     "title": "后海里没有海",
-     "singer": "吕口口",
-     "singers": [
-      {
-       "name": "吕口口",
-       "mid": "003c3Xse2ZvL2S"
-      }
-     ],
-     "album": "后海里没有海",
-     "duration": 210,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000u7s4s21K8EV.jpg",
-     "mid": "000UGs4p27TMgu",
-     "albummid": "000u7s4s21K8EV",
-     "vid": "",
-     "rank": "65"
-    },
-    {
-     "title": "香燃尽",
-     "singer": "周林枫",
-     "singers": [
-      {
-       "name": "周林枫",
-       "mid": "002LlLHa3jSdoa"
-      }
-     ],
-     "album": "香燃尽",
-     "duration": 247,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004fTJ9H0gzC7W.jpg",
-     "mid": "0036JxoY0iJ0N1",
-     "albummid": "004fTJ9H0gzC7W",
-     "vid": "",
-     "rank": "66"
-    },
-    {
-     "title": "八千里路明月照",
-     "singer": "浅影阿",
-     "singers": [
-      {
-       "name": "浅影阿",
-       "mid": "000ekd2Z3h0mED"
-      }
-     ],
-     "album": "八千里路明月照",
-     "duration": 182,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000gtEdZ37n32h.jpg",
-     "mid": "000Fu6jk2DIHVH",
-     "albummid": "000gtEdZ37n32h",
-     "vid": "",
-     "rank": "67"
-    },
-    {
-     "title": "10000小时",
-     "singer": "TizzyT",
-     "singers": [
-      {
-       "name": "TizzyT",
-       "mid": "000UismY3Pa6Qh"
-      }
-     ],
-     "album": "10000小时",
-     "duration": 246,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001birLI0EgY8L.jpg",
-     "mid": "001TMSHz2HiZca",
-     "albummid": "001birLI0EgY8L",
-     "vid": "",
-     "rank": "68"
-    },
-    {
-     "title": "Feels Like D4YONE",
-     "singer": "D4YONE+/沈叙律（Ethan）/姜泰元（Samuel）/尹灿（Jason）",
-     "singers": [
-      {
-       "name": "D4YONE+",
-       "mid": "004aysKe3Jpcb4"
-      },
-      {
-       "name": "沈叙律（Ethan）",
-       "mid": "001EvqZs3tkI3K"
-      },
-      {
-       "name": "姜泰元（Samuel）",
-       "mid": "003bQlnI024ltb"
-      },
-      {
-       "name": "尹灿（Jason）",
-       "mid": "001tEpqx31iQId"
-      }
-     ],
-     "album": "FEELS LIKE D4YONE",
-     "duration": 229,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004MLd9c48edRa.jpg",
-     "mid": "004HMYwZ3gh8HK",
-     "albummid": "004MLd9c48edRa",
-     "vid": "",
-     "rank": "69"
-    },
-    {
-     "title": "팅팅 (TiNG TiNG)",
-     "singer": "UNCHILD",
-     "singers": [
-      {
-       "name": "UNCHILD",
-       "mid": "002TGtQK0pGV7f"
-      }
-     ],
-     "album": "TiNG TiNG",
-     "duration": 150,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000035TRrM2BQ59r.jpg",
-     "mid": "004dvrcZ4HmY70",
-     "albummid": "0035TRrM2BQ59r",
-     "vid": "",
-     "rank": "70"
-    },
-    {
-     "title": "抓住我",
-     "singer": "张靓颖",
-     "singers": [
-      {
-       "name": "张靓颖",
-       "mid": "000aw4WC2EQYTv"
-      }
-     ],
-     "album": "集简",
-     "duration": 287,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
-     "mid": "0044pXm30LIOp5",
-     "albummid": "001AFhMD208BNk",
-     "vid": "",
-     "rank": "71"
-    },
-    {
-     "title": "腐烂",
-     "singer": "陈建宇/胡博文",
-     "singers": [
-      {
-       "name": "陈建宇",
-       "mid": "000sgyQ11LTzGH"
-      },
-      {
-       "name": "胡博文",
-       "mid": "0035wN8N3qKeg1"
-      }
-     ],
-     "album": "新生",
-     "duration": 211,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ohdQn48IIUV.jpg",
-     "mid": "001mAclF2UtVf7",
-     "albummid": "003ohdQn48IIUV",
-     "vid": "",
-     "rank": "72"
+     "rank": "73"
     },
     {
      "title": "人无再少年",
@@ -10172,39 +10020,22 @@
      "mid": "002gb2nI3xSX91",
      "albummid": "001Kk3lm35fo1N",
      "vid": "",
-     "rank": "73"
-    },
-    {
-     "title": "有灵",
-     "singer": "郁可唯",
-     "singers": [
-      {
-       "name": "郁可唯",
-       "mid": "000NUoMp2WAEpO"
-      }
-     ],
-     "album": "平原",
-     "duration": 232,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eHoVi3tpNMZ.jpg",
-     "mid": "001ySkiE1f8fIX",
-     "albummid": "000eHoVi3tpNMZ",
-     "vid": "",
      "rank": "74"
     },
     {
-     "title": "多想留在你身边",
-     "singer": "赵乃吉",
+     "title": "过活",
+     "singer": "单依纯",
      "singers": [
       {
-       "name": "赵乃吉",
-       "mid": "003jTY4I4f2ETE"
+       "name": "单依纯",
+       "mid": "002ug9Ha2zYM1y"
       }
      ],
-     "album": "多想留在你身边",
-     "duration": 211,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001DGOmD4UVMJG.jpg",
-     "mid": "0018YeHY2dvtXA",
-     "albummid": "001DGOmD4UVMJG",
+     "album": "独白",
+     "duration": 294,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
+     "mid": "004dKXKe4HlVaT",
+     "albummid": "002j0Cf12aqyOy",
      "vid": "",
      "rank": "75"
     },
@@ -10226,106 +10057,21 @@
      "rank": "76"
     },
     {
-     "title": "人质宝贝",
-     "singer": "丁程鑫",
+     "title": "爱了无所谓",
+     "singer": "A-Lin",
      "singers": [
       {
-       "name": "丁程鑫",
-       "mid": "002J81Pr09yjag"
+       "name": "A-Lin",
+       "mid": "003ArN8Z0WpjTz"
       }
      ],
-     "album": "人质宝贝",
-     "duration": 189,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Kfiu13hSuPE.jpg",
-     "mid": "003jvNyt0Zi1z6",
-     "albummid": "000Kfiu13hSuPE",
+     "album": "你",
+     "duration": 228,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000011xHgp3dCgNG.jpg",
+     "mid": "002vhaMD2OAK4b",
+     "albummid": "0011xHgp3dCgNG",
      "vid": "",
      "rank": "77"
-    },
-    {
-     "title": "人生这杯酒",
-     "singer": "田园",
-     "singers": [
-      {
-       "name": "田园",
-       "mid": "003fiRjW3AjBSv"
-      }
-     ],
-     "album": "人生这杯酒",
-     "duration": 166,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rFF7f3qcumo.jpg",
-     "mid": "0031lbux3Uqvd3",
-     "albummid": "003rFF7f3qcumo",
-     "vid": "",
-     "rank": "78"
-    },
-    {
-     "title": "本来就不可能",
-     "singer": "单依纯",
-     "singers": [
-      {
-       "name": "单依纯",
-       "mid": "002ug9Ha2zYM1y"
-      }
-     ],
-     "album": "独白",
-     "duration": 270,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
-     "mid": "002bpWBB3PVAmn",
-     "albummid": "002j0Cf12aqyOy",
-     "vid": "",
-     "rank": "79"
-    },
-    {
-     "title": "她好天真",
-     "singer": "正在进行石女士",
-     "singers": [
-      {
-       "name": "正在进行石女士",
-       "mid": "003Qrok80jMXLi"
-      }
-     ],
-     "album": "她好天真",
-     "duration": 213,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004YCUg31cdIFP.jpg",
-     "mid": "002ftkZ70VcbbW",
-     "albummid": "004YCUg31cdIFP",
-     "vid": "",
-     "rank": "80"
-    },
-    {
-     "title": "烈",
-     "singer": "单依纯",
-     "singers": [
-      {
-       "name": "单依纯",
-       "mid": "002ug9Ha2zYM1y"
-      }
-     ],
-     "album": "独白",
-     "duration": 231,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
-     "mid": "001iNI9q3AfQ2R",
-     "albummid": "002j0Cf12aqyOy",
-     "vid": "",
-     "rank": "81"
-    },
-    {
-     "title": "我试着关上心门不再等",
-     "singer": "正在进行石女士",
-     "singers": [
-      {
-       "name": "正在进行石女士",
-       "mid": "003Qrok80jMXLi"
-      }
-     ],
-     "album": "我试着关上心门不再等",
-     "duration": 176,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001CUfUX1k0Efk.jpg",
-     "mid": "003LrNZH1RpzSE",
-     "albummid": "001CUfUX1k0Efk",
-     "vid": "",
-     "rank": "82"
     },
     {
      "title": "爱是神明",
@@ -10342,109 +10088,24 @@
      "mid": "000Z0D3p0Gwh97",
      "albummid": "000Uy7Qh0tq1v8",
      "vid": "",
-     "rank": "83"
+     "rank": "78"
     },
     {
-     "title": "让泪化作相思雨",
-     "singer": "张妙格",
+     "title": "纤维",
+     "singer": "单依纯",
      "singers": [
       {
-       "name": "张妙格",
-       "mid": "003JzFDg1hUYMk"
+       "name": "单依纯",
+       "mid": "002ug9Ha2zYM1y"
       }
      ],
-     "album": "让泪化作相思雨（氛围版）",
-     "duration": 189,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ontSI1knACC.jpg",
-     "mid": "003UUJN32ChAFV",
-     "albummid": "003ontSI1knACC",
+     "album": "纯妹妹2.0巡回演唱会LIVE专辑",
+     "duration": 299,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rc4tq1Hx5lX.jpg",
+     "mid": "003SGIPr44FtHW",
+     "albummid": "003rc4tq1Hx5lX",
      "vid": "",
-     "rank": "84"
-    },
-    {
-     "title": "一切会好的",
-     "singer": "张靓颖",
-     "singers": [
-      {
-       "name": "张靓颖",
-       "mid": "000aw4WC2EQYTv"
-      }
-     ],
-     "album": "集简",
-     "duration": 243,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
-     "mid": "001vuYpc1DYOip",
-     "albummid": "001AFhMD208BNk",
-     "vid": "",
-     "rank": "85"
-    },
-    {
-     "title": "Fall in Love with Your Friends",
-     "singer": "Neptunica",
-     "singers": [
-      {
-       "name": "Neptunica",
-       "mid": "003rWNFi431HAV"
-      }
-     ],
-     "album": "Fall in Love with Your Friends",
-     "duration": 120,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001jVnTh2HALYu.jpg",
-     "mid": "004EeJHc28Lvcb",
-     "albummid": "001jVnTh2HALYu",
-     "vid": "",
-     "rank": "86"
-    },
-    {
-     "title": "杰作",
-     "singer": "江辰",
-     "singers": [
-      {
-       "name": "江辰",
-       "mid": "004XwDaf3xVKop"
-      }
-     ],
-     "album": "杰作",
-     "duration": 210,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004G97CY1XNo1G.jpg",
-     "mid": "000kWuRW3k1LE9",
-     "albummid": "004G97CY1XNo1G",
-     "vid": "",
-     "rank": "87"
-    },
-    {
-     "title": "百年好合",
-     "singer": "徐佳莹",
-     "singers": [
-      {
-       "name": "徐佳莹",
-       "mid": "002LZVMH0zc8F4"
-      }
-     ],
-     "album": "声音的隐喻",
-     "duration": 266,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
-     "mid": "002zHEVn3mduiY",
-     "albummid": "004Tgnoy3Cpk9s",
-     "vid": "",
-     "rank": "88"
-    },
-    {
-     "title": "白日梦醒 (氛围版)",
-     "singer": "周深深",
-     "singers": [
-      {
-       "name": "周深深",
-       "mid": "00352ilz0eBkEW"
-      }
-     ],
-     "album": "白日梦醒（氛围版）",
-     "duration": 214,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001ccUJS3PTNWK.jpg",
-     "mid": "001hCxA00ADMHA",
-     "albummid": "001ccUJS3PTNWK",
-     "vid": "",
-     "rank": "89"
+     "rank": "79"
     },
     {
      "title": "凡夫俗子",
@@ -10461,7 +10122,41 @@
      "mid": "002Bu87j2zUdQX",
      "albummid": "003zW0tX4aHqIf",
      "vid": "",
-     "rank": "90"
+     "rank": "80"
+    },
+    {
+     "title": "有灵",
+     "singer": "郁可唯",
+     "singers": [
+      {
+       "name": "郁可唯",
+       "mid": "000NUoMp2WAEpO"
+      }
+     ],
+     "album": "平原",
+     "duration": 232,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eHoVi3tpNMZ.jpg",
+     "mid": "001ySkiE1f8fIX",
+     "albummid": "000eHoVi3tpNMZ",
+     "vid": "",
+     "rank": "81"
+    },
+    {
+     "title": "还想再见",
+     "singer": "文夫",
+     "singers": [
+      {
+       "name": "文夫",
+       "mid": "0011Q1CR1FAUku"
+      }
+     ],
+     "album": "还想再见",
+     "duration": 246,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000002N9sC3Ft9bw.jpg",
+     "mid": "000dli8Q1uGokD",
+     "albummid": "0002N9sC3Ft9bw",
+     "vid": "",
+     "rank": "82"
     },
     {
      "title": "谢谢一辈子 (女生版)",
@@ -10478,73 +10173,179 @@
      "mid": "001FhSze2Acqol",
      "albummid": "00044tts2rMiNx",
      "vid": "",
+     "rank": "83"
+    },
+    {
+     "title": "白日梦醒 (氛围版)",
+     "singer": "周深深",
+     "singers": [
+      {
+       "name": "周深深",
+       "mid": "00352ilz0eBkEW"
+      }
+     ],
+     "album": "白日梦醒（氛围版）",
+     "duration": 214,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001ccUJS3PTNWK.jpg",
+     "mid": "001hCxA00ADMHA",
+     "albummid": "001ccUJS3PTNWK",
+     "vid": "",
+     "rank": "86"
+    },
+    {
+     "title": "你也成为苦瓜大王了吗 (氛围版)",
+     "singer": "周深深",
+     "singers": [
+      {
+       "name": "周深深",
+       "mid": "00352ilz0eBkEW"
+      }
+     ],
+     "album": "你也成为苦瓜大王了吗（氛围版）",
+     "duration": 180,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000zMHiE1C5Cx5.jpg",
+     "mid": "000boXHY3M2G6T",
+     "albummid": "000zMHiE1C5Cx5",
+     "vid": "",
+     "rank": "87"
+    },
+    {
+     "title": "烈",
+     "singer": "单依纯",
+     "singers": [
+      {
+       "name": "单依纯",
+       "mid": "002ug9Ha2zYM1y"
+      }
+     ],
+     "album": "独白",
+     "duration": 231,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
+     "mid": "001iNI9q3AfQ2R",
+     "albummid": "002j0Cf12aqyOy",
+     "vid": "",
+     "rank": "88"
+    },
+    {
+     "title": "百年好合",
+     "singer": "徐佳莹",
+     "singers": [
+      {
+       "name": "徐佳莹",
+       "mid": "002LZVMH0zc8F4"
+      }
+     ],
+     "album": "声音的隐喻",
+     "duration": 266,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Tgnoy3Cpk9s.jpg",
+     "mid": "002zHEVn3mduiY",
+     "albummid": "004Tgnoy3Cpk9s",
+     "vid": "",
+     "rank": "89"
+    },
+    {
+     "title": "香燃尽",
+     "singer": "周林枫",
+     "singers": [
+      {
+       "name": "周林枫",
+       "mid": "002LlLHa3jSdoa"
+      }
+     ],
+     "album": "香燃尽",
+     "duration": 247,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004fTJ9H0gzC7W.jpg",
+     "mid": "0036JxoY0iJ0N1",
+     "albummid": "004fTJ9H0gzC7W",
+     "vid": "",
+     "rank": "90"
+    },
+    {
+     "title": "本来就不可能",
+     "singer": "单依纯",
+     "singers": [
+      {
+       "name": "单依纯",
+       "mid": "002ug9Ha2zYM1y"
+      }
+     ],
+     "album": "独白",
+     "duration": 270,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
+     "mid": "002bpWBB3PVAmn",
+     "albummid": "002j0Cf12aqyOy",
+     "vid": "",
      "rank": "91"
     },
     {
-     "title": "不是我不珍惜",
-     "singer": "吕口口",
+     "title": "听秒针的人",
+     "singer": "叶梓晴/罗嘉辉",
      "singers": [
       {
-       "name": "吕口口",
-       "mid": "003c3Xse2ZvL2S"
+       "name": "叶梓晴",
+       "mid": "000wEiLx3aJ8KJ"
+      },
+      {
+       "name": "罗嘉辉",
+       "mid": "000hEzP40gQ8Ja"
       }
      ],
-     "album": "不是我不珍惜",
-     "duration": 187,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000399i4119BXNF.jpg",
-     "mid": "000qH9L342fczp",
-     "albummid": "00399i4119BXNF",
+     "album": "听秒针的人",
+     "duration": 234,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002wyVyo1M56QY.jpg",
+     "mid": "0001E5au4SblvH",
+     "albummid": "002wyVyo1M56QY",
      "vid": "",
      "rank": "92"
     },
     {
-     "title": "纯真",
-     "singer": "杨千嬅",
+     "title": "人生这杯酒",
+     "singer": "田园",
      "singers": [
       {
-       "name": "杨千嬅",
-       "mid": "000xogLP35ayzS"
+       "name": "田园",
+       "mid": "003fiRjW3AjBSv"
       }
      ],
-     "album": "女也 2",
-     "duration": 278,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003fhZk03df987.jpg",
-     "mid": "0038mqEs49w48l",
-     "albummid": "003fhZk03df987",
+     "album": "人生这杯酒",
+     "duration": 166,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rFF7f3qcumo.jpg",
+     "mid": "0031lbux3Uqvd3",
+     "albummid": "003rFF7f3qcumo",
      "vid": "",
      "rank": "93"
     },
     {
-     "title": "Falling",
-     "singer": "鹭卓",
+     "title": "Fade Away",
+     "singer": "Herme4",
      "singers": [
       {
-       "name": "鹭卓",
-       "mid": "0034HhNB0CRhr5"
+       "name": "Herme4",
+       "mid": "004Vdp700m5ZMo"
       }
      ],
-     "album": "Falling",
-     "duration": 178,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000010ATOV0QXPM6.jpg",
-     "mid": "000sWUyM1nfpzy",
-     "albummid": "0010ATOV0QXPM6",
+     "album": "Yesterday",
+     "duration": 132,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000032ml980UXIez.jpg",
+     "mid": "001FqeBQ0Mwhie",
+     "albummid": "0032ml980UXIez",
      "vid": "",
      "rank": "94"
     },
     {
-     "title": "还想再见",
-     "singer": "文夫",
+     "title": "你曾是我的满心欢喜",
+     "singer": "赵乃吉",
      "singers": [
       {
-       "name": "文夫",
-       "mid": "0011Q1CR1FAUku"
+       "name": "赵乃吉",
+       "mid": "003jTY4I4f2ETE"
       }
      ],
-     "album": "还想再见",
-     "duration": 246,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000002N9sC3Ft9bw.jpg",
-     "mid": "000dli8Q1uGokD",
-     "albummid": "0002N9sC3Ft9bw",
+     "album": "你曾是我的满心欢喜",
+     "duration": 176,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004EpkDz1iFlDh.jpg",
+     "mid": "004RJb6V30BL8X",
+     "albummid": "004EpkDz1iFlDh",
      "vid": "",
      "rank": "95"
     },
@@ -10566,70 +10367,70 @@
      "rank": "96"
     },
     {
-     "title": "荒诞乐园",
-     "singer": "MaxY",
+     "title": "另一种答案",
+     "singer": "单依纯",
      "singers": [
       {
-       "name": "MaxY",
-       "mid": "004ATWeY0X70at"
+       "name": "单依纯",
+       "mid": "002ug9Ha2zYM1y"
       }
      ],
-     "album": "荒诞乐园（我的脑袋住着一座游乐园）",
-     "duration": 192,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002q3H7k0JDj0b.jpg",
-     "mid": "003eDntv3VMic4",
-     "albummid": "002q3H7k0JDj0b",
+     "album": "纯妹妹2.0巡回演唱会LIVE专辑",
+     "duration": 294,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rc4tq1Hx5lX.jpg",
+     "mid": "004UJINx1eRCtP",
+     "albummid": "003rc4tq1Hx5lX",
      "vid": "",
      "rank": "97"
     },
     {
-     "title": "木瓜(Papaya)",
-     "singer": "ONER",
+     "title": "我试着关上心门不再等",
+     "singer": "正在进行石女士",
      "singers": [
       {
-       "name": "ONER",
-       "mid": "001O93tk2nlY9T"
+       "name": "正在进行石女士",
+       "mid": "003Qrok80jMXLi"
       }
      ],
-     "album": "Sweet Punch",
-     "duration": 169,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000385gdZ1Ow6vQ.jpg",
-     "mid": "003AJ9Lw1sFQlL",
-     "albummid": "00385gdZ1Ow6vQ",
+     "album": "我试着关上心门不再等",
+     "duration": 176,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001CUfUX1k0Efk.jpg",
+     "mid": "003LrNZH1RpzSE",
+     "albummid": "001CUfUX1k0Efk",
      "vid": "",
      "rank": "98"
     },
     {
-     "title": "看了一出令我流泪的爱情电影",
-     "singer": "容祖儿",
+     "title": "嗯",
+     "singer": "王菲",
      "singers": [
       {
-       "name": "容祖儿",
-       "mid": "001uXFgt1kpLyI"
+       "name": "王菲",
+       "mid": "000GDDuQ3sGQiT"
       }
      ],
-     "album": "看了一出令我流泪的爱情电影",
-     "duration": 252,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001dKlWy3HQmfR.jpg",
-     "mid": "002lAfwq3TUg33",
-     "albummid": "001dKlWy3HQmfR",
+     "album": "是名王菲",
+     "duration": 243,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mHNSC3AMxG0.jpg",
+     "mid": "001L8Ihw0tVa0g",
+     "albummid": "002mHNSC3AMxG0",
      "vid": "",
      "rank": "99"
     },
     {
-     "title": "Fade Away",
-     "singer": "Herme4",
+     "title": "冬叶",
+     "singer": "刘思鉴",
      "singers": [
       {
-       "name": "Herme4",
-       "mid": "004Vdp700m5ZMo"
+       "name": "刘思鉴",
+       "mid": "002HNTfl3Wekat"
       }
      ],
-     "album": "Yesterday",
-     "duration": 132,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000032ml980UXIez.jpg",
-     "mid": "001FqeBQ0Mwhie",
-     "albummid": "0032ml980UXIez",
+     "album": "冬叶",
+     "duration": 183,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000b43j84Toont.jpg",
+     "mid": "000Hqvdy1qX2tI",
+     "albummid": "000b43j84Toont",
      "vid": "",
      "rank": "100"
     }
