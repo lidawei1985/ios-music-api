@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-31T08:46:25Z",
- "hotkeys": [],
+ "updated": "2026-12-31T10:44:33Z",
+ "hotkeys": [
+  {
+   "k": "我们的歌",
+   "n": 765562
+  },
+  {
+   "k": "冰雪奇缘2",
+   "n": 587404
+  },
+  {
+   "k": "张杰",
+   "n": 323823
+  },
+  {
+   "k": "桥边姑娘",
+   "n": 287637
+  },
+  {
+   "k": "星辰大海",
+   "n": 202868
+  },
+  {
+   "k": "哪咤 李宇春",
+   "n": 192652
+  },
+  {
+   "k": "左手指月",
+   "n": 164609
+  },
+  {
+   "k": "邓紫棋",
+   "n": 155475
+  },
+  {
+   "k": "酒醉的蝴蝶",
+   "n": 154236
+  },
+  {
+   "k": "左肩",
+   "n": 139814
+  },
+  {
+   "k": "从前有座灵剑山",
+   "n": 133861
+  },
+  {
+   "k": "下山",
+   "n": 122423
+  },
+  {
+   "k": "肖战",
+   "n": 107837
+  },
+  {
+   "k": "DANCE MONKEY",
+   "n": 103401
+  },
+  {
+   "k": "句号",
+   "n": 76584
+  },
+  {
+   "k": "冰雪奇缘",
+   "n": 76530
+  },
+  {
+   "k": "心似烟火",
+   "n": 69945
+  },
+  {
+   "k": "酒醉的蝴蝶原唱",
+   "n": 69664
+  },
+  {
+   "k": "句号邓紫棋",
+   "n": 68767
+  },
+  {
+   "k": "IU",
+   "n": 67439
+  }
+ ],
  "lists": [
   {
    "topid": "26",
@@ -12303,6 +12384,163 @@
    "count": 100,
    "songs": [
     {
+     "title": "Edge of the Knife",
+     "singer": "周深",
+     "singers": [
+      {
+       "name": "周深",
+       "mid": "003fA5G40k6hKc"
+      }
+     ],
+     "album": "SHEN",
+     "duration": 204,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004cbkZ94Dt0hS.jpg",
+     "mid": "001qmLlq1jXdUZ",
+     "albummid": "004cbkZ94Dt0hS",
+     "vid": "",
+     "rank": "1"
+    },
+    {
+     "title": "失心 (Heartbreak)",
+     "singer": "张真源",
+     "singers": [
+      {
+       "name": "张真源",
+       "mid": "000c1x452OEKGL"
+      }
+     ],
+     "album": "失心 (Heartbreak)",
+     "duration": 226,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002XeNq23t2clF.jpg",
+     "mid": "0017gvox1uyG1J",
+     "albummid": "002XeNq23t2clF",
+     "vid": "",
+     "rank": "2"
+    },
+    {
+     "title": "Something",
+     "singer": "周深",
+     "singers": [
+      {
+       "name": "周深",
+       "mid": "003fA5G40k6hKc"
+      }
+     ],
+     "album": "SHEN",
+     "duration": 214,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004cbkZ94Dt0hS.jpg",
+     "mid": "001vOj8v1aMeoO",
+     "albummid": "004cbkZ94Dt0hS",
+     "vid": "",
+     "rank": "3"
+    },
+    {
+     "title": "99%",
+     "singer": "丁程鑫",
+     "singers": [
+      {
+       "name": "丁程鑫",
+       "mid": "002J81Pr09yjag"
+      }
+     ],
+     "album": "99%",
+     "duration": 216,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001xiQjV0u2itw.jpg",
+     "mid": "0025YqqS1vYni3",
+     "albummid": "001xiQjV0u2itw",
+     "vid": "",
+     "rank": "4"
+    },
+    {
+     "title": "一个女人一生中的二十四小时",
+     "singer": "张靓颖",
+     "singers": [
+      {
+       "name": "张靓颖",
+       "mid": "000aw4WC2EQYTv"
+      }
+     ],
+     "album": "集简",
+     "duration": 305,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
+     "mid": "002FED5O26XDPM",
+     "albummid": "001AFhMD208BNk",
+     "vid": "",
+     "rank": "5"
+    },
+    {
+     "title": "笨拙的冬",
+     "singer": "沙一汀EL/周翊然",
+     "singers": [
+      {
+       "name": "沙一汀EL",
+       "mid": "001RRzHr32gtwe"
+      },
+      {
+       "name": "周翊然",
+       "mid": "002ru3nk3838PE"
+      }
+     ],
+     "album": "笨拙的冬",
+     "duration": 189,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001xBWB24UcuFK.jpg",
+     "mid": "001oTWlC3SgEM3",
+     "albummid": "001xBWB24UcuFK",
+     "vid": "",
+     "rank": "6"
+    },
+    {
+     "title": "规矩 (RULES)",
+     "singer": "张艺兴",
+     "singers": [
+      {
+       "name": "张艺兴",
+       "mid": "002MfEld3FWp0R"
+      }
+     ],
+     "album": "规矩 (RULES)",
+     "duration": 162,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000gNqgE3PDXsJ.jpg",
+     "mid": "003kB6GK3Ujewp",
+     "albummid": "000gNqgE3PDXsJ",
+     "vid": "",
+     "rank": "7"
+    },
+    {
+     "title": "陪我爱到圣诞节后",
+     "singer": "TF_ING张子墨",
+     "singers": [
+      {
+       "name": "TF_ING张子墨",
+       "mid": "001KCoKa3k8Qj3"
+      }
+     ],
+     "album": "陪我爱到圣诞节后",
+     "duration": 200,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001toJYm2H7yi3.jpg",
+     "mid": "0009j8UF3upNDH",
+     "albummid": "001toJYm2H7yi3",
+     "vid": "",
+     "rank": "8"
+    },
+    {
+     "title": "雪落 And the Snow Falls",
+     "singer": "HOYO-MiX",
+     "singers": [
+      {
+       "name": "HOYO-MiX",
+       "mid": "001uz8tl04tdL8"
+      }
+     ],
+     "album": "原神-雪落 And the Snow Falls",
+     "duration": 185,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000011Urcj4LXsgw.jpg",
+     "mid": "004ABHym3hPGk7",
+     "albummid": "0011Urcj4LXsgw",
+     "vid": "",
+     "rank": "9"
+    },
+    {
      "title": "Enough",
      "singer": "周深",
      "singers": [
@@ -12317,75 +12555,24 @@
      "mid": "0049wyRF4YeWqz",
      "albummid": "004cbkZ94Dt0hS",
      "vid": "",
-     "rank": "1"
+     "rank": "10"
     },
     {
-     "title": "尘埃",
-     "singer": "王菲",
+     "title": "One Last Run",
+     "singer": "马嘉祺",
      "singers": [
       {
-       "name": "王菲",
-       "mid": "000GDDuQ3sGQiT"
+       "name": "马嘉祺",
+       "mid": "004aejZR04LPCH"
       }
      ],
-     "album": "是名王菲",
-     "duration": 281,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mHNSC3AMxG0.jpg",
-     "mid": "004QM8Pq3KdCRj",
-     "albummid": "002mHNSC3AMxG0",
+     "album": "One Last Run",
+     "duration": 201,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000QXK3F4UvX3P.jpg",
+     "mid": "001Y5GY34I1VqU",
+     "albummid": "000QXK3F4UvX3P",
      "vid": "",
-     "rank": "2"
-    },
-    {
-     "title": "农民与土地",
-     "singer": "薛之谦",
-     "singers": [
-      {
-       "name": "薛之谦",
-       "mid": "002J4UUk29y8BY"
-      }
-     ],
-     "album": "农民与土地",
-     "duration": 292,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001ru0OH0rPFfu.jpg",
-     "mid": "004XTIIB45Bgvr",
-     "albummid": "001ru0OH0rPFfu",
-     "vid": "",
-     "rank": "3"
-    },
-    {
-     "title": "我不难过",
-     "singer": "李荣浩",
-     "singers": [
-      {
-       "name": "李荣浩",
-       "mid": "000aHmbL2aPXWH"
-      }
-     ],
-     "album": "我不难过",
-     "duration": 298,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003OSeIh0iX1vS.jpg",
-     "mid": "0029ZA6u3rZBfb",
-     "albummid": "003OSeIh0iX1vS",
-     "vid": "",
-     "rank": "4"
-    },
-    {
-     "title": "嘿",
-     "singer": "王菲",
-     "singers": [
-      {
-       "name": "王菲",
-       "mid": "000GDDuQ3sGQiT"
-      }
-     ],
-     "album": "是名王菲",
-     "duration": 252,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mHNSC3AMxG0.jpg",
-     "mid": "000Q8RUb181kn9",
-     "albummid": "002mHNSC3AMxG0",
-     "vid": "",
-     "rank": "5"
+     "rank": "11"
     },
     {
      "title": "慌啥子嘛 (赵本山版)",
@@ -12402,58 +12589,164 @@
      "mid": "002lzYCa14usQ5",
      "albummid": "003CuoS534m1aY",
      "vid": "",
-     "rank": "6"
+     "rank": "12"
     },
     {
-     "title": "不无非",
-     "singer": "王菲",
+     "title": "LIKE WOW",
+     "singer": "刘雨昕",
      "singers": [
       {
-       "name": "王菲",
-       "mid": "000GDDuQ3sGQiT"
+       "name": "刘雨昕",
+       "mid": "001uGW6E0C9wva"
       }
      ],
-     "album": "是名王菲",
-     "duration": 241,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mHNSC3AMxG0.jpg",
-     "mid": "0033Tz9h3o0wt5",
-     "albummid": "002mHNSC3AMxG0",
+     "album": "NEW XANADU",
+     "duration": 170,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002AfZU53qDmhM.jpg",
+     "mid": "000Hg9eg2oPp7I",
+     "albummid": "002AfZU53qDmhM",
      "vid": "",
-     "rank": "7"
+     "rank": "13"
     },
     {
-     "title": "嗯",
-     "singer": "王菲",
+     "title": "农民与土地",
+     "singer": "薛之谦",
      "singers": [
       {
-       "name": "王菲",
-       "mid": "000GDDuQ3sGQiT"
+       "name": "薛之谦",
+       "mid": "002J4UUk29y8BY"
       }
      ],
-     "album": "是名王菲",
-     "duration": 243,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mHNSC3AMxG0.jpg",
-     "mid": "001L8Ihw0tVa0g",
-     "albummid": "002mHNSC3AMxG0",
+     "album": "农民与土地",
+     "duration": 292,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001ru0OH0rPFfu.jpg",
+     "mid": "004XTIIB45Bgvr",
+     "albummid": "001ru0OH0rPFfu",
      "vid": "",
-     "rank": "8"
+     "rank": "14"
     },
     {
-     "title": "分身情人",
-     "singer": "en (王翊恩)",
+     "title": "Headlights",
+     "singer": "周深",
      "singers": [
       {
-       "name": "en (王翊恩)",
-       "mid": "001IkitI4Gcu5u"
+       "name": "周深",
+       "mid": "003fA5G40k6hKc"
       }
      ],
-     "album": "分身情人",
-     "duration": 257,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000J37wZ29wkFc.jpg",
-     "mid": "000cVU983VPtfQ",
-     "albummid": "000J37wZ29wkFc",
+     "album": "SHEN",
+     "duration": 214,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004cbkZ94Dt0hS.jpg",
+     "mid": "002vCNpJ2eU4DA",
+     "albummid": "004cbkZ94Dt0hS",
      "vid": "",
-     "rank": "9"
+     "rank": "15"
+    },
+    {
+     "title": "散仙",
+     "singer": "门尼/英雄联盟",
+     "singers": [
+      {
+       "name": "门尼",
+       "mid": "003uZllO1pCUPk"
+      },
+      {
+       "name": "英雄联盟",
+       "mid": "0000RHdG1ukDqy"
+      }
+     ],
+     "album": "散仙",
+     "duration": 210,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000023GdTd09CFhm.jpg",
+     "mid": "001EDaAJ2lnCJh",
+     "albummid": "0023GdTd09CFhm",
+     "vid": "",
+     "rank": "16"
+    },
+    {
+     "title": "Dumb",
+     "singer": "周深",
+     "singers": [
+      {
+       "name": "周深",
+       "mid": "003fA5G40k6hKc"
+      }
+     ],
+     "album": "SHEN",
+     "duration": 197,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004cbkZ94Dt0hS.jpg",
+     "mid": "000qepCd2BG5lb",
+     "albummid": "004cbkZ94Dt0hS",
+     "vid": "",
+     "rank": "17"
+    },
+    {
+     "title": "Smile",
+     "singer": "周深",
+     "singers": [
+      {
+       "name": "周深",
+       "mid": "003fA5G40k6hKc"
+      }
+     ],
+     "album": "SHEN",
+     "duration": 163,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004cbkZ94Dt0hS.jpg",
+     "mid": "004bUcap4FpUzi",
+     "albummid": "004cbkZ94Dt0hS",
+     "vid": "",
+     "rank": "18"
+    },
+    {
+     "title": "我不难过",
+     "singer": "李荣浩",
+     "singers": [
+      {
+       "name": "李荣浩",
+       "mid": "000aHmbL2aPXWH"
+      }
+     ],
+     "album": "我不难过",
+     "duration": 298,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003OSeIh0iX1vS.jpg",
+     "mid": "0029ZA6u3rZBfb",
+     "albummid": "003OSeIh0iX1vS",
+     "vid": "",
+     "rank": "19"
+    },
+    {
+     "title": "为你我受冷风吹",
+     "singer": "赵乃吉",
+     "singers": [
+      {
+       "name": "赵乃吉",
+       "mid": "003jTY4I4f2ETE"
+      }
+     ],
+     "album": "为你我受冷风吹",
+     "duration": 204,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003cYCgr3oao6e.jpg",
+     "mid": "001gpMn53S2gmJ",
+     "albummid": "003cYCgr3oao6e",
+     "vid": "",
+     "rank": "20"
+    },
+    {
+     "title": "偏流行",
+     "singer": "张靓颖",
+     "singers": [
+      {
+       "name": "张靓颖",
+       "mid": "000aw4WC2EQYTv"
+      }
+     ],
+     "album": "集简",
+     "duration": 311,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
+     "mid": "0035OcGn0Nzh9D",
+     "albummid": "001AFhMD208BNk",
+     "vid": "",
+     "rank": "21"
     },
     {
      "title": "成全",
@@ -12470,181 +12763,41 @@
      "mid": "003kmOWC3Z7mhq",
      "albummid": "003LvjkC05z7SC",
      "vid": "",
-     "rank": "10"
+     "rank": "22"
     },
     {
-     "title": "Love Story",
-     "singer": "Ghost (王琳凯)",
+     "title": "今晚就睡在野火旁",
+     "singer": "侯明昊",
      "singers": [
       {
-       "name": "Ghost (王琳凯)",
-       "mid": "003Xf2W10FZgVW"
+       "name": "侯明昊",
+       "mid": "00022XKm1mqqQR"
       }
      ],
-     "album": "Love Story",
-     "duration": 192,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001SO9EL0lTxLF.jpg",
-     "mid": "002gTGc91lfa8I",
-     "albummid": "001SO9EL0lTxLF",
+     "album": "今晚就睡在野火旁",
+     "duration": 206,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004O7o6D3X4eZb.jpg",
+     "mid": "002a2cza0MRzNr",
+     "albummid": "004O7o6D3X4eZb",
      "vid": "",
-     "rank": "11"
+     "rank": "23"
     },
     {
-     "title": "过活",
-     "singer": "单依纯",
+     "title": "所有的心跳",
+     "singer": "毛不易",
      "singers": [
       {
-       "name": "单依纯",
-       "mid": "002ug9Ha2zYM1y"
+       "name": "毛不易",
+       "mid": "001BHDR33FZVZ0"
       }
      ],
-     "album": "独白",
-     "duration": 294,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
-     "mid": "004dKXKe4HlVaT",
-     "albummid": "002j0Cf12aqyOy",
+     "album": "美顺与长生 影视剧影视原声带",
+     "duration": 261,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rLXDq3jb0BF.jpg",
+     "mid": "0022Dpw61NVGzW",
+     "albummid": "003rLXDq3jb0BF",
      "vid": "",
-     "rank": "12"
-    },
-    {
-     "title": "凡人歌",
-     "singer": "Yamy郭颖",
-     "singers": [
-      {
-       "name": "Yamy郭颖",
-       "mid": "0030Nly04GG6Ky"
-      }
-     ],
-     "album": "凡人歌",
-     "duration": 198,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002HZUIx1o36LK.jpg",
-     "mid": "000WOdv72HaSLf",
-     "albummid": "002HZUIx1o36LK",
-     "vid": "",
-     "rank": "13"
-    },
-    {
-     "title": "向野",
-     "singer": "李宇春",
-     "singers": [
-      {
-       "name": "李宇春",
-       "mid": "002ZOuVm3Qn20Y"
-      }
-     ],
-     "album": "向野",
-     "duration": 270,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RSrsT3EoNtK.jpg",
-     "mid": "001eFHD03ReHso",
-     "albummid": "003RSrsT3EoNtK",
-     "vid": "",
-     "rank": "14"
-    },
-    {
-     "title": "雾",
-     "singer": "王菲",
-     "singers": [
-      {
-       "name": "王菲",
-       "mid": "000GDDuQ3sGQiT"
-      }
-     ],
-     "album": "是名王菲",
-     "duration": 252,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mHNSC3AMxG0.jpg",
-     "mid": "0013NYOP1pPdxM",
-     "albummid": "002mHNSC3AMxG0",
-     "vid": "",
-     "rank": "15"
-    },
-    {
-     "title": "小熊 (请你抱着我抱着我)",
-     "singer": "金志文",
-     "singers": [
-      {
-       "name": "金志文",
-       "mid": "004YXxql1sSr2o"
-      }
-     ],
-     "album": "男人局",
-     "duration": 229,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002t4Hwl0JebAL.jpg",
-     "mid": "002U9M4v227uML",
-     "albummid": "002t4Hwl0JebAL",
-     "vid": "",
-     "rank": "16"
-    },
-    {
-     "title": "侥心（感受不到我的痛苦）",
-     "singer": "王唯旖",
-     "singers": [
-      {
-       "name": "王唯旖",
-       "mid": "002o2pqM3EcP1U"
-      }
-     ],
-     "album": "侥心（感受不到我的痛苦）",
-     "duration": 201,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002nWY9p1D6vhK.jpg",
-     "mid": "002x5Ew61JNM1i",
-     "albummid": "002nWY9p1D6vhK",
-     "vid": "",
-     "rank": "17"
-    },
-    {
-     "title": "错付的深情 (李宗斌&一凡)",
-     "singer": "李宗斌/一凡",
-     "singers": [
-      {
-       "name": "李宗斌",
-       "mid": "003akg972cI2yO"
-      },
-      {
-       "name": "一凡",
-       "mid": "002OipEL4HuoVj"
-      }
-     ],
-     "album": "错付的深情",
-     "duration": 204,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002TyJ3H0frH84.jpg",
-     "mid": "0023yoQL46TVa4",
-     "albummid": "002TyJ3H0frH84",
-     "vid": "",
-     "rank": "18"
-    },
-    {
-     "title": "Falling",
-     "singer": "鹭卓",
-     "singers": [
-      {
-       "name": "鹭卓",
-       "mid": "0034HhNB0CRhr5"
-      }
-     ],
-     "album": "Falling",
-     "duration": 178,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000010ATOV0QXPM6.jpg",
-     "mid": "000sWUyM1nfpzy",
-     "albummid": "0010ATOV0QXPM6",
-     "vid": "",
-     "rank": "19"
-    },
-    {
-     "title": "多想留在你身边",
-     "singer": "赵乃吉",
-     "singers": [
-      {
-       "name": "赵乃吉",
-       "mid": "003jTY4I4f2ETE"
-      }
-     ],
-     "album": "多想留在你身边",
-     "duration": 211,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001DGOmD4UVMJG.jpg",
-     "mid": "0018YeHY2dvtXA",
-     "albummid": "001DGOmD4UVMJG",
-     "vid": "",
-     "rank": "20"
+     "rank": "24"
     },
     {
      "title": "爱像被风吹散的雪",
@@ -12661,582 +12814,109 @@
      "mid": "003Bkpbf3X319Y",
      "albummid": "000gKnaE17f9zX",
      "vid": "",
-     "rank": "21"
-    },
-    {
-     "title": "下一场雪",
-     "singer": "李昊",
-     "singers": [
-      {
-       "name": "李昊",
-       "mid": "0036x9aH2X1SAA"
-      }
-     ],
-     "album": "Snow",
-     "duration": 249,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001iYJo82CgbId.jpg",
-     "mid": "0006rfKp4YdCoV",
-     "albummid": "001iYJo82CgbId",
-     "vid": "",
-     "rank": "22"
-    },
-    {
-     "title": "独白",
-     "singer": "单依纯",
-     "singers": [
-      {
-       "name": "单依纯",
-       "mid": "002ug9Ha2zYM1y"
-      }
-     ],
-     "album": "独白",
-     "duration": 293,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
-     "mid": "003iCc1F1lLpQa",
-     "albummid": "002j0Cf12aqyOy",
-     "vid": "",
-     "rank": "23"
-    },
-    {
-     "title": "暖雪",
-     "singer": "李昊",
-     "singers": [
-      {
-       "name": "李昊",
-       "mid": "0036x9aH2X1SAA"
-      }
-     ],
-     "album": "Snow",
-     "duration": 247,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001iYJo82CgbId.jpg",
-     "mid": "003tCyqB2kXP0i",
-     "albummid": "001iYJo82CgbId",
-     "vid": "",
-     "rank": "24"
-    },
-    {
-     "title": "春花秋月",
-     "singer": "张碧晨",
-     "singers": [
-      {
-       "name": "张碧晨",
-       "mid": "0003ZpE43ypssl"
-      }
-     ],
-     "album": "春花秋月",
-     "duration": 253,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001XMF8l1WnElt.jpg",
-     "mid": "003NOf9J41Z1mg",
-     "albummid": "001XMF8l1WnElt",
-     "vid": "",
      "rank": "25"
     },
     {
-     "title": "慌啥子嘛",
-     "singer": "GooGoo",
+     "title": "两人新雪",
+     "singer": "张新成",
      "singers": [
       {
-       "name": "GooGoo",
-       "mid": "000og2aj0WMb2v"
+       "name": "张新成",
+       "mid": "001BTJAJ0SwG9f"
       }
      ],
-     "album": "慌啥子嘛",
-     "duration": 183,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004bR5CA1jwWEm.jpg",
-     "mid": "004Cs95x0rzCVn",
-     "albummid": "004bR5CA1jwWEm",
+     "album": "不适应症",
+     "duration": 201,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000003yKiP3ff60q.jpg",
+     "mid": "003XFTLF1uVTJf",
+     "albummid": "0003yKiP3ff60q",
      "vid": "",
      "rank": "26"
     },
     {
-     "title": "有灵",
-     "singer": "郁可唯",
+     "title": "冬季末 (Merry Dec.)",
+     "singer": "袁一琦",
      "singers": [
       {
-       "name": "郁可唯",
-       "mid": "000NUoMp2WAEpO"
+       "name": "袁一琦",
+       "mid": "003x5Wcd1Y1lWt"
       }
      ],
-     "album": "平原",
-     "duration": 232,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eHoVi3tpNMZ.jpg",
-     "mid": "001ySkiE1f8fIX",
-     "albummid": "000eHoVi3tpNMZ",
+     "album": "冬季末 (Merry Dec.)",
+     "duration": 222,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Ib7sc37PKSM.jpg",
+     "mid": "000US1sx111VcO",
+     "albummid": "002Ib7sc37PKSM",
      "vid": "",
      "rank": "27"
     },
     {
-     "title": "时过境迁",
-     "singer": "苏艺馨Chency",
+     "title": "侥心（感受不到我的痛苦）",
+     "singer": "王唯旖",
      "singers": [
       {
-       "name": "苏艺馨Chency",
-       "mid": "001ZbBj53vuU6J"
+       "name": "王唯旖",
+       "mid": "002o2pqM3EcP1U"
       }
      ],
-     "album": "时过境迁",
-     "duration": 236,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001zUnnV4T1qwb.jpg",
-     "mid": "002TTnfc13TkgO",
-     "albummid": "001zUnnV4T1qwb",
+     "album": "侥心（感受不到我的痛苦）",
+     "duration": 201,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002nWY9p1D6vhK.jpg",
+     "mid": "002x5Ew61JNM1i",
+     "albummid": "002nWY9p1D6vhK",
      "vid": "",
      "rank": "28"
     },
     {
-     "title": "太阳当空照 (童谣后朋克版)",
-     "singer": "伍十六/江砚歌",
+     "title": "杰作",
+     "singer": "江辰",
      "singers": [
       {
-       "name": "伍十六",
-       "mid": "003ze8hE3NJpYj"
-      },
-      {
-       "name": "江砚歌",
-       "mid": "0007IcvF0GFDGQ"
+       "name": "江辰",
+       "mid": "004XwDaf3xVKop"
       }
      ],
-     "album": "太阳当空照(童谣后朋克版)",
-     "duration": 155,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000011pbou3zyAFh.jpg",
-     "mid": "001Udxaz3sOY2s",
-     "albummid": "0011pbou3zyAFh",
+     "album": "杰作",
+     "duration": 210,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004G97CY1XNo1G.jpg",
+     "mid": "000kWuRW3k1LE9",
+     "albummid": "004G97CY1XNo1G",
      "vid": "",
      "rank": "29"
     },
     {
-     "title": "纤维",
-     "singer": "单依纯",
+     "title": "我们非要这样不可吗",
+     "singer": "张靓颖",
      "singers": [
       {
-       "name": "单依纯",
-       "mid": "002ug9Ha2zYM1y"
+       "name": "张靓颖",
+       "mid": "000aw4WC2EQYTv"
       }
      ],
-     "album": "纯妹妹2.0巡回演唱会LIVE专辑",
-     "duration": 299,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rc4tq1Hx5lX.jpg",
-     "mid": "003SGIPr44FtHW",
-     "albummid": "003rc4tq1Hx5lX",
+     "album": "集简",
+     "duration": 210,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
+     "mid": "001DLc9G0WTliG",
+     "albummid": "001AFhMD208BNk",
      "vid": "",
      "rank": "30"
     },
     {
-     "title": "想你的风吹到了冬",
-     "singer": "洋澜一",
+     "title": "小熊 (请你抱着我抱着我)",
+     "singer": "金志文",
      "singers": [
       {
-       "name": "洋澜一",
-       "mid": "001aYgp53T8g8b"
+       "name": "金志文",
+       "mid": "004YXxql1sSr2o"
       }
      ],
-     "album": "想你的风吹到了冬",
-     "duration": 217,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000t11yn0UqbYS.jpg",
-     "mid": "002N1iTN1lhMIO",
-     "albummid": "000t11yn0UqbYS",
+     "album": "男人局",
+     "duration": 229,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002t4Hwl0JebAL.jpg",
+     "mid": "002U9M4v227uML",
+     "albummid": "002t4Hwl0JebAL",
      "vid": "",
      "rank": "31"
-    },
-    {
-     "title": "25°C",
-     "singer": "万妮达Vinida Weng",
-     "singers": [
-      {
-       "name": "万妮达Vinida Weng",
-       "mid": "003cHsJw40aXQ3"
-      }
-     ],
-     "album": "25°C",
-     "duration": 186,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002yT1uP2sKcGm.jpg",
-     "mid": "002vLHzq2nIta1",
-     "albummid": "002yT1uP2sKcGm",
-     "vid": "",
-     "rank": "32"
-    },
-    {
-     "title": "等一场雪",
-     "singer": "金润吉",
-     "singers": [
-      {
-       "name": "金润吉",
-       "mid": "002gC7Yc0KoAJ2"
-      }
-     ],
-     "album": "冬日三部曲",
-     "duration": 226,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003R6BEd2brFMX.jpg",
-     "mid": "0038OrsQ1FA5Bt",
-     "albummid": "003R6BEd2brFMX",
-     "vid": "",
-     "rank": "33"
-    },
-    {
-     "title": "破晓",
-     "singer": "陈致逸/真栗/Vesper Sound",
-     "singers": [
-      {
-       "name": "陈致逸",
-       "mid": "004WKN8e0hVsIG"
-      },
-      {
-       "name": "真栗",
-       "mid": "000QfzRN1PfvDi"
-      },
-      {
-       "name": "Vesper Sound",
-       "mid": "000CEcVB2cz7El"
-      }
-     ],
-     "album": "破晓",
-     "duration": 189,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eX0oP1CLLpn.jpg",
-     "mid": "004c7wWr4OOSxU",
-     "albummid": "000eX0oP1CLLpn",
-     "vid": "",
-     "rank": "34"
-    },
-    {
-     "title": "想你的风吹到了冬",
-     "singer": "马健涛",
-     "singers": [
-      {
-       "name": "马健涛",
-       "mid": "002bRRFq26jMHU"
-      }
-     ],
-     "album": "想你的风吹到了冬",
-     "duration": 211,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000CZg7l1bOPNQ.jpg",
-     "mid": "002wOZrh1zzHUn",
-     "albummid": "000CZg7l1bOPNQ",
-     "vid": "",
-     "rank": "35"
-    },
-    {
-     "title": "后海里没有海",
-     "singer": "吕口口",
-     "singers": [
-      {
-       "name": "吕口口",
-       "mid": "003c3Xse2ZvL2S"
-      }
-     ],
-     "album": "后海里没有海",
-     "duration": 210,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000u7s4s21K8EV.jpg",
-     "mid": "000UGs4p27TMgu",
-     "albummid": "000u7s4s21K8EV",
-     "vid": "",
-     "rank": "36"
-    },
-    {
-     "title": "该怎么写我",
-     "singer": "轻烟大叔",
-     "singers": [
-      {
-       "name": "轻烟大叔",
-       "mid": "002ZUERf0GAwdp"
-      }
-     ],
-     "album": "该怎么写我",
-     "duration": 214,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000029TRcY0x4dZl.jpg",
-     "mid": "002zmmUP3vbxQD",
-     "albummid": "0029TRcY0x4dZl",
-     "vid": "",
-     "rank": "37"
-    },
-    {
-     "title": "Feels Like D4YONE",
-     "singer": "D4YONE+/沈叙律（Ethan）/姜泰元（Samuel）/尹灿（Jason）",
-     "singers": [
-      {
-       "name": "D4YONE+",
-       "mid": "004aysKe3Jpcb4"
-      },
-      {
-       "name": "沈叙律（Ethan）",
-       "mid": "001EvqZs3tkI3K"
-      },
-      {
-       "name": "姜泰元（Samuel）",
-       "mid": "003bQlnI024ltb"
-      },
-      {
-       "name": "尹灿（Jason）",
-       "mid": "001tEpqx31iQId"
-      }
-     ],
-     "album": "FEELS LIKE D4YONE",
-     "duration": 229,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004MLd9c48edRa.jpg",
-     "mid": "004HMYwZ3gh8HK",
-     "albummid": "004MLd9c48edRa",
-     "vid": "",
-     "rank": "38"
-    },
-    {
-     "title": "问漫天的雪",
-     "singer": "苏星婕",
-     "singers": [
-      {
-       "name": "苏星婕",
-       "mid": "002lKaDq2lLLtk"
-      }
-     ],
-     "album": "问漫天的雪",
-     "duration": 191,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Rr3z73tCri4.jpg",
-     "mid": "002FmEer36KU0J",
-     "albummid": "000Rr3z73tCri4",
-     "vid": "",
-     "rank": "39"
-    },
-    {
-     "title": "缘份容不下我和你",
-     "singer": "陈二",
-     "singers": [
-      {
-       "name": "陈二",
-       "mid": "0042oYJd202V4X"
-      }
-     ],
-     "album": "缘份容不下我和你",
-     "duration": 198,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Y4JWo4c4m23.jpg",
-     "mid": "000jECsY2IOj2F",
-     "albummid": "003Y4JWo4c4m23",
-     "vid": "",
-     "rank": "40"
-    },
-    {
-     "title": "为什么你不在",
-     "singer": "半吨姐妹/兰一三",
-     "singers": [
-      {
-       "name": "半吨姐妹",
-       "mid": "002OUYgw3v6Ge3"
-      },
-      {
-       "name": "兰一三",
-       "mid": "000RTxvH0Wi2QK"
-      }
-     ],
-     "album": "为什么你不在",
-     "duration": 180,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004JWJMe3UxEi6.jpg",
-     "mid": "0027RWds2m152W",
-     "albummid": "004JWJMe3UxEi6",
-     "vid": "",
-     "rank": "41"
-    },
-    {
-     "title": "过渡期 (Piano)",
-     "singer": "Top Barry/小宇-宋念宇",
-     "singers": [
-      {
-       "name": "Top Barry",
-       "mid": "003FdwbZ0Ny1QS"
-      },
-      {
-       "name": "小宇-宋念宇",
-       "mid": "003Pt2380Q2EbF"
-      }
-     ],
-     "album": "过渡期 (Piano)",
-     "duration": 263,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000yvwYG4CSzzD.jpg",
-     "mid": "003GjEYJ0g3RzR",
-     "albummid": "000yvwYG4CSzzD",
-     "vid": "",
-     "rank": "42"
-    },
-    {
-     "title": "八千里路明月照",
-     "singer": "浅影阿",
-     "singers": [
-      {
-       "name": "浅影阿",
-       "mid": "000ekd2Z3h0mED"
-      }
-     ],
-     "album": "八千里路明月照",
-     "duration": 182,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000gtEdZ37n32h.jpg",
-     "mid": "000Fu6jk2DIHVH",
-     "albummid": "000gtEdZ37n32h",
-     "vid": "",
-     "rank": "43"
-    },
-    {
-     "title": "修·休",
-     "singer": "周笔畅/范晓萱",
-     "singers": [
-      {
-       "name": "周笔畅",
-       "mid": "004HlS192u9J5g"
-      },
-      {
-       "name": "范晓萱",
-       "mid": "000CLIfb03b9k7"
-      }
-     ],
-     "album": "修·休",
-     "duration": 208,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000036bbnx2pLzBm.jpg",
-     "mid": "0037RpH917UnHg",
-     "albummid": "0036bbnx2pLzBm",
-     "vid": "",
-     "rank": "44"
-    },
-    {
-     "title": "该怎么写我",
-     "singer": "程响",
-     "singers": [
-      {
-       "name": "程响",
-       "mid": "003iPzNg35cWzp"
-      }
-     ],
-     "album": "该怎么写我",
-     "duration": 229,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000007D4150tEx4e.jpg",
-     "mid": "000QhGYl20FVlh",
-     "albummid": "0007D4150tEx4e",
-     "vid": "",
-     "rank": "45"
-    },
-    {
-     "title": "七彩光",
-     "singer": "单依纯",
-     "singers": [
-      {
-       "name": "单依纯",
-       "mid": "002ug9Ha2zYM1y"
-      }
-     ],
-     "album": "纯妹妹2.0巡回演唱会LIVE专辑",
-     "duration": 436,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rc4tq1Hx5lX.jpg",
-     "mid": "004GVFsH4TXjz9",
-     "albummid": "003rc4tq1Hx5lX",
-     "vid": "",
-     "rank": "46"
-    },
-    {
-     "title": "爱人其实不辛苦",
-     "singer": "王栎鑫",
-     "singers": [
-      {
-       "name": "王栎鑫",
-       "mid": "000TprbQ0R4aGb"
-      }
-     ],
-     "album": "爱人其实不辛苦",
-     "duration": 201,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000044nTPU0zLv2r.jpg",
-     "mid": "002kr0Dh1u5BnN",
-     "albummid": "0044nTPU0zLv2r",
-     "vid": "",
-     "rank": "47"
-    },
-    {
-     "title": "该怎么写我",
-     "singer": "白小白",
-     "singers": [
-      {
-       "name": "白小白",
-       "mid": "004GZcGF2ZgJYo"
-      }
-     ],
-     "album": "该怎么写我",
-     "duration": 210,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002W6O1v15gUaa.jpg",
-     "mid": "003gbocu2vU01C",
-     "albummid": "002W6O1v15gUaa",
-     "vid": "",
-     "rank": "48"
-    },
-    {
-     "title": "黄土谣",
-     "singer": "海来阿木",
-     "singers": [
-      {
-       "name": "海来阿木",
-       "mid": "004WYT5j1s7R6Y"
-      }
-     ],
-     "album": "黄土谣",
-     "duration": 263,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003589yv1mPq4o.jpg",
-     "mid": "001zlkiu3Os3R1",
-     "albummid": "003589yv1mPq4o",
-     "vid": "",
-     "rank": "49"
-    },
-    {
-     "title": "该怎么写我",
-     "singer": "王富贵",
-     "singers": [
-      {
-       "name": "王富贵",
-       "mid": "002QYRRX2ZyVxV"
-      }
-     ],
-     "album": "该怎么写我",
-     "duration": 215,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000014wVaE0FpixT.jpg",
-     "mid": "001yv90D0BL17J",
-     "albummid": "0014wVaE0FpixT",
-     "vid": "",
-     "rank": "50"
-    },
-    {
-     "title": "烈",
-     "singer": "单依纯",
-     "singers": [
-      {
-       "name": "单依纯",
-       "mid": "002ug9Ha2zYM1y"
-      }
-     ],
-     "album": "独白",
-     "duration": 231,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
-     "mid": "001iNI9q3AfQ2R",
-     "albummid": "002j0Cf12aqyOy",
-     "vid": "",
-     "rank": "51"
-    },
-    {
-     "title": "Wilder",
-     "singer": "D4YONE+/沈叙律（Ethan）/姜泰元（Samuel）/尹灿（Jason）",
-     "singers": [
-      {
-       "name": "D4YONE+",
-       "mid": "004aysKe3Jpcb4"
-      },
-      {
-       "name": "沈叙律（Ethan）",
-       "mid": "001EvqZs3tkI3K"
-      },
-      {
-       "name": "姜泰元（Samuel）",
-       "mid": "003bQlnI024ltb"
-      },
-      {
-       "name": "尹灿（Jason）",
-       "mid": "001tEpqx31iQId"
-      }
-     ],
-     "album": "FEELS LIKE D4YONE",
-     "duration": 171,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004MLd9c48edRa.jpg",
-     "mid": "004YvC4G1fvAo5",
-     "albummid": "004MLd9c48edRa",
-     "vid": "",
-     "rank": "52"
     },
     {
      "title": "我是幸福的",
@@ -13257,10 +12937,235 @@
      "mid": "002gF5LL3Rvj7M",
      "albummid": "002faeC63S1XMQ",
      "vid": "",
-     "rank": "53"
+     "rank": "32"
     },
     {
-     "title": "亲爱",
+     "title": "白首共此约",
+     "singer": "恋与深空",
+     "singers": [
+      {
+       "name": "恋与深空",
+       "mid": "0049QDcY2xDD2U"
+      }
+     ],
+     "album": "白首共此约",
+     "duration": 320,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001lvFNV3NBo6W.jpg",
+     "mid": "0045oPuK0g5Rwc",
+     "albummid": "001lvFNV3NBo6W",
+     "vid": "",
+     "rank": "33"
+    },
+    {
+     "title": "后海里没有海",
+     "singer": "吕口口",
+     "singers": [
+      {
+       "name": "吕口口",
+       "mid": "003c3Xse2ZvL2S"
+      }
+     ],
+     "album": "后海里没有海",
+     "duration": 210,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000u7s4s21K8EV.jpg",
+     "mid": "000UGs4p27TMgu",
+     "albummid": "000u7s4s21K8EV",
+     "vid": "",
+     "rank": "34"
+    },
+    {
+     "title": "不要走",
+     "singer": "黄霄雲",
+     "singers": [
+      {
+       "name": "黄霄雲",
+       "mid": "000oCQfT3kdonw"
+      }
+     ],
+     "album": "明日乐园 第一季 电视剧原声带",
+     "duration": 246,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003nQHmc2j3YAI.jpg",
+     "mid": "004QTsC52WLYJ2",
+     "albummid": "003nQHmc2j3YAI",
+     "vid": "",
+     "rank": "35"
+    },
+    {
+     "title": "太阳当空照 (童谣后朋克版)",
+     "singer": "伍十六/江砚歌",
+     "singers": [
+      {
+       "name": "伍十六",
+       "mid": "003ze8hE3NJpYj"
+      },
+      {
+       "name": "江砚歌",
+       "mid": "0007IcvF0GFDGQ"
+      }
+     ],
+     "album": "太阳当空照(童谣后朋克版)",
+     "duration": 155,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000011pbou3zyAFh.jpg",
+     "mid": "001Udxaz3sOY2s",
+     "albummid": "0011pbou3zyAFh",
+     "vid": "",
+     "rank": "36"
+    },
+    {
+     "title": "不是我不珍惜",
+     "singer": "吕口口",
+     "singers": [
+      {
+       "name": "吕口口",
+       "mid": "003c3Xse2ZvL2S"
+      }
+     ],
+     "album": "不是我不珍惜",
+     "duration": 187,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000399i4119BXNF.jpg",
+     "mid": "000qH9L342fczp",
+     "albummid": "00399i4119BXNF",
+     "vid": "",
+     "rank": "37"
+    },
+    {
+     "title": "该怎么写我",
+     "singer": "沈才华",
+     "singers": [
+      {
+       "name": "沈才华",
+       "mid": "001YYQty0qB38Y"
+      }
+     ],
+     "album": "该怎么写我",
+     "duration": 215,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000021xDds3h7jKy.jpg",
+     "mid": "000mpsW03vlODN",
+     "albummid": "0021xDds3h7jKy",
+     "vid": "",
+     "rank": "38"
+    },
+    {
+     "title": "无味 (烟嗓版)",
+     "singer": "轻烟大叔",
+     "singers": [
+      {
+       "name": "轻烟大叔",
+       "mid": "002ZUERf0GAwdp"
+      }
+     ],
+     "album": "无味（烟嗓版）",
+     "duration": 206,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002GCXJe0cOLPn.jpg",
+     "mid": "003ZReSY17juzC",
+     "albummid": "002GCXJe0cOLPn",
+     "vid": "",
+     "rank": "39"
+    },
+    {
+     "title": "要多无聊有多美好",
+     "singer": "张靓颖",
+     "singers": [
+      {
+       "name": "张靓颖",
+       "mid": "000aw4WC2EQYTv"
+      }
+     ],
+     "album": "集简",
+     "duration": 258,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
+     "mid": "0015YbfN2JEfwx",
+     "albummid": "001AFhMD208BNk",
+     "vid": "",
+     "rank": "40"
+    },
+    {
+     "title": "后海里没有海",
+     "singer": "洋澜一",
+     "singers": [
+      {
+       "name": "洋澜一",
+       "mid": "001aYgp53T8g8b"
+      }
+     ],
+     "album": "后海里没有海",
+     "duration": 206,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Q9jOR12UUyP.jpg",
+     "mid": "002UVMau3QaK4y",
+     "albummid": "003Q9jOR12UUyP",
+     "vid": "",
+     "rank": "41"
+    },
+    {
+     "title": "吞",
+     "singer": "张靓颖",
+     "singers": [
+      {
+       "name": "张靓颖",
+       "mid": "000aw4WC2EQYTv"
+      }
+     ],
+     "album": "集简",
+     "duration": 228,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
+     "mid": "004K6r2C07ab5d",
+     "albummid": "001AFhMD208BNk",
+     "vid": "",
+     "rank": "42"
+    },
+    {
+     "title": "25°C",
+     "singer": "万妮达Vinida Weng",
+     "singers": [
+      {
+       "name": "万妮达Vinida Weng",
+       "mid": "003cHsJw40aXQ3"
+      }
+     ],
+     "album": "25°C",
+     "duration": 186,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002yT1uP2sKcGm.jpg",
+     "mid": "002vLHzq2nIta1",
+     "albummid": "002yT1uP2sKcGm",
+     "vid": "",
+     "rank": "43"
+    },
+    {
+     "title": "只为见你一面",
+     "singer": "李火火",
+     "singers": [
+      {
+       "name": "李火火",
+       "mid": "002UHAgC0pDKGG"
+      }
+     ],
+     "album": "只为见你一面",
+     "duration": 202,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001rGUKC2FS5Fk.jpg",
+     "mid": "004YVF3I2rYOve",
+     "albummid": "001rGUKC2FS5Fk",
+     "vid": "",
+     "rank": "44"
+    },
+    {
+     "title": "选择失忆",
+     "singer": "七元",
+     "singers": [
+      {
+       "name": "七元",
+       "mid": "003HUF9Z1kL0MU"
+      }
+     ],
+     "album": "选择失忆",
+     "duration": 249,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000017I21j3Jx2fm.jpg",
+     "mid": "003auaLU0twnel",
+     "albummid": "0017I21j3Jx2fm",
+     "vid": "",
+     "rank": "45"
+    },
+    {
+     "title": "尘埃",
      "singer": "王菲",
      "singers": [
       {
@@ -13269,29 +13174,424 @@
       }
      ],
      "album": "是名王菲",
-     "duration": 256,
+     "duration": 281,
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mHNSC3AMxG0.jpg",
-     "mid": "00493F2b38j1CR",
+     "mid": "004QM8Pq3KdCRj",
      "albummid": "002mHNSC3AMxG0",
+     "vid": "",
+     "rank": "46"
+    },
+    {
+     "title": "Disdain",
+     "singer": "Tamboss",
+     "singers": [
+      {
+       "name": "Tamboss",
+       "mid": "001THYuI45maxi"
+      }
+     ],
+     "album": "Disdain",
+     "duration": 125,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000008DdkH1kzah6.jpg",
+     "mid": "000QD9Bd3bhX7b",
+     "albummid": "0008DdkH1kzah6",
+     "vid": "",
+     "rank": "47"
+    },
+    {
+     "title": "NEW XANADU",
+     "singer": "刘雨昕",
+     "singers": [
+      {
+       "name": "刘雨昕",
+       "mid": "001uGW6E0C9wva"
+      }
+     ],
+     "album": "NEW XANADU",
+     "duration": 220,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002AfZU53qDmhM.jpg",
+     "mid": "002M2XbJ42yB8D",
+     "albummid": "002AfZU53qDmhM",
+     "vid": "",
+     "rank": "48"
+    },
+    {
+     "title": "分身情人",
+     "singer": "en (王翊恩)",
+     "singers": [
+      {
+       "name": "en (王翊恩)",
+       "mid": "001IkitI4Gcu5u"
+      }
+     ],
+     "album": "分身情人",
+     "duration": 257,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000J37wZ29wkFc.jpg",
+     "mid": "000cVU983VPtfQ",
+     "albummid": "000J37wZ29wkFc",
+     "vid": "",
+     "rank": "49"
+    },
+    {
+     "title": "鱼缸",
+     "singer": "陆政廷Lil Jet",
+     "singers": [
+      {
+       "name": "陆政廷Lil Jet",
+       "mid": "002wZNSL3YoGSC"
+      }
+     ],
+     "album": "衣柜时光机（Irreversible Moments）",
+     "duration": 193,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Czqux1zd3NR.jpg",
+     "mid": "003DF0rP3FlOEB",
+     "albummid": "002Czqux1zd3NR",
+     "vid": "",
+     "rank": "50"
+    },
+    {
+     "title": "一切会好的",
+     "singer": "张靓颖",
+     "singers": [
+      {
+       "name": "张靓颖",
+       "mid": "000aw4WC2EQYTv"
+      }
+     ],
+     "album": "集简",
+     "duration": 243,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
+     "mid": "001vuYpc1DYOip",
+     "albummid": "001AFhMD208BNk",
+     "vid": "",
+     "rank": "51"
+    },
+    {
+     "title": "天菩萨（我做错啥子嘛）",
+     "singer": "许小青/郭野大叔",
+     "singers": [
+      {
+       "name": "许小青",
+       "mid": "00422F3m2rU9d8"
+      },
+      {
+       "name": "郭野大叔",
+       "mid": "0038ESMk454vDR"
+      }
+     ],
+     "album": "天菩萨",
+     "duration": 209,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001peKr30zZAzS.jpg",
+     "mid": "0048gtAu3dAfSz",
+     "albummid": "001peKr30zZAzS",
+     "vid": "",
+     "rank": "52"
+    },
+    {
+     "title": "一别经年",
+     "singer": "林润欣",
+     "singers": [
+      {
+       "name": "林润欣",
+       "mid": "002ebcVB4QCG1Q"
+      }
+     ],
+     "album": "一别经年",
+     "duration": 269,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002pbzT50SJGGQ.jpg",
+     "mid": "0044pYz407B0g7",
+     "albummid": "002pbzT50SJGGQ",
+     "vid": "",
+     "rank": "53"
+    },
+    {
+     "title": "冬叶",
+     "singer": "刘思鉴",
+     "singers": [
+      {
+       "name": "刘思鉴",
+       "mid": "002HNTfl3Wekat"
+      }
+     ],
+     "album": "冬叶",
+     "duration": 183,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000b43j84Toont.jpg",
+     "mid": "000Hqvdy1qX2tI",
+     "albummid": "000b43j84Toont",
      "vid": "",
      "rank": "54"
     },
     {
-     "title": "风吹过 (烟嗓版)",
-     "singer": "徐剑秋",
+     "title": "北京没有你",
+     "singer": "吕口口",
      "singers": [
       {
-       "name": "徐剑秋",
-       "mid": "003nfvgW05DInu"
+       "name": "吕口口",
+       "mid": "003c3Xse2ZvL2S"
       }
      ],
-     "album": "风吹过（烟嗓版）",
-     "duration": 231,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002l8tq03dKRqf.jpg",
-     "mid": "000XzNvb1iKxfb",
-     "albummid": "002l8tq03dKRqf",
+     "album": "北京没有你",
+     "duration": 247,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000yL9B43AdBlQ.jpg",
+     "mid": "004SWdlo4SOLHS",
+     "albummid": "000yL9B43AdBlQ",
      "vid": "",
      "rank": "55"
+    },
+    {
+     "title": "雪落都是你",
+     "singer": "小阿枫",
+     "singers": [
+      {
+       "name": "小阿枫",
+       "mid": "0046waie1kuFtU"
+      }
+     ],
+     "album": "雪落都是你",
+     "duration": 254,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003wcfcf3eApnw.jpg",
+     "mid": "001T9Udf3ksyfN",
+     "albummid": "003wcfcf3eApnw",
+     "vid": "",
+     "rank": "56"
+    },
+    {
+     "title": "如果有一天我不再等你 (戎大姨)",
+     "singer": "戎大姨",
+     "singers": [
+      {
+       "name": "戎大姨",
+       "mid": "001twiKX1wLi1R"
+      }
+     ],
+     "album": "如果有一天我不再等你",
+     "duration": 203,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Pfhhc0E0umw.jpg",
+     "mid": "004aKg4g1k6bHq",
+     "albummid": "003Pfhhc0E0umw",
+     "vid": "",
+     "rank": "57"
+    },
+    {
+     "title": "Some more",
+     "singer": "ONER岳岳",
+     "singers": [
+      {
+       "name": "ONER岳岳",
+       "mid": "002AVFSs3Q7qDD"
+      }
+     ],
+     "album": "Some more",
+     "duration": 177,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rtRMf0UPscw.jpg",
+     "mid": "001l7nwb2o8AKw",
+     "albummid": "003rtRMf0UPscw",
+     "vid": "",
+     "rank": "58"
+    },
+    {
+     "title": "总会有天晴",
+     "singer": "周深深",
+     "singers": [
+      {
+       "name": "周深深",
+       "mid": "00352ilz0eBkEW"
+      }
+     ],
+     "album": "总会有天晴",
+     "duration": 197,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001xLQVb1OG2Oh.jpg",
+     "mid": "000dcMws0r89AV",
+     "albummid": "001xLQVb1OG2Oh",
+     "vid": "",
+     "rank": "59"
+    },
+    {
+     "title": "香燃尽",
+     "singer": "周林枫",
+     "singers": [
+      {
+       "name": "周林枫",
+       "mid": "002LlLHa3jSdoa"
+      }
+     ],
+     "album": "香燃尽",
+     "duration": 247,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004fTJ9H0gzC7W.jpg",
+     "mid": "0036JxoY0iJ0N1",
+     "albummid": "004fTJ9H0gzC7W",
+     "vid": "",
+     "rank": "60"
+    },
+    {
+     "title": "慌啥子嘛",
+     "singer": "GooGoo",
+     "singers": [
+      {
+       "name": "GooGoo",
+       "mid": "000og2aj0WMb2v"
+      }
+     ],
+     "album": "慌啥子嘛",
+     "duration": 183,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004bR5CA1jwWEm.jpg",
+     "mid": "004Cs95x0rzCVn",
+     "albummid": "004bR5CA1jwWEm",
+     "vid": "",
+     "rank": "61"
+    },
+    {
+     "title": "明月扁舟载离愁",
+     "singer": "供销社乐队",
+     "singers": [
+      {
+       "name": "供销社乐队",
+       "mid": "001usCce3oZtkq"
+      }
+     ],
+     "album": "明月扁舟载离愁",
+     "duration": 213,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000isA9x1X3sWz.jpg",
+     "mid": "000evCB63IaIZV",
+     "albummid": "000isA9x1X3sWz",
+     "vid": "",
+     "rank": "62"
+    },
+    {
+     "title": "凡夫俗子",
+     "singer": "Jony J",
+     "singers": [
+      {
+       "name": "Jony J",
+       "mid": "003Am5Ce3VwVZJ"
+      }
+     ],
+     "album": "LIVE FOR TODAY",
+     "duration": 227,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003zW0tX4aHqIf.jpg",
+     "mid": "002Bu87j2zUdQX",
+     "albummid": "003zW0tX4aHqIf",
+     "vid": "",
+     "rank": "63"
+    },
+    {
+     "title": "想你的风吹到了冬",
+     "singer": "洋澜一",
+     "singers": [
+      {
+       "name": "洋澜一",
+       "mid": "001aYgp53T8g8b"
+      }
+     ],
+     "album": "想你的风吹到了冬",
+     "duration": 217,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000t11yn0UqbYS.jpg",
+     "mid": "002N1iTN1lhMIO",
+     "albummid": "000t11yn0UqbYS",
+     "vid": "",
+     "rank": "64"
+    },
+    {
+     "title": "该怎么写我",
+     "singer": "轻烟大叔",
+     "singers": [
+      {
+       "name": "轻烟大叔",
+       "mid": "002ZUERf0GAwdp"
+      }
+     ],
+     "album": "该怎么写我",
+     "duration": 214,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000029TRcY0x4dZl.jpg",
+     "mid": "002zmmUP3vbxQD",
+     "albummid": "0029TRcY0x4dZl",
+     "vid": "",
+     "rank": "65"
+    },
+    {
+     "title": "生",
+     "singer": "许飞",
+     "singers": [
+      {
+       "name": "许飞",
+       "mid": "000ohzzi3esYiQ"
+      }
+     ],
+     "album": "生",
+     "duration": 253,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004CNnwp40IFQu.jpg",
+     "mid": "001YIRHo1zUcik",
+     "albummid": "004CNnwp40IFQu",
+     "vid": "",
+     "rank": "66"
+    },
+    {
+     "title": "凡人歌",
+     "singer": "Yamy郭颖",
+     "singers": [
+      {
+       "name": "Yamy郭颖",
+       "mid": "0030Nly04GG6Ky"
+      }
+     ],
+     "album": "凡人歌",
+     "duration": 198,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002HZUIx1o36LK.jpg",
+     "mid": "000WOdv72HaSLf",
+     "albummid": "002HZUIx1o36LK",
+     "vid": "",
+     "rank": "67"
+    },
+    {
+     "title": "春花秋月",
+     "singer": "张碧晨",
+     "singers": [
+      {
+       "name": "张碧晨",
+       "mid": "0003ZpE43ypssl"
+      }
+     ],
+     "album": "春花秋月",
+     "duration": 253,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001XMF8l1WnElt.jpg",
+     "mid": "003NOf9J41Z1mg",
+     "albummid": "001XMF8l1WnElt",
+     "vid": "",
+     "rank": "68"
+    },
+    {
+     "title": "该怎么写我",
+     "singer": "程响",
+     "singers": [
+      {
+       "name": "程响",
+       "mid": "003iPzNg35cWzp"
+      }
+     ],
+     "album": "该怎么写我",
+     "duration": 229,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000007D4150tEx4e.jpg",
+     "mid": "000QhGYl20FVlh",
+     "albummid": "0007D4150tEx4e",
+     "vid": "",
+     "rank": "69"
+    },
+    {
+     "title": "过活",
+     "singer": "单依纯",
+     "singers": [
+      {
+       "name": "单依纯",
+       "mid": "002ug9Ha2zYM1y"
+      }
+     ],
+     "album": "独白",
+     "duration": 294,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
+     "mid": "004dKXKe4HlVaT",
+     "albummid": "002j0Cf12aqyOy",
+     "vid": "",
+     "rank": "70"
     },
     {
      "title": "譬如我 (枕头下发霉的梦)",
@@ -13312,440 +13612,7 @@
      "mid": "004EnSJi3ZGafj",
      "albummid": "001UcHvY1tGq6m",
      "vid": "",
-     "rank": "56"
-    },
-    {
-     "title": "想见你而已",
-     "singer": "R.E.D",
-     "singers": [
-      {
-       "name": "R.E.D",
-       "mid": "002LgL2b2WcQl7"
-      }
-     ],
-     "album": "想见你而已",
-     "duration": 271,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003W90dB09CH9O.jpg",
-     "mid": "004JAeV923TDqU",
-     "albummid": "003W90dB09CH9O",
-     "vid": "",
-     "rank": "57"
-    },
-    {
-     "title": "爱涌远 Love Is Overflowing",
-     "singer": "魏晨",
-     "singers": [
-      {
-       "name": "魏晨",
-       "mid": "004DTQXp0cNXeG"
-      }
-     ],
-     "album": "无梦镇",
-     "duration": 269,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003xrwEI4FLigj.jpg",
-     "mid": "000cACLT2PD9Y0",
-     "albummid": "003xrwEI4FLigj",
-     "vid": "",
-     "rank": "58"
-    },
-    {
-     "title": "生",
-     "singer": "许飞",
-     "singers": [
-      {
-       "name": "许飞",
-       "mid": "000ohzzi3esYiQ"
-      }
-     ],
-     "album": "生",
-     "duration": 253,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004CNnwp40IFQu.jpg",
-     "mid": "001YIRHo1zUcik",
-     "albummid": "004CNnwp40IFQu",
-     "vid": "",
-     "rank": "59"
-    },
-    {
-     "title": "慌啥子嘛",
-     "singer": "烟嗓超哥",
-     "singers": [
-      {
-       "name": "烟嗓超哥",
-       "mid": "001c3sq00Zjq9G"
-      }
-     ],
-     "album": "慌啥子嘛",
-     "duration": 182,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Oj8Bi4Fr09M.jpg",
-     "mid": "001XnoFb0ULcOJ",
-     "albummid": "000Oj8Bi4Fr09M",
-     "vid": "",
-     "rank": "60"
-    },
-    {
-     "title": "心冻在冬天",
-     "singer": "杜小白",
-     "singers": [
-      {
-       "name": "杜小白",
-       "mid": "003qVfN726FLKZ"
-      }
-     ],
-     "album": "心冻在冬天",
-     "duration": 212,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001J269w36sg8B.jpg",
-     "mid": "000tbjaA0fmKKM",
-     "albummid": "001J269w36sg8B",
-     "vid": "",
-     "rank": "61"
-    },
-    {
-     "title": "一笑江湖 (氛围版)",
-     "singer": "moonlight",
-     "singers": [
-      {
-       "name": "moonlight",
-       "mid": "001CKd2u2gWlsu"
-      }
-     ],
-     "album": "一笑江湖 (氛围版)",
-     "duration": 148,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000TrSbl0MRiwj.jpg",
-     "mid": "0042hvCL27Dtz4",
-     "albummid": "000TrSbl0MRiwj",
-     "vid": "",
-     "rank": "62"
-    },
-    {
-     "title": "久久",
-     "singer": "李宇春",
-     "singers": [
-      {
-       "name": "李宇春",
-       "mid": "002ZOuVm3Qn20Y"
-      }
-     ],
-     "album": "久久",
-     "duration": 263,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004OY7qy1L55Mg.jpg",
-     "mid": "001qcID600drL6",
-     "albummid": "004OY7qy1L55Mg",
-     "vid": "",
-     "rank": "63"
-    },
-    {
-     "title": "本来就不可能",
-     "singer": "单依纯",
-     "singers": [
-      {
-       "name": "单依纯",
-       "mid": "002ug9Ha2zYM1y"
-      }
-     ],
-     "album": "独白",
-     "duration": 270,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
-     "mid": "002bpWBB3PVAmn",
-     "albummid": "002j0Cf12aqyOy",
-     "vid": "",
-     "rank": "64"
-    },
-    {
-     "title": "身份",
-     "singer": "何洁/苏醒AllenSu",
-     "singers": [
-      {
-       "name": "何洁",
-       "mid": "001Zu9d92MKxNu"
-      },
-      {
-       "name": "苏醒AllenSu",
-       "mid": "000b7B7h1fXzaM"
-      }
-     ],
-     "album": "身份",
-     "duration": 262,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004RDKg33Y2L1t.jpg",
-     "mid": "003VufkX3yGzUw",
-     "albummid": "004RDKg33Y2L1t",
-     "vid": "",
-     "rank": "65"
-    },
-    {
-     "title": "窝囊的前半生",
-     "singer": "梁龙",
-     "singers": [
-      {
-       "name": "梁龙",
-       "mid": "003YBZlI2vzsOi"
-      }
-     ],
-     "album": "窝囊的前半生",
-     "duration": 174,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004YFiWx2gDwI1.jpg",
-     "mid": "003gNvKX1F8VOl",
-     "albummid": "004YFiWx2gDwI1",
-     "vid": "",
-     "rank": "66"
-    },
-    {
-     "title": "相逢不过一场梦 (合唱版)",
-     "singer": "杨友友/烟嗓船长",
-     "singers": [
-      {
-       "name": "杨友友",
-       "mid": "002ec9EL3fya1I"
-      },
-      {
-       "name": "烟嗓船长",
-       "mid": "003Ruf1l1ygYFm"
-      }
-     ],
-     "album": "相逢不过一场梦（合唱版）",
-     "duration": 132,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000v3uXX4CKaGO.jpg",
-     "mid": "002ctS0u1YNwNk",
-     "albummid": "000v3uXX4CKaGO",
-     "vid": "",
-     "rank": "67"
-    },
-    {
-     "title": "风吹过",
-     "singer": "张玮",
-     "singers": [
-      {
-       "name": "张玮",
-       "mid": "003Y98C04dlTYN"
-      }
-     ],
-     "album": "风吹过",
-     "duration": 267,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004HdMIu3BxTYc.jpg",
-     "mid": "003f3Wqk2yb5bB",
-     "albummid": "004HdMIu3BxTYc",
-     "vid": "",
-     "rank": "68"
-    },
-    {
-     "title": "抓住我",
-     "singer": "张靓颖",
-     "singers": [
-      {
-       "name": "张靓颖",
-       "mid": "000aw4WC2EQYTv"
-      }
-     ],
-     "album": "集简",
-     "duration": 287,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AFhMD208BNk.jpg",
-     "mid": "0044pXm30LIOp5",
-     "albummid": "001AFhMD208BNk",
-     "vid": "",
-     "rank": "69"
-    },
-    {
-     "title": "北京没有你",
-     "singer": "吕口口",
-     "singers": [
-      {
-       "name": "吕口口",
-       "mid": "003c3Xse2ZvL2S"
-      }
-     ],
-     "album": "北京没有你",
-     "duration": 247,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000yL9B43AdBlQ.jpg",
-     "mid": "004SWdlo4SOLHS",
-     "albummid": "000yL9B43AdBlQ",
-     "vid": "",
-     "rank": "70"
-    },
-    {
-     "title": "Gouyza!(FUNK)",
-     "singer": "VodKe",
-     "singers": [
-      {
-       "name": "VodKe",
-       "mid": "0028BXGF3AADJ1"
-      }
-     ],
-     "album": "Gouyza!(FUNK)",
-     "duration": 101,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000026EGot2vlsbH.jpg",
-     "mid": "0005U3Rp2Y4pXa",
-     "albummid": "0026EGot2vlsbH",
-     "vid": "",
      "rank": "71"
-    },
-    {
-     "title": "我见过你",
-     "singer": "王赫野",
-     "singers": [
-      {
-       "name": "王赫野",
-       "mid": "001frvj430X7HW"
-      }
-     ],
-     "album": "JUST SO",
-     "duration": 255,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Uy7Qh0tq1v8.jpg",
-     "mid": "002yA2MD1uosL4",
-     "albummid": "000Uy7Qh0tq1v8",
-     "vid": "",
-     "rank": "72"
-    },
-    {
-     "title": "冬天又来临",
-     "singer": "罗言RollFlash",
-     "singers": [
-      {
-       "name": "罗言RollFlash",
-       "mid": "002UCgsA0F2VHh"
-      }
-     ],
-     "album": "冬天又来临",
-     "duration": 169,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000481cyJ0yVWXm.jpg",
-     "mid": "002swe0E0c9wLY",
-     "albummid": "00481cyJ0yVWXm",
-     "vid": "",
-     "rank": "73"
-    },
-    {
-     "title": "一别经年",
-     "singer": "林润欣",
-     "singers": [
-      {
-       "name": "林润欣",
-       "mid": "002ebcVB4QCG1Q"
-      }
-     ],
-     "album": "一别经年",
-     "duration": 269,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002pbzT50SJGGQ.jpg",
-     "mid": "0044pYz407B0g7",
-     "albummid": "002pbzT50SJGGQ",
-     "vid": "",
-     "rank": "74"
-    },
-    {
-     "title": "生如歌",
-     "singer": "周深",
-     "singers": [
-      {
-       "name": "周深",
-       "mid": "003fA5G40k6hKc"
-      }
-     ],
-     "album": "生如歌",
-     "duration": 263,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003xKBUC4JYnN5.jpg",
-     "mid": "003n11nK0hOEJU",
-     "albummid": "003xKBUC4JYnN5",
-     "vid": "",
-     "rank": "75"
-    },
-    {
-     "title": "该怎么写我",
-     "singer": "沈才华",
-     "singers": [
-      {
-       "name": "沈才华",
-       "mid": "001YYQty0qB38Y"
-      }
-     ],
-     "album": "该怎么写我",
-     "duration": 215,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000021xDds3h7jKy.jpg",
-     "mid": "000mpsW03vlODN",
-     "albummid": "0021xDds3h7jKy",
-     "vid": "",
-     "rank": "76"
-    },
-    {
-     "title": "大雪落满天",
-     "singer": "人间客",
-     "singers": [
-      {
-       "name": "人间客",
-       "mid": "003b6NdC1LVX0C"
-      }
-     ],
-     "album": "大雪落满天",
-     "duration": 155,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000023josc0K2I6i.jpg",
-     "mid": "003LmAh80F6QNJ",
-     "albummid": "0023josc0K2I6i",
-     "vid": "",
-     "rank": "77"
-    },
-    {
-     "title": "看冬雪又落下",
-     "singer": "周深深",
-     "singers": [
-      {
-       "name": "周深深",
-       "mid": "00352ilz0eBkEW"
-      }
-     ],
-     "album": "看冬雪又落下",
-     "duration": 186,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000BGTo63m0sdS.jpg",
-     "mid": "000aGHaD2T3u6c",
-     "albummid": "000BGTo63m0sdS",
-     "vid": "",
-     "rank": "78"
-    },
-    {
-     "title": "不是我不珍惜 (老生戏腔版)",
-     "singer": "余音绕梁",
-     "singers": [
-      {
-       "name": "余音绕梁",
-       "mid": "003XJ7Ux1aVD20"
-      }
-     ],
-     "album": "不是我不珍惜（老生戏腔版）",
-     "duration": 186,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000DokLv1vEs00.jpg",
-     "mid": "002lMiTf1m08qy",
-     "albummid": "000DokLv1vEs00",
-     "vid": "",
-     "rank": "79"
-    },
-    {
-     "title": "那年的冬",
-     "singer": "杨小壮",
-     "singers": [
-      {
-       "name": "杨小壮",
-       "mid": "0007gcR612qKgE"
-      }
-     ],
-     "album": "那年的冬",
-     "duration": 189,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ikonA17tGhy.jpg",
-     "mid": "004MzJhV1tmmbm",
-     "albummid": "002ikonA17tGhy",
-     "vid": "",
-     "rank": "80"
-    },
-    {
-     "title": "Dust & Ember（岁月如尘）",
-     "singer": "Klinn",
-     "singers": [
-      {
-       "name": "Klinn",
-       "mid": "0040Sp7k00jq5t"
-      }
-     ],
-     "album": "Dust & Ember（岁月如尘）",
-     "duration": 127,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000014533r48M8cg.jpg",
-     "mid": "000vzFGF3XP1h6",
-     "albummid": "0014533r48M8cg",
-     "vid": "",
-     "rank": "81"
     },
     {
      "title": "人生棋子",
@@ -13762,95 +13629,150 @@
      "mid": "001J6Nnv3FcVaz",
      "albummid": "001osYwv4flSKT",
      "vid": "",
-     "rank": "82"
+     "rank": "72"
     },
     {
-     "title": "时间会回答",
-     "singer": "七元",
+     "title": "小夜晚",
+     "singer": "回春丹乐队/盘尼西林乐队",
      "singers": [
       {
-       "name": "七元",
-       "mid": "003HUF9Z1kL0MU"
+       "name": "回春丹乐队",
+       "mid": "000JskIX0tRBTb"
+      },
+      {
+       "name": "盘尼西林乐队",
+       "mid": "004KfVGP1zCeDn"
       }
      ],
-     "album": "时间会回答",
-     "duration": 201,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004Nydxc3ReaDR.jpg",
-     "mid": "002eom782x5HrI",
-     "albummid": "004Nydxc3ReaDR",
+     "album": "小夜晚",
+     "duration": 204,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000VgPRY1iqSzS.jpg",
+     "mid": "002LZUL103Gh1A",
+     "albummid": "000VgPRY1iqSzS",
      "vid": "",
-     "rank": "83"
+     "rank": "73"
     },
     {
-     "title": "写我，谢我",
-     "singer": "白允y",
+     "title": "该怎么写我",
+     "singer": "白小白",
      "singers": [
       {
-       "name": "白允y",
-       "mid": "000FQsb133KLy8"
+       "name": "白小白",
+       "mid": "004GZcGF2ZgJYo"
       }
      ],
-     "album": "写我，谢我",
-     "duration": 159,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000024PNIh0nMkKl.jpg",
-     "mid": "003pjUcd1IjlRl",
-     "albummid": "0024PNIh0nMkKl",
+     "album": "该怎么写我",
+     "duration": 210,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002W6O1v15gUaa.jpg",
+     "mid": "003gbocu2vU01C",
+     "albummid": "002W6O1v15gUaa",
      "vid": "",
-     "rank": "84"
+     "rank": "74"
     },
     {
-     "title": "坏小狗",
-     "singer": "王靖雯",
+     "title": "人无再少年",
+     "singer": "半吨兄弟",
      "singers": [
       {
-       "name": "王靖雯",
-       "mid": "002YetSZ06c9c9"
+       "name": "半吨兄弟",
+       "mid": "000KBVw62Xyb2H"
       }
      ],
-     "album": "坏小狗",
-     "duration": 231,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002c8cAv1EkhDX.jpg",
-     "mid": "003KlQUd48mXfj",
-     "albummid": "002c8cAv1EkhDX",
+     "album": "人无再少年",
+     "duration": 221,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Kk3lm35fo1N.jpg",
+     "mid": "002gb2nI3xSX91",
+     "albummid": "001Kk3lm35fo1N",
      "vid": "",
-     "rank": "85"
+     "rank": "75"
     },
     {
-     "title": "你也成为苦瓜大王了吗 (氛围版)",
-     "singer": "周深深",
+     "title": "我曾为你",
+     "singer": "赵乃吉",
      "singers": [
       {
-       "name": "周深深",
-       "mid": "00352ilz0eBkEW"
+       "name": "赵乃吉",
+       "mid": "003jTY4I4f2ETE"
       }
      ],
-     "album": "你也成为苦瓜大王了吗（氛围版）",
-     "duration": 180,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000zMHiE1C5Cx5.jpg",
-     "mid": "000boXHY3M2G6T",
-     "albummid": "000zMHiE1C5Cx5",
+     "album": "我曾为你",
+     "duration": 233,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001NR7g746Mb9o.jpg",
+     "mid": "002ZIyQF37BCXA",
+     "albummid": "001NR7g746Mb9o",
      "vid": "",
-     "rank": "86"
+     "rank": "76"
     },
     {
-     "title": "时间线",
-     "singer": "于冬然",
+     "title": "Love Story",
+     "singer": "Ghost (王琳凯)",
      "singers": [
       {
-       "name": "于冬然",
-       "mid": "002FheWK0LSMMY"
+       "name": "Ghost (王琳凯)",
+       "mid": "003Xf2W10FZgVW"
       }
      ],
-     "album": "时间线",
-     "duration": 189,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RmXnZ3kan44.jpg",
-     "mid": "001lVP1700Fxgw",
-     "albummid": "003RmXnZ3kan44",
+     "album": "Love Story",
+     "duration": 192,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001SO9EL0lTxLF.jpg",
+     "mid": "002gTGc91lfa8I",
+     "albummid": "001SO9EL0lTxLF",
      "vid": "",
-     "rank": "87"
+     "rank": "77"
     },
     {
-     "title": "爱的沉沦",
+     "title": "末班车 (温柔版)",
+     "singer": "wilson生 (徐伟生)",
+     "singers": [
+      {
+       "name": "wilson生 (徐伟生)",
+       "mid": "004ZB19M2aR80v"
+      }
+     ],
+     "album": "末班车（温柔版）",
+     "duration": 266,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001NcNp81qXjvl.jpg",
+     "mid": "003lM6rg1Hqmky",
+     "albummid": "001NcNp81qXjvl",
+     "vid": "",
+     "rank": "78"
+    },
+    {
+     "title": "木瓜(Papaya)",
+     "singer": "ONER",
+     "singers": [
+      {
+       "name": "ONER",
+       "mid": "001O93tk2nlY9T"
+      }
+     ],
+     "album": "Sweet Punch",
+     "duration": 169,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000385gdZ1Ow6vQ.jpg",
+     "mid": "003AJ9Lw1sFQlL",
+     "albummid": "00385gdZ1Ow6vQ",
+     "vid": "",
+     "rank": "79"
+    },
+    {
+     "title": "向野",
+     "singer": "李宇春",
+     "singers": [
+      {
+       "name": "李宇春",
+       "mid": "002ZOuVm3Qn20Y"
+      }
+     ],
+     "album": "向野",
+     "duration": 270,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RSrsT3EoNtK.jpg",
+     "mid": "001eFHD03ReHso",
+     "albummid": "003RSrsT3EoNtK",
+     "vid": "",
+     "rank": "80"
+    },
+    {
+     "title": "就当我自私",
      "singer": "正在进行石女士",
      "singers": [
       {
@@ -13858,13 +13780,47 @@
        "mid": "003Qrok80jMXLi"
       }
      ],
-     "album": "爱的沉沦",
-     "duration": 218,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001aT2jw2OEUXQ.jpg",
-     "mid": "003qtEjn0LjWLA",
-     "albummid": "001aT2jw2OEUXQ",
+     "album": "就当我自私",
+     "duration": 241,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RTLZM27L3Ap.jpg",
+     "mid": "002QbFxH1K3awt",
+     "albummid": "003RTLZM27L3Ap",
      "vid": "",
-     "rank": "88"
+     "rank": "81"
+    },
+    {
+     "title": "怎停笔",
+     "singer": "礼越",
+     "singers": [
+      {
+       "name": "礼越",
+       "mid": "001uSNl241xSdE"
+      }
+     ],
+     "album": "怎停笔",
+     "duration": 185,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000KZLSx4IBbZO.jpg",
+     "mid": "003V9mMn2iPaWl",
+     "albummid": "000KZLSx4IBbZO",
+     "vid": "",
+     "rank": "82"
+    },
+    {
+     "title": "地球外相爱",
+     "singer": "魏哲鸣",
+     "singers": [
+      {
+       "name": "魏哲鸣",
+       "mid": "002ESHa61m9zUw"
+      }
+     ],
+     "album": "地球外相爱",
+     "duration": 196,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Z27Rf3B4A5V.jpg",
+     "mid": "000AR5Iu2s6X5l",
+     "albummid": "000Z27Rf3B4A5V",
+     "vid": "",
+     "rank": "83"
     },
     {
      "title": "三万孤单",
@@ -13881,24 +13837,75 @@
      "mid": "003gWSqH1OFHfw",
      "albummid": "000RzsFX0QZDTG",
      "vid": "",
-     "rank": "89"
+     "rank": "84"
     },
     {
-     "title": "反派",
-     "singer": "江辰",
+     "title": "侥心 (国语版)",
+     "singer": "王唯旖",
      "singers": [
       {
-       "name": "江辰",
-       "mid": "004XwDaf3xVKop"
+       "name": "王唯旖",
+       "mid": "002o2pqM3EcP1U"
       }
      ],
-     "album": "反派",
-     "duration": 184,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002JxAZ514nKX2.jpg",
-     "mid": "001JNjc00gaMuo",
-     "albummid": "002JxAZ514nKX2",
+     "album": "侥心（国语版）",
+     "duration": 234,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001FJPzz3VTnGm.jpg",
+     "mid": "003SSqcN32Opc9",
+     "albummid": "001FJPzz3VTnGm",
      "vid": "",
-     "rank": "90"
+     "rank": "85"
+    },
+    {
+     "title": "独白",
+     "singer": "单依纯",
+     "singers": [
+      {
+       "name": "单依纯",
+       "mid": "002ug9Ha2zYM1y"
+      }
+     ],
+     "album": "独白",
+     "duration": 293,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002j0Cf12aqyOy.jpg",
+     "mid": "003iCc1F1lLpQa",
+     "albummid": "002j0Cf12aqyOy",
+     "vid": "",
+     "rank": "86"
+    },
+    {
+     "title": "多想留在你身边",
+     "singer": "赵乃吉",
+     "singers": [
+      {
+       "name": "赵乃吉",
+       "mid": "003jTY4I4f2ETE"
+      }
+     ],
+     "album": "多想留在你身边",
+     "duration": 211,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001DGOmD4UVMJG.jpg",
+     "mid": "0018YeHY2dvtXA",
+     "albummid": "001DGOmD4UVMJG",
+     "vid": "",
+     "rank": "87"
+    },
+    {
+     "title": "宿命之外",
+     "singer": "时代少年团",
+     "singers": [
+      {
+       "name": "时代少年团",
+       "mid": "0039JTTG0s4SCv"
+      }
+     ],
+     "album": "宿命之外",
+     "duration": 228,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RtsOK2RM7NW.jpg",
+     "mid": "004OkWaK0fbwj9",
+     "albummid": "003RtsOK2RM7NW",
+     "vid": "",
+     "rank": "88"
     },
     {
      "title": "梦醒时分",
@@ -13915,170 +13922,204 @@
      "mid": "003CXdOl1ScE1L",
      "albummid": "004IQqnW4fHstA",
      "vid": "",
+     "rank": "89"
+    },
+    {
+     "title": "问漫天的雪",
+     "singer": "苏星婕",
+     "singers": [
+      {
+       "name": "苏星婕",
+       "mid": "002lKaDq2lLLtk"
+      }
+     ],
+     "album": "问漫天的雪",
+     "duration": 191,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Rr3z73tCri4.jpg",
+     "mid": "002FmEer36KU0J",
+     "albummid": "000Rr3z73tCri4",
+     "vid": "",
+     "rank": "90"
+    },
+    {
+     "title": "风吹过",
+     "singer": "张玮",
+     "singers": [
+      {
+       "name": "张玮",
+       "mid": "003Y98C04dlTYN"
+      }
+     ],
+     "album": "风吹过",
+     "duration": 267,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004HdMIu3BxTYc.jpg",
+     "mid": "003f3Wqk2yb5bB",
+     "albummid": "004HdMIu3BxTYc",
+     "vid": "",
      "rank": "91"
     },
     {
-     "title": "答案",
-     "singer": "于适",
+     "title": "你明明知道",
+     "singer": "白允y",
      "singers": [
       {
-       "name": "于适",
-       "mid": "003TD7PC2azFOn"
+       "name": "白允y",
+       "mid": "000FQsb133KLy8"
       }
      ],
-     "album": "答案",
-     "duration": 296,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001crLiZ2cCU1F.jpg",
-     "mid": "0038hvSG1gaRew",
-     "albummid": "001crLiZ2cCU1F",
+     "album": "你明明知道",
+     "duration": 218,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002bnjYw10tQpl.jpg",
+     "mid": "003gAXXo2pbSbj",
+     "albummid": "002bnjYw10tQpl",
      "vid": "",
      "rank": "92"
     },
     {
-     "title": "为证共此生",
-     "singer": "童珺",
+     "title": "不爱我了吗",
+     "singer": "田园",
      "singers": [
       {
-       "name": "童珺",
-       "mid": "003N1KAX3GYtcl"
+       "name": "田园",
+       "mid": "003fiRjW3AjBSv"
       }
      ],
-     "album": "为证共此生",
-     "duration": 216,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004CHgdg2kQ35W.jpg",
-     "mid": "003neOF82ykrgs",
-     "albummid": "004CHgdg2kQ35W",
+     "album": "不爱我了吗",
+     "duration": 219,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000QXQjM12Wg0P.jpg",
+     "mid": "002fCZ1v09CtRl",
+     "albummid": "000QXQjM12Wg0P",
      "vid": "",
      "rank": "93"
     },
     {
-     "title": "其实雨也没多大 (烟嗓版)",
-     "singer": "轻烟大叔",
+     "title": "纤维",
+     "singer": "单依纯",
      "singers": [
       {
-       "name": "轻烟大叔",
-       "mid": "002ZUERf0GAwdp"
+       "name": "单依纯",
+       "mid": "002ug9Ha2zYM1y"
       }
      ],
-     "album": "其实雨也没多大",
-     "duration": 195,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000002bRH82tzai2.jpg",
-     "mid": "001J0ODK46bao0",
-     "albummid": "0002bRH82tzai2",
+     "album": "纯妹妹2.0巡回演唱会LIVE专辑",
+     "duration": 299,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003rc4tq1Hx5lX.jpg",
+     "mid": "003SGIPr44FtHW",
+     "albummid": "003rc4tq1Hx5lX",
      "vid": "",
      "rank": "94"
     },
     {
-     "title": "千梦",
-     "singer": "李宇春",
+     "title": "一百种快乐",
+     "singer": "董嘉鸿",
      "singers": [
       {
-       "name": "李宇春",
-       "mid": "002ZOuVm3Qn20Y"
+       "name": "董嘉鸿",
+       "mid": "002ymoTQ249hSb"
       }
      ],
-     "album": "千梦",
-     "duration": 237,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002C77Ga4QjgSQ.jpg",
-     "mid": "004APTEB2d0yus",
-     "albummid": "002C77Ga4QjgSQ",
+     "album": "一百种快乐",
+     "duration": 242,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000043Dq5O2GFs9k.jpg",
+     "mid": "004S3dST1t9mac",
+     "albummid": "0043Dq5O2GFs9k",
      "vid": "",
      "rank": "95"
     },
     {
-     "title": "旧账",
-     "singer": "正在进行石女士",
+     "title": "过渡期 (Piano)",
+     "singer": "Top Barry/小宇-宋念宇",
      "singers": [
       {
-       "name": "正在进行石女士",
-       "mid": "003Qrok80jMXLi"
+       "name": "Top Barry",
+       "mid": "003FdwbZ0Ny1QS"
+      },
+      {
+       "name": "小宇-宋念宇",
+       "mid": "003Pt2380Q2EbF"
       }
      ],
-     "album": "旧账",
-     "duration": 221,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Vt0ku1tsWjt.jpg",
-     "mid": "000UbrGd3JY0JA",
-     "albummid": "001Vt0ku1tsWjt",
+     "album": "过渡期 (Piano)",
+     "duration": 263,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000yvwYG4CSzzD.jpg",
+     "mid": "003GjEYJ0g3RzR",
+     "albummid": "000yvwYG4CSzzD",
      "vid": "",
      "rank": "96"
     },
     {
-     "title": "NOT YOUR TYPE",
-     "singer": "池晏/巅峰少年Peak Boys",
+     "title": "八千里路明月照",
+     "singer": "浅影阿",
      "singers": [
       {
-       "name": "池晏",
-       "mid": "00471J753BtCyJ"
-      },
-      {
-       "name": "巅峰少年Peak Boys",
-       "mid": "0028MNhH0y5GMN"
+       "name": "浅影阿",
+       "mid": "000ekd2Z3h0mED"
       }
      ],
-     "album": "NOT YOUR TYPE",
-     "duration": 192,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000036jfsC0M8IzY.jpg",
-     "mid": "003VGNZN4CfXiW",
-     "albummid": "0036jfsC0M8IzY",
+     "album": "八千里路明月照",
+     "duration": 182,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000gtEdZ37n32h.jpg",
+     "mid": "000Fu6jk2DIHVH",
+     "albummid": "000gtEdZ37n32h",
      "vid": "",
      "rank": "97"
     },
     {
-     "title": "情根儿",
-     "singer": "沈春阳",
+     "title": "金雨",
+     "singer": "GAI周延/王者荣耀",
      "singers": [
       {
-       "name": "沈春阳",
-       "mid": "001res8x38jcPH"
+       "name": "GAI周延",
+       "mid": "004LV0lb4fOw89"
+      },
+      {
+       "name": "王者荣耀",
+       "mid": "002KASw53FQbTK"
       }
      ],
-     "album": "情根儿",
-     "duration": 267,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eVDt443v1GX.jpg",
-     "mid": "002GnZV71OHh49",
-     "albummid": "000eVDt443v1GX",
+     "album": "金雨",
+     "duration": 239,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000VIZbL2cZOoN.jpg",
+     "mid": "003ckvdC0Bd6w5",
+     "albummid": "000VIZbL2cZOoN",
      "vid": "",
      "rank": "98"
     },
     {
-     "title": "十万次心跳",
-     "singer": "三Z-STUDIO/HOYO-MiX/于梓贝",
+     "title": "腐烂",
+     "singer": "陈建宇/胡博文",
      "singers": [
       {
-       "name": "三Z-STUDIO",
-       "mid": "001ID6zs3NNni7"
+       "name": "陈建宇",
+       "mid": "000sgyQ11LTzGH"
       },
       {
-       "name": "HOYO-MiX",
-       "mid": "001uz8tl04tdL8"
-      },
-      {
-       "name": "于梓贝",
-       "mid": "000okN6H1I5URN"
+       "name": "胡博文",
+       "mid": "0035wN8N3qKeg1"
       }
      ],
-     "album": "绝区零-天琴座+",
-     "duration": 230,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003cFUv43bBGx9.jpg",
-     "mid": "004YG0K61xEAb5",
-     "albummid": "003cFUv43bBGx9",
+     "album": "新生",
+     "duration": 211,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003ohdQn48IIUV.jpg",
+     "mid": "001mAclF2UtVf7",
+     "albummid": "003ohdQn48IIUV",
      "vid": "",
      "rank": "99"
     },
     {
-     "title": "假姿态",
-     "singer": "伯远",
+     "title": "风不懂落叶的停留 (伤感版)",
+     "singer": "素音",
      "singers": [
       {
-       "name": "伯远",
-       "mid": "0039X7jj3dwYir"
+       "name": "素音",
+       "mid": "003U9CRV0TdD0p"
       }
      ],
-     "album": "假姿态",
-     "duration": 232,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001qOxTT0Aq07d.jpg",
-     "mid": "004706Al3KBKcV",
-     "albummid": "001qOxTT0Aq07d",
+     "album": "风不懂落叶的停留（伤感版）",
+     "duration": 198,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000046Dl4u1bDr5Y.jpg",
+     "mid": "002RxOSh2mvhan",
+     "albummid": "0046Dl4u1bDr5Y",
      "vid": "",
      "rank": "100"
     }
@@ -15938,6 +15979,57 @@
      "rank": "1"
     },
     {
+     "title": "Rage Against The Dying Light",
+     "singer": "Hayd",
+     "singers": [
+      {
+       "name": "Hayd",
+       "mid": "003oEInm12sGJC"
+      }
+     ],
+     "album": "Rage Against The Dying Light",
+     "duration": 190,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000P1SO349ZzIZ.jpg",
+     "mid": "001HmhGl24G0U5",
+     "albummid": "000P1SO349ZzIZ",
+     "vid": "",
+     "rank": "2"
+    },
+    {
+     "title": "Fall in Love with Your Friends",
+     "singer": "Neptunica",
+     "singers": [
+      {
+       "name": "Neptunica",
+       "mid": "003rWNFi431HAV"
+      }
+     ],
+     "album": "Fall in Love with Your Friends",
+     "duration": 120,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001jVnTh2HALYu.jpg",
+     "mid": "004EeJHc28Lvcb",
+     "albummid": "001jVnTh2HALYu",
+     "vid": "",
+     "rank": "3"
+    },
+    {
+     "title": "09 (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 155,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "000CudIL4eJWmz",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "4"
+    },
+    {
      "title": "My Only Vice [From GTAVI: Original Score]",
      "singer": "Justice/The Weeknd/Grand Theft Auto VI",
      "singers": [
@@ -15960,24 +16052,24 @@
      "mid": "001TyVdN0JNF8h",
      "albummid": "004OGn1z2kpOHF",
      "vid": "",
-     "rank": "2"
+     "rank": "5"
     },
     {
-     "title": "Don't You Stop It",
-     "singer": "Cristian Marchi",
+     "title": "i'm no better (Explicit)",
+     "singer": "Haley Smalls",
      "singers": [
       {
-       "name": "Cristian Marchi",
-       "mid": "004HzOUv0LdhVL"
+       "name": "Haley Smalls",
+       "mid": "003LlIFu2KzVx6"
       }
      ],
-     "album": "Don't You Stop It",
-     "duration": 169,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003RZQ71446Q8c.jpg",
-     "mid": "0041osGz0ABETM",
-     "albummid": "003RZQ71446Q8c",
+     "album": "STUPID AND DUMB (Explicit)",
+     "duration": 190,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003HHwVR0Zo5jZ.jpg",
+     "mid": "003KiMUc2WoMYJ",
+     "albummid": "003HHwVR0Zo5jZ",
      "vid": "",
-     "rank": "3"
+     "rank": "6"
     },
     {
      "title": "ENERGY",
@@ -15994,117 +16086,7 @@
      "mid": "001RwZtl0fvp8g",
      "albummid": "003PdN2Z4B4amk",
      "vid": "",
-     "rank": "4"
-    },
-    {
-     "title": "Deja Vu",
-     "singer": "Post Malone/Justin Bieber",
-     "singers": [
-      {
-       "name": "Post Malone",
-       "mid": "000IDHDK3CxrAZ"
-      },
-      {
-       "name": "Justin Bieber",
-       "mid": "002DYpxl3hW3EP"
-      }
-     ],
-     "album": "Stoney (10 Year Anniversary)",
-     "duration": 234,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000029DSVG2OAKhA.jpg",
-     "mid": "001sbr5o2OtH4s",
-     "albummid": "0029DSVG2OAKhA",
-     "vid": "",
-     "rank": "5"
-    },
-    {
-     "title": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
-     "singer": "JADE/Lara Raj",
-     "singers": [
-      {
-       "name": "JADE",
-       "mid": "002tm1NG0pLCLz"
-      },
-      {
-       "name": "Lara Raj",
-       "mid": "003GyjSU0tBhkM"
-      }
-     ],
-     "album": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
-     "duration": 213,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003S5QAd3M0jPL.jpg",
-     "mid": "0038iNo80jyBeW",
-     "albummid": "003S5QAd3M0jPL",
-     "vid": "",
-     "rank": "6"
-    },
-    {
-     "title": "No Regrets",
-     "singer": "Dream Tunes",
-     "singers": [
-      {
-       "name": "Dream Tunes",
-       "mid": "001dUh8o1NHIlK"
-      }
-     ],
-     "album": "No Regrets",
-     "duration": 125,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ow9e9451VmK.jpg",
-     "mid": "001k3Yvo3ZMKdx",
-     "albummid": "002ow9e9451VmK",
-     "vid": "",
      "rank": "7"
-    },
-    {
-     "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
-     "singer": "OneRepublic",
-     "singers": [
-      {
-       "name": "OneRepublic",
-       "mid": "0004LscG3FtUDz"
-      }
-     ],
-     "album": "Lean (PUBG MOBILE 2026 THEME SONG)",
-     "duration": 180,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000497cD10ITrwL.jpg",
-     "mid": "0049bZlb25W2O8",
-     "albummid": "00497cD10ITrwL",
-     "vid": "",
-     "rank": "8"
-    },
-    {
-     "title": "Call On Me (1984 Remix Rersion)",
-     "singer": "Michael Jackson",
-     "singers": [
-      {
-       "name": "Michael Jackson",
-       "mid": "001Y2Gbc2Xt1hU"
-      }
-     ],
-     "album": "Santai di Jogja",
-     "duration": 219,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000041ywOZ0nGtKG.jpg",
-     "mid": "003VtOdv2Wjk2b",
-     "albummid": "0041ywOZ0nGtKG",
-     "vid": "",
-     "rank": "9"
-    },
-    {
-     "title": "Come Through For You",
-     "singer": "J.Tajor",
-     "singers": [
-      {
-       "name": "J.Tajor",
-       "mid": "002C26ij3cm9vh"
-      }
-     ],
-     "album": "Come Through For You",
-     "duration": 155,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Zjw3K00V1aW.jpg",
-     "mid": "004Q9Sbx4bPBMy",
-     "albummid": "000Zjw3K00V1aW",
-     "vid": "",
-     "rank": "10"
     },
     {
      "title": "Give It Up (Sunset Remix)",
@@ -16133,45 +16115,171 @@
      "mid": "0004sghK0sJdxg",
      "albummid": "002Kyd6J24DWvz",
      "vid": "",
+     "rank": "8"
+    },
+    {
+     "title": "Come Through For You",
+     "singer": "J.Tajor",
+     "singers": [
+      {
+       "name": "J.Tajor",
+       "mid": "002C26ij3cm9vh"
+      }
+     ],
+     "album": "Come Through For You",
+     "duration": 155,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Zjw3K00V1aW.jpg",
+     "mid": "004Q9Sbx4bPBMy",
+     "albummid": "000Zjw3K00V1aW",
+     "vid": "",
+     "rank": "9"
+    },
+    {
+     "title": "No Regrets",
+     "singer": "Dream Tunes",
+     "singers": [
+      {
+       "name": "Dream Tunes",
+       "mid": "001dUh8o1NHIlK"
+      }
+     ],
+     "album": "No Regrets",
+     "duration": 125,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ow9e9451VmK.jpg",
+     "mid": "001k3Yvo3ZMKdx",
+     "albummid": "002ow9e9451VmK",
+     "vid": "",
+     "rank": "10"
+    },
+    {
+     "title": "All About It",
+     "singer": "Deep Chills",
+     "singers": [
+      {
+       "name": "Deep Chills",
+       "mid": "001xLFNZ4eIwTn"
+      }
+     ],
+     "album": "Sunset to Midnight",
+     "duration": 135,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000orgCw1Delud.jpg",
+     "mid": "001B1XdE1rluYv",
+     "albummid": "000orgCw1Delud",
+     "vid": "",
      "rank": "11"
     },
     {
-     "title": "Smalltown Boy",
-     "singer": "BEAUZ/Jimmy Clash",
+     "title": "Sight",
+     "singer": "VTSTYOY/AJIYEMA/L4NE/CJ300",
      "singers": [
       {
-       "name": "BEAUZ",
-       "mid": "002h7GUY01YCG9"
+       "name": "VTSTYOY",
+       "mid": "000hgEis3IU4bW"
       },
       {
-       "name": "Jimmy Clash",
-       "mid": "004VjutZ3Hs8iQ"
+       "name": "AJIYEMA",
+       "mid": "002yHy8v2obxv4"
+      },
+      {
+       "name": "L4NE",
+       "mid": "003vAvh62inbES"
+      },
+      {
+       "name": "CJ300",
+       "mid": "002iFuGl4PZLSz"
       }
      ],
-     "album": "Smalltown Boy",
-     "duration": 151,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002wmyGC38lOuI.jpg",
-     "mid": "00086aiq19tWUP",
-     "albummid": "002wmyGC38lOuI",
+     "album": "Sight",
+     "duration": 160,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004d7glV2hLCa3.jpg",
+     "mid": "001pEw4H1ksUKd",
+     "albummid": "004d7glV2hLCa3",
      "vid": "",
      "rank": "12"
     },
     {
-     "title": "Don't Forget Where You Came From",
-     "singer": "Imagine Dragons",
+     "title": "Alone - in Unity",
+     "singer": "Alan Walker/Allie Sherlock/Hana Effron/MVX",
      "singers": [
       {
-       "name": "Imagine Dragons",
-       "mid": "003W0GsQ2bAxVU"
+       "name": "Alan Walker",
+       "mid": "0020PeOh4ZaCw1"
+      },
+      {
+       "name": "Allie Sherlock",
+       "mid": "003p8TOh4XE75u"
+      },
+      {
+       "name": "Hana Effron",
+       "mid": "002qCnTO3mXBx1"
+      },
+      {
+       "name": "MVX",
+       "mid": "002QXoOT2P73qc"
       }
      ],
-     "album": "Don't Forget Where You Came From",
-     "duration": 187,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000007aAXC2CTSLu.jpg",
-     "mid": "002pVxls1AJ1Bg",
-     "albummid": "0007aAXC2CTSLu",
+     "album": "Alone - in Unity",
+     "duration": 185,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001LkXeH1G3SFw.jpg",
+     "mid": "003f99293CqbUe",
+     "albummid": "001LkXeH1G3SFw",
      "vid": "",
      "rank": "13"
+    },
+    {
+     "title": "uni (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 162,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "002ToCUf0cgA4n",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "14"
+    },
+    {
+     "title": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+     "singer": "JADE/Lara Raj",
+     "singers": [
+      {
+       "name": "JADE",
+       "mid": "002tm1NG0pLCLz"
+      },
+      {
+       "name": "Lara Raj",
+       "mid": "003GyjSU0tBhkM"
+      }
+     ],
+     "album": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+     "duration": 213,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003S5QAd3M0jPL.jpg",
+     "mid": "0038iNo80jyBeW",
+     "albummid": "003S5QAd3M0jPL",
+     "vid": "",
+     "rank": "15"
+    },
+    {
+     "title": "Carry On",
+     "singer": "Dream Tunes",
+     "singers": [
+      {
+       "name": "Dream Tunes",
+       "mid": "001dUh8o1NHIlK"
+      }
+     ],
+     "album": "Carry On",
+     "duration": 176,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000rtMXy1KCViq.jpg",
+     "mid": "004eJWBz0VZb2Z",
+     "albummid": "000rtMXy1KCViq",
+     "vid": "",
+     "rank": "16"
     },
     {
      "title": "Juke Jam (feat. Justin Bieber & Towkio)",
@@ -16196,53 +16304,62 @@
      "mid": "001sHEoV22Y7eD",
      "albummid": "000BD1Dr3ZOfmt",
      "vid": "",
-     "rank": "14"
+     "rank": "17"
     },
     {
-     "title": "SOLITAIRE",
-     "singer": "Alan Walker/Khalid/Era",
+     "title": "Deja Vu",
+     "singer": "Post Malone/Justin Bieber",
      "singers": [
       {
-       "name": "Alan Walker",
-       "mid": "0020PeOh4ZaCw1"
+       "name": "Post Malone",
+       "mid": "000IDHDK3CxrAZ"
       },
       {
-       "name": "Khalid",
-       "mid": "001oNiEK0wYQqH"
-      },
-      {
-       "name": "Era",
-       "mid": "0037i1Fj1EKCOx"
+       "name": "Justin Bieber",
+       "mid": "002DYpxl3hW3EP"
       }
      ],
-     "album": "SOLITAIRE",
-     "duration": 209,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eQJJ00QWGR3.jpg",
-     "mid": "002yDy8C2KDiMK",
-     "albummid": "000eQJJ00QWGR3",
+     "album": "Stoney (10 Year Anniversary)",
+     "duration": 234,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000029DSVG2OAKhA.jpg",
+     "mid": "001sbr5o2OtH4s",
+     "albummid": "0029DSVG2OAKhA",
      "vid": "",
-     "rank": "15"
+     "rank": "18"
     },
     {
-     "title": "The Middle",
-     "singer": "The Chainsmokers/Crankdat",
+     "title": "Let Me Move You (From the Netflix film \"Work It\")",
+     "singer": "Sabrina Carpenter",
      "singers": [
       {
-       "name": "The Chainsmokers",
-       "mid": "004ABIFV1EZUAj"
-      },
-      {
-       "name": "Crankdat",
-       "mid": "002yaTww1KPZ0Q"
+       "name": "Sabrina Carpenter",
+       "mid": "001b86502oTUai"
       }
      ],
-     "album": "Light Year",
-     "duration": 185,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002gjBLa1laz9j.jpg",
-     "mid": "003ENoYo0Z59A0",
-     "albummid": "002gjBLa1laz9j",
+     "album": "most attractive songs (Explicit)",
+     "duration": 147,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003W3Z7i0djbs6.jpg",
+     "mid": "004ErWEb2jNoeC",
+     "albummid": "003W3Z7i0djbs6",
      "vid": "",
-     "rank": "16"
+     "rank": "19"
+    },
+    {
+     "title": "s.a.d (Explicit)",
+     "singer": "Haley Smalls",
+     "singers": [
+      {
+       "name": "Haley Smalls",
+       "mid": "003LlIFu2KzVx6"
+      }
+     ],
+     "album": "STUPID AND DUMB (Explicit)",
+     "duration": 198,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003HHwVR0Zo5jZ.jpg",
+     "mid": "003yxUuk2QXhnS",
+     "albummid": "003HHwVR0Zo5jZ",
+     "vid": "",
+     "rank": "20"
     },
     {
      "title": "VOGUE (feat. Tame Impala & FKA Twigs) (Explicit)",
@@ -16267,260 +16384,49 @@
      "mid": "0033LiMR27SjjP",
      "albummid": "004ajDzx1tuqHe",
      "vid": "",
-     "rank": "17"
-    },
-    {
-     "title": "missing",
-     "singer": "mixed matches",
-     "singers": [
-      {
-       "name": "mixed matches",
-       "mid": "001nOan24NT3Ay"
-      }
-     ],
-     "album": "missing",
-     "duration": 166,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001FOGDY3GW2oQ.jpg",
-     "mid": "00134X6N0kcQIx",
-     "albummid": "001FOGDY3GW2oQ",
-     "vid": "",
-     "rank": "18"
-    },
-    {
-     "title": "The Book",
-     "singer": "John Michael Howell/JVKE/ZVC",
-     "singers": [
-      {
-       "name": "John Michael Howell",
-       "mid": "003b0Zsz3VzkYB"
-      },
-      {
-       "name": "JVKE",
-       "mid": "002npDu54NXkj5"
-      },
-      {
-       "name": "ZVC",
-       "mid": "000s8Sqp32G4A9"
-      }
-     ],
-     "album": "The Book",
-     "duration": 163,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003sOrwd2GWMUj.jpg",
-     "mid": "001mQXmu4TKrle",
-     "albummid": "003sOrwd2GWMUj",
-     "vid": "",
-     "rank": "19"
-    },
-    {
-     "title": "All About It",
-     "singer": "Deep Chills",
-     "singers": [
-      {
-       "name": "Deep Chills",
-       "mid": "001xLFNZ4eIwTn"
-      }
-     ],
-     "album": "Sunset to Midnight",
-     "duration": 135,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000orgCw1Delud.jpg",
-     "mid": "001B1XdE1rluYv",
-     "albummid": "000orgCw1Delud",
-     "vid": "",
-     "rank": "20"
-    },
-    {
-     "title": "i'm no better (Explicit)",
-     "singer": "Haley Smalls",
-     "singers": [
-      {
-       "name": "Haley Smalls",
-       "mid": "003LlIFu2KzVx6"
-      }
-     ],
-     "album": "STUPID AND DUMB (Explicit)",
-     "duration": 190,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003HHwVR0Zo5jZ.jpg",
-     "mid": "003KiMUc2WoMYJ",
-     "albummid": "003HHwVR0Zo5jZ",
-     "vid": "",
      "rank": "21"
     },
     {
-     "title": "Starting From Zero (feat. Michael McDonald)",
-     "singer": "Justice/Michael Mcdonald/Grand Theft Auto VI",
+     "title": "Alone (Restrung)",
+     "singer": "Alan Walker",
      "singers": [
       {
-       "name": "Justice",
-       "mid": "002jTl5U0dQmfC"
-      },
-      {
-       "name": "Michael Mcdonald",
-       "mid": "0017wo1I0NgdrB"
-      },
-      {
-       "name": "Grand Theft Auto VI",
-       "mid": "003CAurj2wVWSV"
+       "name": "Alan Walker",
+       "mid": "0020PeOh4ZaCw1"
       }
      ],
-     "album": "Grand Theft Auto VI: Original Score",
-     "duration": 190,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004OGn1z2kpOHF.jpg",
-     "mid": "003qVRP20xwktQ",
-     "albummid": "004OGn1z2kpOHF",
+     "album": "Alone - in Unity",
+     "duration": 185,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001LkXeH1G3SFw.jpg",
+     "mid": "003Atu3I1nJK6C",
+     "albummid": "001LkXeH1G3SFw",
      "vid": "",
      "rank": "22"
     },
     {
-     "title": "Let Me Move You (From the Netflix film \"Work It\")",
-     "singer": "Sabrina Carpenter",
+     "title": "Oh Santa!",
+     "singer": "Mariah Carey/Ariana Grande/Jennifer Hudson",
      "singers": [
       {
-       "name": "Sabrina Carpenter",
-       "mid": "001b86502oTUai"
+       "name": "Mariah Carey",
+       "mid": "000zzzra2D2Stn"
+      },
+      {
+       "name": "Ariana Grande",
+       "mid": "004eTCF03KvBOE"
+      },
+      {
+       "name": "Jennifer Hudson",
+       "mid": "004Rioin17G2dw"
       }
      ],
-     "album": "most attractive songs (Explicit)",
-     "duration": 147,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003W3Z7i0djbs6.jpg",
-     "mid": "004ErWEb2jNoeC",
-     "albummid": "003W3Z7i0djbs6",
+     "album": "Mariah Carey: Christmas Favorites",
+     "duration": 201,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000033ynAJ1xvaru.jpg",
+     "mid": "0010Qv9s3USt5D",
+     "albummid": "0033ynAJ1xvaru",
      "vid": "",
      "rank": "23"
-    },
-    {
-     "title": "Darkness",
-     "singer": "Joris Voorn/Metodi/Mari Ferrari",
-     "singers": [
-      {
-       "name": "Joris Voorn",
-       "mid": "002Vj1mb15L9Hr"
-      },
-      {
-       "name": "Metodi",
-       "mid": "0006gTBT1TRp1o"
-      },
-      {
-       "name": "Mari Ferrari",
-       "mid": "003V04K91Ei4Vg"
-      }
-     ],
-     "album": "Darkness",
-     "duration": 127,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Yk3G642PzlI.jpg",
-     "mid": "002qFBdO4arkhB",
-     "albummid": "003Yk3G642PzlI",
-     "vid": "",
-     "rank": "24"
-    },
-    {
-     "title": "Falling Slowly",
-     "singer": "Imazee",
-     "singers": [
-      {
-       "name": "Imazee",
-       "mid": "001TlfHN1SJ0ld"
-      }
-     ],
-     "album": "Falling Slowly",
-     "duration": 186,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002vhQU71SbYnM.jpg",
-     "mid": "003KluMR2uhsYz",
-     "albummid": "002vhQU71SbYnM",
-     "vid": "",
-     "rank": "25"
-    },
-    {
-     "title": "Dancing In Dreams",
-     "singer": "John Michael Howell/Zak Azoury",
-     "singers": [
-      {
-       "name": "John Michael Howell",
-       "mid": "003b0Zsz3VzkYB"
-      },
-      {
-       "name": "Zak Azoury",
-       "mid": "004FTcl14OFaCJ"
-      }
-     ],
-     "album": "Dancing In Dreams",
-     "duration": 132,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002G1hYB15wyKt.jpg",
-     "mid": "004e4JkL0nWsdP",
-     "albummid": "002G1hYB15wyKt",
-     "vid": "",
-     "rank": "26"
-    },
-    {
-     "title": "Autumn Falls",
-     "singer": "Imazee",
-     "singers": [
-      {
-       "name": "Imazee",
-       "mid": "001TlfHN1SJ0ld"
-      }
-     ],
-     "album": "Autumn Falls",
-     "duration": 252,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000T2Cdr0UeWrS.jpg",
-     "mid": "0047zS6j3n7srZ",
-     "albummid": "000T2Cdr0UeWrS",
-     "vid": "",
-     "rank": "27"
-    },
-    {
-     "title": "Kneel",
-     "singer": "The Tech Thieves",
-     "singers": [
-      {
-       "name": "The Tech Thieves",
-       "mid": "001TDJav10mmUx"
-      }
-     ],
-     "album": "Kneel",
-     "duration": 116,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000mvTuk0VSx1j.jpg",
-     "mid": "003jVqos392A6D",
-     "albummid": "000mvTuk0VSx1j",
-     "vid": "",
-     "rank": "28"
-    },
-    {
-     "title": "So Sick",
-     "singer": "Ne-Yo",
-     "singers": [
-      {
-       "name": "Ne-Yo",
-       "mid": "000AIwoO1CXHCg"
-      }
-     ],
-     "album": "Millenial Radio (90s & 2000s Hits) [Explicit]",
-     "duration": 207,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000028rZrc0biF54.jpg",
-     "mid": "002fmwqN0EGG1A",
-     "albummid": "0028rZrc0biF54",
-     "vid": "",
-     "rank": "29"
-    },
-    {
-     "title": "Set Me Free (Hangin’ On)",
-     "singer": "Ofenbach/Norma Jean Martine",
-     "singers": [
-      {
-       "name": "Ofenbach",
-       "mid": "002mAbEt2E6An0"
-      },
-      {
-       "name": "Norma Jean Martine",
-       "mid": "004XtDV83oVlta"
-      }
-     ],
-     "album": "Set Me Free (Hangin’ On)",
-     "duration": 140,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000004aYFn2gGp6K.jpg",
-     "mid": "001k9Wdc2Q82YN",
-     "albummid": "0004aYFn2gGp6K",
-     "vid": "",
-     "rank": "30"
     },
     {
      "title": "Cloudy",
@@ -16537,121 +16443,231 @@
      "mid": "0014oaZX468XUb",
      "albummid": "002s0iAR1Md8dN",
      "vid": "",
+     "rank": "24"
+    },
+    {
+     "title": "Never Say Lose (Deep Version)",
+     "singer": "Now O Beat/Ли Цзясин",
+     "singers": [
+      {
+       "name": "Now O Beat",
+       "mid": "003rm1Gr3LanWN"
+      },
+      {
+       "name": "Ли Цзясин",
+       "mid": "000MLCFF3TYwhE"
+      }
+     ],
+     "album": "Never Say Lose",
+     "duration": 125,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000009yOy813Df79.jpg",
+     "mid": "002GLDdW0VeWgB",
+     "albummid": "0009yOy813Df79",
+     "vid": "",
+     "rank": "25"
+    },
+    {
+     "title": "MI LUZ",
+     "singer": "bxkq",
+     "singers": [
+      {
+       "name": "bxkq",
+       "mid": "001kgmeq3LYGit"
+      }
+     ],
+     "album": "MI LUZ",
+     "duration": 106,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Bs4LR1Q8Q5l.jpg",
+     "mid": "001QI8h31EFzlk",
+     "albummid": "003Bs4LR1Q8Q5l",
+     "vid": "",
+     "rank": "26"
+    },
+    {
+     "title": "missing",
+     "singer": "mixed matches",
+     "singers": [
+      {
+       "name": "mixed matches",
+       "mid": "001nOan24NT3Ay"
+      }
+     ],
+     "album": "missing",
+     "duration": 166,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001FOGDY3GW2oQ.jpg",
+     "mid": "00134X6N0kcQIx",
+     "albummid": "001FOGDY3GW2oQ",
+     "vid": "",
+     "rank": "27"
+    },
+    {
+     "title": "My Ghosts",
+     "singer": "Max Oazo",
+     "singers": [
+      {
+       "name": "Max Oazo",
+       "mid": "000757ys3ga4u4"
+      }
+     ],
+     "album": "My Ghosts",
+     "duration": 203,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003qgh6q0LB0yM.jpg",
+     "mid": "001AwKS84KaCts",
+     "albummid": "003qgh6q0LB0yM",
+     "vid": "",
+     "rank": "28"
+    },
+    {
+     "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
+     "singer": "OneRepublic",
+     "singers": [
+      {
+       "name": "OneRepublic",
+       "mid": "0004LscG3FtUDz"
+      }
+     ],
+     "album": "Lean (PUBG MOBILE 2026 THEME SONG)",
+     "duration": 180,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M00000497cD10ITrwL.jpg",
+     "mid": "0049bZlb25W2O8",
+     "albummid": "00497cD10ITrwL",
+     "vid": "",
+     "rank": "29"
+    },
+    {
+     "title": "slide (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 158,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "002ifK8f2nPsq1",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "30"
+    },
+    {
+     "title": "turn the lights ooon (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 139,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "0037GCq20LI8yk",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
      "rank": "31"
     },
     {
-     "title": "Just Because",
-     "singer": "Christopher",
+     "title": "Around The World (La La La La La)",
+     "singer": "Maddix/Olly James",
      "singers": [
       {
-       "name": "Christopher",
-       "mid": "002KE8fC4FYzsy"
+       "name": "Maddix",
+       "mid": "004cGshA1U2DYS"
+      },
+      {
+       "name": "Olly James",
+       "mid": "004TSrLb1AnPHT"
       }
      ],
-     "album": "나인 투 식스 OST Part.2 (Nine to Six, Pt. 2 (Original Soundtrack))",
-     "duration": 190,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002mtagQ1aidt9.jpg",
-     "mid": "0008Juwh0GIYbm",
-     "albummid": "002mtagQ1aidt9",
+     "album": "Around The World (La La La La La)",
+     "duration": 137,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003vc3hy05QA72.jpg",
+     "mid": "001kvNTO1Xd4Zn",
+     "albummid": "003vc3hy05QA72",
      "vid": "",
      "rank": "32"
     },
     {
-     "title": "Tangerine",
-     "singer": "Glass Animals",
+     "title": "SOLITAIRE",
+     "singer": "Alan Walker/Khalid/Era",
      "singers": [
       {
-       "name": "Glass Animals",
-       "mid": "004985Xt47ur0g"
+       "name": "Alan Walker",
+       "mid": "0020PeOh4ZaCw1"
+      },
+      {
+       "name": "Khalid",
+       "mid": "001oNiEK0wYQqH"
+      },
+      {
+       "name": "Era",
+       "mid": "0037i1Fj1EKCOx"
       }
      ],
-     "album": "Olahraga Pagi (Explicit)",
-     "duration": 200,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001kQ9t202cldD.jpg",
-     "mid": "003Q0NZX2saojd",
-     "albummid": "001kQ9t202cldD",
+     "album": "SOLITAIRE",
+     "duration": 209,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000eQJJ00QWGR3.jpg",
+     "mid": "002yDy8C2KDiMK",
+     "albummid": "000eQJJ00QWGR3",
      "vid": "",
      "rank": "33"
     },
     {
-     "title": "Fall in Love with Your Friends",
-     "singer": "Neptunica",
+     "title": "Come With Me",
+     "singer": "Nicholas Witt",
      "singers": [
       {
-       "name": "Neptunica",
-       "mid": "003rWNFi431HAV"
+       "name": "Nicholas Witt",
+       "mid": "003eco0E0pYPtk"
       }
      ],
-     "album": "Fall in Love with Your Friends",
-     "duration": 120,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001jVnTh2HALYu.jpg",
-     "mid": "004EeJHc28Lvcb",
-     "albummid": "001jVnTh2HALYu",
+     "album": "Come With Me",
+     "duration": 134,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000UNIfg37U4T3.jpg",
+     "mid": "003iDYVt1QYKoh",
+     "albummid": "000UNIfg37U4T3",
      "vid": "",
      "rank": "34"
     },
     {
-     "title": "How Will I Know",
-     "singer": "Conor Maynard",
+     "title": "ASSEMBY 484 (Slap House)",
+     "singer": "Now O Beat/Ли Цзясин",
      "singers": [
       {
-       "name": "Conor Maynard",
-       "mid": "004fW1lZ1t6XaQ"
+       "name": "Now O Beat",
+       "mid": "003rm1Gr3LanWN"
+      },
+      {
+       "name": "Ли Цзясин",
+       "mid": "000MLCFF3TYwhE"
       }
      ],
-     "album": "How Will I Know",
-     "duration": 173,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003LFVBu1Q9Yhl.jpg",
-     "mid": "000FNPPF22CE0a",
-     "albummid": "003LFVBu1Q9Yhl",
+     "album": "ASSEMBY 484",
+     "duration": 114,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000nOvtD4Px6C3.jpg",
+     "mid": "003vnz8C1ISZiX",
+     "albummid": "000nOvtD4Px6C3",
      "vid": "",
      "rank": "35"
     },
     {
-     "title": "Let Me Drive",
-     "singer": "Hugel/SEGA ofc",
+     "title": "Razer",
+     "singer": "Ömer Bükülmezoğlu",
      "singers": [
       {
-       "name": "Hugel",
-       "mid": "001EctY51l5Sbm"
-      },
-      {
-       "name": "SEGA ofc",
-       "mid": "003vAF680stLsv"
+       "name": "Ömer Bükülmezoğlu",
+       "mid": "000GGBBw0pyDTD"
       }
      ],
-     "album": "Let Me Drive",
-     "duration": 131,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000dkbK023CKq8.jpg",
-     "mid": "003IcxdR1y8eu7",
-     "albummid": "000dkbK023CKq8",
+     "album": "Razer",
+     "duration": 281,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003pYaan0Bqawz.jpg",
+     "mid": "001oybc03Q84Wh",
+     "albummid": "003pYaan0Bqawz",
      "vid": "",
      "rank": "36"
-    },
-    {
-     "title": "TOMA HEADSHOT (Explicit)",
-     "singer": "SEKIMANE/shonci/MC GW",
-     "singers": [
-      {
-       "name": "SEKIMANE",
-       "mid": "002SrvL422kX0t"
-      },
-      {
-       "name": "shonci",
-       "mid": "004MH0dv3oGdFo"
-      },
-      {
-       "name": "MC GW",
-       "mid": "0015TPpE40xuDM"
-      }
-     ],
-     "album": "TOMA HEADSHOT (Explicit)",
-     "duration": 110,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002HeM5g2LIVT5.jpg",
-     "mid": "0049ZAQu1aHZCr",
-     "albummid": "002HeM5g2LIVT5",
-     "vid": "",
-     "rank": "37"
     },
     {
      "title": "Ultimate",
@@ -16676,28 +16692,155 @@
      "mid": "000jMRmM1Qf4DG",
      "albummid": "004UChri4FNuIK",
      "vid": "",
+     "rank": "37"
+    },
+    {
+     "title": "How Will I Know",
+     "singer": "Conor Maynard",
+     "singers": [
+      {
+       "name": "Conor Maynard",
+       "mid": "004fW1lZ1t6XaQ"
+      }
+     ],
+     "album": "How Will I Know",
+     "duration": 173,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003LFVBu1Q9Yhl.jpg",
+     "mid": "000FNPPF22CE0a",
+     "albummid": "003LFVBu1Q9Yhl",
+     "vid": "",
      "rank": "38"
     },
     {
-     "title": "2 MUCH $ (feat. THE-DREAM)",
-     "singer": "Don Toliver/The-Dream",
+     "title": "Intuition (From The Original Television Soundtrack Blade Runner Black Lotus)",
+     "singer": "salem ilese",
      "singers": [
       {
-       "name": "Don Toliver",
-       "mid": "003HsAIA1HndKS"
-      },
-      {
-       "name": "The-Dream",
-       "mid": "004fjroD3C5otf"
+       "name": "salem ilese",
+       "mid": "002NzmN34bNTLd"
       }
      ],
-     "album": "NITROUS",
-     "duration": 186,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002yryrF3bHgbD.jpg",
-     "mid": "000lkCqX0uzbT0",
-     "albummid": "002yryrF3bHgbD",
+     "album": "No Entenderías La Vibra (Explicit)",
+     "duration": 170,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001lz0fI2dQrr1.jpg",
+     "mid": "004adq3f3zK4UN",
+     "albummid": "001lz0fI2dQrr1",
      "vid": "",
      "rank": "39"
+    },
+    {
+     "title": "Calico Christmas",
+     "singer": "Lana Del Rey",
+     "singers": [
+      {
+       "name": "Lana Del Rey",
+       "mid": "0040HbAd0HG7N5"
+      }
+     ],
+     "album": "Calico Christmas",
+     "duration": 257,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000032fs221MuxVP.jpg",
+     "mid": "003gpjxh3a5lWH",
+     "albummid": "0032fs221MuxVP",
+     "vid": "",
+     "rank": "40"
+    },
+    {
+     "title": "don't make me (Explicit)",
+     "singer": "Haley Smalls",
+     "singers": [
+      {
+       "name": "Haley Smalls",
+       "mid": "003LlIFu2KzVx6"
+      }
+     ],
+     "album": "STUPID AND DUMB (Explicit)",
+     "duration": 149,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003HHwVR0Zo5jZ.jpg",
+     "mid": "000O2lRm2izGcc",
+     "albummid": "003HHwVR0Zo5jZ",
+     "vid": "",
+     "rank": "41"
+    },
+    {
+     "title": "kink (anything) (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 184,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "003GnZaC0iU6Y6",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "42"
+    },
+    {
+     "title": "Starting From Zero (feat. Michael McDonald)",
+     "singer": "Justice/Michael Mcdonald/Grand Theft Auto VI",
+     "singers": [
+      {
+       "name": "Justice",
+       "mid": "002jTl5U0dQmfC"
+      },
+      {
+       "name": "Michael Mcdonald",
+       "mid": "0017wo1I0NgdrB"
+      },
+      {
+       "name": "Grand Theft Auto VI",
+       "mid": "003CAurj2wVWSV"
+      }
+     ],
+     "album": "Grand Theft Auto VI: Original Score",
+     "duration": 190,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004OGn1z2kpOHF.jpg",
+     "mid": "003qVRP20xwktQ",
+     "albummid": "004OGn1z2kpOHF",
+     "vid": "",
+     "rank": "43"
+    },
+    {
+     "title": "Blah Blah Blah (ASOT 1308) [Service For Dreamers]",
+     "singer": "Armin Van Buuren",
+     "singers": [
+      {
+       "name": "Armin Van Buuren",
+       "mid": "0029cGzw2tZTrQ"
+      }
+     ],
+     "album": "ASOT 1308 - A State of Trance Episode 1308 (Explicit)",
+     "duration": 123,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003YrXQs1z2sZD.jpg",
+     "mid": "001lpDwc19mETp",
+     "albummid": "003YrXQs1z2sZD",
+     "vid": "",
+     "rank": "44"
+    },
+    {
+     "title": "Don't Forget Where You Came From",
+     "singer": "Imagine Dragons/Lil Baby",
+     "singers": [
+      {
+       "name": "Imagine Dragons",
+       "mid": "003W0GsQ2bAxVU"
+      },
+      {
+       "name": "Lil Baby",
+       "mid": "001ICsPd3euqLP"
+      }
+     ],
+     "album": "Don't Forget Where You Came From",
+     "duration": 194,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000s3Vhr3QgfEu.jpg",
+     "mid": "0032oT1w0v1Myl",
+     "albummid": "000s3Vhr3QgfEu",
+     "vid": "",
+     "rank": "45"
     },
     {
      "title": "Tell Me Why (Remode)",
@@ -16718,32 +16861,176 @@
      "mid": "002zx61J1xso0R",
      "albummid": "002RlJoH09fNxm",
      "vid": "",
-     "rank": "40"
+     "rank": "46"
     },
     {
-     "title": "It's Like That",
-     "singer": "Alok/Volkoder/RUN DMC",
+     "title": "MSG (feat. SZA) (Explicit)",
+     "singer": "Don Toliver/SZA",
      "singers": [
       {
-       "name": "Alok",
-       "mid": "0034Quv21XbI9L"
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
       },
       {
-       "name": "Volkoder",
-       "mid": "000rMcan07Iewn"
-      },
-      {
-       "name": "RUN DMC",
-       "mid": "002MeLaG1mObet"
+       "name": "SZA",
+       "mid": "000Y8Ox33WKXcW"
       }
      ],
-     "album": "It's Like That",
-     "duration": 167,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ZzoeJ0QI3u0.jpg",
-     "mid": "002bRv4z36jxw6",
-     "albummid": "004ZzoeJ0QI3u0",
+     "album": "NITROUS (Explicit)",
+     "duration": 160,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "002pndbV0vSfu9",
+     "albummid": "004ajDzx1tuqHe",
      "vid": "",
-     "rank": "41"
+     "rank": "47"
+    },
+    {
+     "title": "solace",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 193,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "003lEtSN1CKf8a",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "48"
+    },
+    {
+     "title": "LUIIABY 重鼓 (Deep Verslon)",
+     "singer": "Now O Beat/Ли Цзясин",
+     "singers": [
+      {
+       "name": "Now O Beat",
+       "mid": "003rm1Gr3LanWN"
+      },
+      {
+       "name": "Ли Цзясин",
+       "mid": "000MLCFF3TYwhE"
+      }
+     ],
+     "album": "LUIIABY 重鼓",
+     "duration": 120,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004be07T2aspA3.jpg",
+     "mid": "002LlH5V2LXjKY",
+     "albummid": "004be07T2aspA3",
+     "vid": "",
+     "rank": "49"
+    },
+    {
+     "title": "Your Voice",
+     "singer": "Imazee",
+     "singers": [
+      {
+       "name": "Imazee",
+       "mid": "001TlfHN1SJ0ld"
+      }
+     ],
+     "album": "Your Voice",
+     "duration": 279,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000II3MI4EseHQ.jpg",
+     "mid": "002NshM03hrbO7",
+     "albummid": "000II3MI4EseHQ",
+     "vid": "",
+     "rank": "50"
+    },
+    {
+     "title": "thru my head (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 160,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "0004enUQ1bVOD8",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "51"
+    },
+    {
+     "title": "2 MUCH $ (feat. THE-DREAM)",
+     "singer": "Don Toliver/The-Dream",
+     "singers": [
+      {
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
+      },
+      {
+       "name": "The-Dream",
+       "mid": "004fjroD3C5otf"
+      }
+     ],
+     "album": "NITROUS",
+     "duration": 186,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002yryrF3bHgbD.jpg",
+     "mid": "000lkCqX0uzbT0",
+     "albummid": "002yryrF3bHgbD",
+     "vid": "",
+     "rank": "52"
+    },
+    {
+     "title": "sweet n salty (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 198,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "004B3rtt3xlq7Z",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "53"
+    },
+    {
+     "title": "Flower In A Hurricane",
+     "singer": "Mentol/Juliet",
+     "singers": [
+      {
+       "name": "Mentol",
+       "mid": "000Ap73N1geBqH"
+      },
+      {
+       "name": "Juliet",
+       "mid": "0006mND31S4yJq"
+      }
+     ],
+     "album": "Flower In A Hurricane",
+     "duration": 180,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002gNIU73OvVcY.jpg",
+     "mid": "0048IXSi2QL2YX",
+     "albummid": "002gNIU73OvVcY",
+     "vid": "",
+     "rank": "54"
+    },
+    {
+     "title": "shampoo (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 193,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "003nRLy82KcSE2",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "55"
     },
     {
      "title": "Now or Never",
@@ -16760,100 +17047,45 @@
      "mid": "004UtU2V2pQkVa",
      "albummid": "0044pfQA4agyKe",
      "vid": "",
-     "rank": "42"
+     "rank": "56"
     },
     {
-     "title": "Come With Me",
-     "singer": "Nicholas Witt",
+     "title": "The Middle",
+     "singer": "The Chainsmokers/Crankdat",
      "singers": [
       {
-       "name": "Nicholas Witt",
-       "mid": "003eco0E0pYPtk"
-      }
-     ],
-     "album": "Come With Me",
-     "duration": 134,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000UNIfg37U4T3.jpg",
-     "mid": "003iDYVt1QYKoh",
-     "albummid": "000UNIfg37U4T3",
-     "vid": "",
-     "rank": "43"
-    },
-    {
-     "title": "Intuition (From The Original Television Soundtrack Blade Runner Black Lotus)",
-     "singer": "salem ilese",
-     "singers": [
-      {
-       "name": "salem ilese",
-       "mid": "002NzmN34bNTLd"
-      }
-     ],
-     "album": "No Entenderías La Vibra (Explicit)",
-     "duration": 170,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001lz0fI2dQrr1.jpg",
-     "mid": "004adq3f3zK4UN",
-     "albummid": "001lz0fI2dQrr1",
-     "vid": "",
-     "rank": "44"
-    },
-    {
-     "title": "Nice Guy Card (Sped Up)",
-     "singer": "Now O Beat/Ли Цзясин",
-     "singers": [
-      {
-       "name": "Now O Beat",
-       "mid": "003rm1Gr3LanWN"
+       "name": "The Chainsmokers",
+       "mid": "004ABIFV1EZUAj"
       },
       {
-       "name": "Ли Цзясин",
-       "mid": "000MLCFF3TYwhE"
+       "name": "Crankdat",
+       "mid": "002yaTww1KPZ0Q"
       }
      ],
-     "album": "Nice Guy Card",
-     "duration": 124,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003iSG244ROndV.jpg",
-     "mid": "001WMIRZ38LilY",
-     "albummid": "003iSG244ROndV",
+     "album": "Light Year",
+     "duration": 185,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002gjBLa1laz9j.jpg",
+     "mid": "003ENoYo0Z59A0",
+     "albummid": "002gjBLa1laz9j",
      "vid": "",
-     "rank": "45"
+     "rank": "57"
     },
     {
-     "title": "As The Rush Comes",
-     "singer": "Klaas/Anja Webber",
+     "title": "did i lie (Explicit)",
+     "singer": "Doja Cat",
      "singers": [
       {
-       "name": "Klaas",
-       "mid": "00420lwO1IOHVx"
-      },
-      {
-       "name": "Anja Webber",
-       "mid": "002JTviQ2BkorA"
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
       }
      ],
-     "album": "As The Rush Comes",
-     "duration": 179,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003m2VwN2YVEPC.jpg",
-     "mid": "001G3CaQ2dOG3c",
-     "albummid": "003m2VwN2YVEPC",
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 171,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "002LR6lN3ZgRiQ",
+     "albummid": "002d3feR1HCDR1",
      "vid": "",
-     "rank": "46"
-    },
-    {
-     "title": "The Moon",
-     "singer": "Conor Matthews",
-     "singers": [
-      {
-       "name": "Conor Matthews",
-       "mid": "003WickQ2HCTkB"
-      }
-     ],
-     "album": "The Moon",
-     "duration": 192,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000017MjBA2sduPF.jpg",
-     "mid": "0035jpeU0qBGsU",
-     "albummid": "0017MjBA2sduPF",
-     "vid": "",
-     "rank": "47"
+     "rank": "58"
     },
     {
      "title": "Underground Romance",
@@ -16878,58 +17110,28 @@
      "mid": "0002pPHh3pDl3i",
      "albummid": "003kWZ5v3i9Ykk",
      "vid": "",
-     "rank": "48"
+     "rank": "59"
     },
     {
-     "title": "I'll Be Seeing You",
-     "singer": "Anthony Lazaro",
+     "title": "Left Our Love",
+     "singer": "Imazee/Abekone",
      "singers": [
       {
-       "name": "Anthony Lazaro",
-       "mid": "001VLzHN0u5Ksv"
-      }
-     ],
-     "album": "I'll Be Seeing You",
-     "duration": 130,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001npxaQ2uJ5Pb.jpg",
-     "mid": "004ArypZ1g3j8E",
-     "albummid": "001npxaQ2uJ5Pb",
-     "vid": "",
-     "rank": "49"
-    },
-    {
-     "title": "Mongolian Jingle Bells",
-     "singer": "Ummet Ozcan",
-     "singers": [
+       "name": "Imazee",
+       "mid": "001TlfHN1SJ0ld"
+      },
       {
-       "name": "Ummet Ozcan",
-       "mid": "002vJhqU2BMevB"
+       "name": "Abekone",
+       "mid": "003zrNiz4Ehh8M"
       }
      ],
-     "album": "Mongolian Jingle Bells (Versions)",
-     "duration": 208,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000Iio1b1BjIJ1.jpg",
-     "mid": "003ZJP4h2U4i1Y",
-     "albummid": "000Iio1b1BjIJ1",
+     "album": "Left Our Love",
+     "duration": 221,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002u20PG1aclZq.jpg",
+     "mid": "004bg5i80PPkf1",
+     "albummid": "002u20PG1aclZq",
      "vid": "",
-     "rank": "50"
-    },
-    {
-     "title": "Pick U Up on Sunday",
-     "singer": "Lil Mosey",
-     "singers": [
-      {
-       "name": "Lil Mosey",
-       "mid": "0039REki1JwjIq"
-      }
-     ],
-     "album": "Pick U Up on Sunday",
-     "duration": 150,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001wpHmE3w7SVB.jpg",
-     "mid": "003FMCfG0s58Dr",
-     "albummid": "001wpHmE3w7SVB",
-     "vid": "",
-     "rank": "51"
+     "rank": "60"
     },
     {
      "title": "MONTAGEM ZUMAYA",
@@ -16946,219 +17148,100 @@
      "mid": "0002xxHu3mTJMk",
      "albummid": "000U0cbi3XadRS",
      "vid": "",
-     "rank": "52"
-    },
-    {
-     "title": "Last Time",
-     "singer": "Anson Seabra",
-     "singers": [
-      {
-       "name": "Anson Seabra",
-       "mid": "001f0ufU3ddN8w"
-      }
-     ],
-     "album": "Bandung, I'm In Love (Explicit)",
-     "duration": 226,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002JIh0z4baRQd.jpg",
-     "mid": "003vsKmi3j5YZx",
-     "albummid": "002JIh0z4baRQd",
-     "vid": "",
-     "rank": "53"
-    },
-    {
-     "title": "Let It Snow",
-     "singer": "Tamia",
-     "singers": [
-      {
-       "name": "Tamia",
-       "mid": "001e0vPN4EsGEi"
-      }
-     ],
-     "album": "Let It Snow",
-     "duration": 218,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003XZPUb2T8Roi.jpg",
-     "mid": "003ex8A52QOCkn",
-     "albummid": "003XZPUb2T8Roi",
-     "vid": "",
-     "rank": "54"
-    },
-    {
-     "title": "Afterlife",
-     "singer": "Kastra/Mingue",
-     "singers": [
-      {
-       "name": "Kastra",
-       "mid": "0000i1W50RNmEf"
-      },
-      {
-       "name": "Mingue",
-       "mid": "003QphsK2zNs8n"
-      }
-     ],
-     "album": "Afterlife",
-     "duration": 193,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002MK3Np2YGGJR.jpg",
-     "mid": "000prXOf031AxR",
-     "albummid": "002MK3Np2YGGJR",
-     "vid": "",
-     "rank": "55"
-    },
-    {
-     "title": "Rush (Explicit)",
-     "singer": "Troye Sivan",
-     "singers": [
-      {
-       "name": "Troye Sivan",
-       "mid": "004LhKMW2CWJox"
-      }
-     ],
-     "album": "Padel Padel Padel (Explicit)",
-     "duration": 156,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001M7Z1u15ubGE.jpg",
-     "mid": "002Xu5IR2Czgl5",
-     "albummid": "001M7Z1u15ubGE",
-     "vid": "",
-     "rank": "56"
-    },
-    {
-     "title": "Run Away With Me",
-     "singer": "Carly Rae Jepsen",
-     "singers": [
-      {
-       "name": "Carly Rae Jepsen",
-       "mid": "004cnBXB1OBN7m"
-      }
-     ],
-     "album": "prime 2017 (Explicit)",
-     "duration": 251,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001fhBXl4gYeJy.jpg",
-     "mid": "000uXv2f33cIWH",
-     "albummid": "001fhBXl4gYeJy",
-     "vid": "",
-     "rank": "57"
-    },
-    {
-     "title": "don't make me (Explicit)",
-     "singer": "Haley Smalls",
-     "singers": [
-      {
-       "name": "Haley Smalls",
-       "mid": "003LlIFu2KzVx6"
-      }
-     ],
-     "album": "STUPID AND DUMB (Explicit)",
-     "duration": 149,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003HHwVR0Zo5jZ.jpg",
-     "mid": "000O2lRm2izGcc",
-     "albummid": "003HHwVR0Zo5jZ",
-     "vid": "",
-     "rank": "58"
-    },
-    {
-     "title": "Hallelujah Anyhow",
-     "singer": "Joshua Hyslop",
-     "singers": [
-      {
-       "name": "Joshua Hyslop",
-       "mid": "0027W6Cg0SmBLz"
-      }
-     ],
-     "album": "Hallelujah Anyhow",
-     "duration": 211,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003xFjDj3WmlY9.jpg",
-     "mid": "000xXvRS2fLjB3",
-     "albummid": "003xFjDj3WmlY9",
-     "vid": "",
-     "rank": "59"
-    },
-    {
-     "title": "Marginal S",
-     "singer": "Nicholas Witt",
-     "singers": [
-      {
-       "name": "Nicholas Witt",
-       "mid": "003eco0E0pYPtk"
-      }
-     ],
-     "album": "Marginal",
-     "duration": 131,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003pwgol0m3JyT.jpg",
-     "mid": "002WGF5J4UzAay",
-     "albummid": "003pwgol0m3JyT",
-     "vid": "",
-     "rank": "60"
-    },
-    {
-     "title": "MSG (feat. SZA) (Explicit)",
-     "singer": "Don Toliver/SZA",
-     "singers": [
-      {
-       "name": "Don Toliver",
-       "mid": "003HsAIA1HndKS"
-      },
-      {
-       "name": "SZA",
-       "mid": "000Y8Ox33WKXcW"
-      }
-     ],
-     "album": "NITROUS (Explicit)",
-     "duration": 160,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
-     "mid": "002pndbV0vSfu9",
-     "albummid": "004ajDzx1tuqHe",
-     "vid": "",
      "rank": "61"
     },
     {
-     "title": "I Will Wait For You",
-     "singer": "The Chainsmokers",
+     "title": "Tømmermænd",
+     "singer": "Christopher",
      "singers": [
       {
-       "name": "The Chainsmokers",
-       "mid": "004ABIFV1EZUAj"
+       "name": "Christopher",
+       "mid": "002KE8fC4FYzsy"
       }
      ],
-     "album": "I Will Wait For You",
-     "duration": 214,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000007bEvO0k7ONO.jpg",
-     "mid": "0019SFka2QrGmd",
-     "albummid": "0007bEvO0k7ONO",
+     "album": "Tømmermænd",
+     "duration": 220,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000CIGyz09K2Fl.jpg",
+     "mid": "0019R7nJ1jOfTv",
+     "albummid": "000CIGyz09K2Fl",
      "vid": "",
      "rank": "62"
     },
     {
-     "title": "Take What You Need",
-     "singer": "The Chainsmokers",
+     "title": "Love is Gone",
+     "singer": "Imazee",
      "singers": [
       {
-       "name": "The Chainsmokers",
-       "mid": "004ABIFV1EZUAj"
+       "name": "Imazee",
+       "mid": "001TlfHN1SJ0ld"
       }
      ],
-     "album": "Light Year",
-     "duration": 164,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002gjBLa1laz9j.jpg",
-     "mid": "001cqxmw2QXVWe",
-     "albummid": "002gjBLa1laz9j",
+     "album": "Love is Gone",
+     "duration": 275,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002vsk3K0gk1qH.jpg",
+     "mid": "000bfvS31wfI7I",
+     "albummid": "002vsk3K0gk1qH",
      "vid": "",
      "rank": "63"
     },
     {
-     "title": "Calico Christmas",
-     "singer": "Lana Del Rey",
+     "title": "ASSEMBY 484 (Deep Verslon)",
+     "singer": "Now O Beat/Ли Цзясин",
      "singers": [
       {
-       "name": "Lana Del Rey",
-       "mid": "0040HbAd0HG7N5"
+       "name": "Now O Beat",
+       "mid": "003rm1Gr3LanWN"
+      },
+      {
+       "name": "Ли Цзясин",
+       "mid": "000MLCFF3TYwhE"
       }
      ],
-     "album": "Calico Christmas",
-     "duration": 257,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000032fs221MuxVP.jpg",
-     "mid": "003gpjxh3a5lWH",
-     "albummid": "0032fs221MuxVP",
+     "album": "ASSEMBY 484",
+     "duration": 109,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000nOvtD4Px6C3.jpg",
+     "mid": "003tU0Jj0Fj6ld",
+     "albummid": "000nOvtD4Px6C3",
      "vid": "",
      "rank": "64"
+    },
+    {
+     "title": "wood holly (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 210,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "001GNCLa1ZQdaN",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "65"
+    },
+    {
+     "title": "Shawty (Low Low Low)",
+     "singer": "Alok/Cat Dealers",
+     "singers": [
+      {
+       "name": "Alok",
+       "mid": "0034Quv21XbI9L"
+      },
+      {
+       "name": "Cat Dealers",
+       "mid": "004QZT2h22d3gx"
+      }
+     ],
+     "album": "Shawty (Low Low Low)",
+     "duration": 162,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000008drNY3tNVfy.jpg",
+     "mid": "000VDZSz2BAbJc",
+     "albummid": "0008drNY3tNVfy",
+     "vid": "",
+     "rank": "66"
     },
     {
      "title": "FUNK CELTA (SUPER SLOWED)",
@@ -17175,49 +17258,24 @@
      "mid": "000fKpYz2ljuVh",
      "albummid": "003Hp74R3YaBg1",
      "vid": "",
-     "rank": "65"
-    },
-    {
-     "title": "Flower In A Hurricane",
-     "singer": "Mentol/Juliet",
-     "singers": [
-      {
-       "name": "Mentol",
-       "mid": "000Ap73N1geBqH"
-      },
-      {
-       "name": "Juliet",
-       "mid": "0006mND31S4yJq"
-      }
-     ],
-     "album": "Flower In A Hurricane",
-     "duration": 180,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002gNIU73OvVcY.jpg",
-     "mid": "0048IXSi2QL2YX",
-     "albummid": "002gNIU73OvVcY",
-     "vid": "",
-     "rank": "66"
-    },
-    {
-     "title": "CENTERSTAGE (feat. Roy Blair) (Explicit)",
-     "singer": "Don Toliver/Roy Blair",
-     "singers": [
-      {
-       "name": "Don Toliver",
-       "mid": "003HsAIA1HndKS"
-      },
-      {
-       "name": "Roy Blair",
-       "mid": "001ZDsu111jqeW"
-      }
-     ],
-     "album": "NITROUS (Explicit)",
-     "duration": 135,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
-     "mid": "004JzCbO339X62",
-     "albummid": "004ajDzx1tuqHe",
-     "vid": "",
      "rank": "67"
+    },
+    {
+     "title": "Don't Forget Where You Came From",
+     "singer": "Imagine Dragons",
+     "singers": [
+      {
+       "name": "Imagine Dragons",
+       "mid": "003W0GsQ2bAxVU"
+      }
+     ],
+     "album": "Don't Forget Where You Came From",
+     "duration": 187,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000007aAXC2CTSLu.jpg",
+     "mid": "002pVxls1AJ1Bg",
+     "albummid": "0007aAXC2CTSLu",
+     "vid": "",
+     "rank": "68"
     },
     {
      "title": "The Night's Coming (feat. Djo)",
@@ -17242,79 +17300,176 @@
      "mid": "003NFJP64dNGmp",
      "albummid": "004OGn1z2kpOHF",
      "vid": "",
-     "rank": "68"
-    },
-    {
-     "title": "Gimme That Shit Hard",
-     "singer": "David Guetta/Seth Hills",
-     "singers": [
-      {
-       "name": "David Guetta",
-       "mid": "000gELB619OfVG"
-      },
-      {
-       "name": "Seth Hills",
-       "mid": "004JJWIZ13ShYh"
-      }
-     ],
-     "album": "Gimme That Shit Hard",
-     "duration": 159,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000zos8Q19PuOM.jpg",
-     "mid": "000v1m1N2Aobdj",
-     "albummid": "000zos8Q19PuOM",
-     "vid": "",
      "rank": "69"
     },
     {
-     "title": "Got U Speed",
-     "singer": "Nicholas Witt",
+     "title": "Autumn Falls",
+     "singer": "Imazee",
      "singers": [
       {
-       "name": "Nicholas Witt",
-       "mid": "003eco0E0pYPtk"
+       "name": "Imazee",
+       "mid": "001TlfHN1SJ0ld"
       }
      ],
-     "album": "Got U",
-     "duration": 147,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004DkVzz1QL3PN.jpg",
-     "mid": "002Gi4LK2gvIwi",
-     "albummid": "004DkVzz1QL3PN",
+     "album": "Autumn Falls",
+     "duration": 252,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000T2Cdr0UeWrS.jpg",
+     "mid": "0047zS6j3n7srZ",
+     "albummid": "000T2Cdr0UeWrS",
      "vid": "",
      "rank": "70"
     },
     {
-     "title": "DISRESPECTFULLY (Explicit)",
-     "singer": "Odetari",
+     "title": "HASA HASA FUNK (Deep Verslon)",
+     "singer": "Now O Beat/Ли Цзясин",
      "singers": [
       {
-       "name": "Odetari",
-       "mid": "000wHZ564DisFv"
+       "name": "Now O Beat",
+       "mid": "003rm1Gr3LanWN"
+      },
+      {
+       "name": "Ли Цзясин",
+       "mid": "000MLCFF3TYwhE"
       }
      ],
-     "album": "DISRESPECTFULLY // SORRY FOR MY HURT (Explicit)",
+     "album": "HASA HASA FUNK",
      "duration": 133,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000JoLyj1CO17D.jpg",
-     "mid": "0049UoQV0eXy8F",
-     "albummid": "000JoLyj1CO17D",
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001jTWMp3HX9Qt.jpg",
+     "mid": "001PC2452obYFi",
+     "albummid": "001jTWMp3HX9Qt",
      "vid": "",
      "rank": "71"
     },
     {
-     "title": "s.a.d (Explicit)",
-     "singer": "Haley Smalls",
+     "title": "XMAS (Choir Version)",
+     "singer": "Kylie Minogue",
      "singers": [
       {
-       "name": "Haley Smalls",
-       "mid": "003LlIFu2KzVx6"
+       "name": "Kylie Minogue",
+       "mid": "001UWy1p4QTcfh"
       }
      ],
-     "album": "STUPID AND DUMB (Explicit)",
-     "duration": 198,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003HHwVR0Zo5jZ.jpg",
-     "mid": "003yxUuk2QXhnS",
-     "albummid": "003HHwVR0Zo5jZ",
+     "album": "XMAS (Choir Version)",
+     "duration": 196,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002qMtcg0uEXcV.jpg",
+     "mid": "000MQjWD1Fupzu",
+     "albummid": "002qMtcg0uEXcV",
      "vid": "",
      "rank": "72"
+    },
+    {
+     "title": "Greensleeves",
+     "singer": "Cécile Corbel",
+     "singers": [
+      {
+       "name": "Cécile Corbel",
+       "mid": "001tmlCN4AG3Tx"
+      }
+     ],
+     "album": "Greensleeves",
+     "duration": 177,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000D89SR36pdM5.jpg",
+     "mid": "004E19Oc31L3QD",
+     "albummid": "000D89SR36pdM5",
+     "vid": "",
+     "rank": "73"
+    },
+    {
+     "title": "CENTERSTAGE (feat. Roy Blair) (Explicit)",
+     "singer": "Don Toliver/Roy Blair",
+     "singers": [
+      {
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
+      },
+      {
+       "name": "Roy Blair",
+       "mid": "001ZDsu111jqeW"
+      }
+     ],
+     "album": "NITROUS (Explicit)",
+     "duration": 135,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "004JzCbO339X62",
+     "albummid": "004ajDzx1tuqHe",
+     "vid": "",
+     "rank": "74"
+    },
+    {
+     "title": "Flaurrr",
+     "singer": "Frost Children/Kim Petras",
+     "singers": [
+      {
+       "name": "Frost Children",
+       "mid": "003Of67Q1mjanT"
+      },
+      {
+       "name": "Kim Petras",
+       "mid": "000RV3UR1A8spB"
+      }
+     ],
+     "album": "FC vs. KP",
+     "duration": 164,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000012z3pu2APsqR.jpg",
+     "mid": "0016HB872g4IzE",
+     "albummid": "0012z3pu2APsqR",
+     "vid": "",
+     "rank": "75"
+    },
+    {
+     "title": "I'll Be Seeing You",
+     "singer": "Anthony Lazaro",
+     "singers": [
+      {
+       "name": "Anthony Lazaro",
+       "mid": "001VLzHN0u5Ksv"
+      }
+     ],
+     "album": "I'll Be Seeing You",
+     "duration": 130,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001npxaQ2uJ5Pb.jpg",
+     "mid": "004ArypZ1g3j8E",
+     "albummid": "001npxaQ2uJ5Pb",
+     "vid": "",
+     "rank": "76"
+    },
+    {
+     "title": "chrome hearts (Explicit)",
+     "singer": "Doja Cat/Sully10x",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      },
+      {
+       "name": "Sully10x",
+       "mid": "000OiCdD42g04N"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 179,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "00361nrz3PPjQN",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "77"
+    },
+    {
+     "title": "i don't mind (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 161,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "002868Hz1j3pFM",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "78"
     },
     {
      "title": "Care Like That",
@@ -17331,77 +17486,124 @@
      "mid": "0031vzxJ37WMkK",
      "albummid": "002I2KOg2lYMNE",
      "vid": "",
-     "rank": "73"
+     "rank": "79"
     },
     {
-     "title": "Permission",
-     "singer": "Hoang/SABAI/HYMNALS",
+     "title": "Wet Pavement",
+     "singer": "RILTIM",
      "singers": [
       {
-       "name": "Hoang",
-       "mid": "002Pgc2N3OJ588"
-      },
-      {
-       "name": "SABAI",
-       "mid": "001v7xOB0xRqlg"
-      },
-      {
-       "name": "HYMNALS",
-       "mid": "001TapiS4Ad1lk"
+       "name": "RILTIM",
+       "mid": "003exGwx4Jb6z8"
       }
      ],
-     "album": "Permission",
-     "duration": 185,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001AqtOv3lmU67.jpg",
-     "mid": "0000sdXO2sJgwM",
-     "albummid": "001AqtOv3lmU67",
+     "album": "Wet Pavement",
+     "duration": 209,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003mDauK2KS62A.jpg",
+     "mid": "0048tcKm07Z6go",
+     "albummid": "003mDauK2KS62A",
      "vid": "",
-     "rank": "74"
+     "rank": "80"
     },
     {
-     "title": "西西亚，登上舞台！ (Cicia, Take The Stage!)",
-     "singer": "Grace Kinstler/无限暖暖/FoldEcho",
+     "title": "Happy Nation",
+     "singer": "Butch U/Hvzvrd",
      "singers": [
       {
-       "name": "Grace Kinstler",
-       "mid": "001YmgK30dSCyK"
+       "name": "Butch U",
+       "mid": "002l3f973UhppY"
       },
       {
-       "name": "无限暖暖",
-       "mid": "003XFeRM1OqW2Z"
-      },
-      {
-       "name": "FoldEcho",
-       "mid": "004YZlIA1drQH5"
+       "name": "Hvzvrd",
+       "mid": "003g7IrV2mUBs4"
       }
      ],
-     "album": "西西亚，登上舞台！",
-     "duration": 189,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001FN7RF0Z0kVx.jpg",
-     "mid": "004CCfkz0Nm3N9",
-     "albummid": "001FN7RF0Z0kVx",
+     "album": "Happy Nation (Slowed)",
+     "duration": 188,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000grYoI1VqfH6.jpg",
+     "mid": "003XoEgv0YydwJ",
+     "albummid": "000grYoI1VqfH6",
      "vid": "",
-     "rank": "75"
+     "rank": "81"
     },
     {
-     "title": "WWYG (Where Would You Go) (Explicit)",
-     "singer": "6LACK",
+     "title": "2 MUCH $ (feat. THE-DREAM) (Explicit)",
+     "singer": "Don Toliver/The-Dream",
      "singers": [
       {
-       "name": "6LACK",
-       "mid": "001bqik12cu2gK"
+       "name": "Don Toliver",
+       "mid": "003HsAIA1HndKS"
+      },
+      {
+       "name": "The-Dream",
+       "mid": "004fjroD3C5otf"
       }
      ],
-     "album": "WWYG (Where Would You Go) [Explicit]",
-     "duration": 147,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001Z29ND3D5YhU.jpg",
-     "mid": "004achCA1cAo4x",
-     "albummid": "001Z29ND3D5YhU",
+     "album": "NITROUS (Explicit)",
+     "duration": 186,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004ajDzx1tuqHe.jpg",
+     "mid": "003McEqb0kSYYX",
+     "albummid": "004ajDzx1tuqHe",
      "vid": "",
-     "rank": "76"
+     "rank": "82"
     },
     {
-     "title": "MI LUZ",
+     "title": "crushed",
+     "singer": "Freya Skye",
+     "singers": [
+      {
+       "name": "Freya Skye",
+       "mid": "000pUBwR3fQqe1"
+      }
+     ],
+     "album": "crushed",
+     "duration": 187,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002u6FOV4Uzrtu.jpg",
+     "mid": "001lJJN4102W60",
+     "albummid": "002u6FOV4Uzrtu",
+     "vid": "",
+     "rank": "83"
+    },
+    {
+     "title": "I Will Wait For You",
+     "singer": "The Chainsmokers",
+     "singers": [
+      {
+       "name": "The Chainsmokers",
+       "mid": "004ABIFV1EZUAj"
+      }
+     ],
+     "album": "I Will Wait For You",
+     "duration": 214,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000007bEvO0k7ONO.jpg",
+     "mid": "0019SFka2QrGmd",
+     "albummid": "0007bEvO0k7ONO",
+     "vid": "",
+     "rank": "84"
+    },
+    {
+     "title": "Ours to Take (逐光而上)",
+     "singer": "JKT48/王者荣耀",
+     "singers": [
+      {
+       "name": "JKT48",
+       "mid": "003r84EP41at5u"
+      },
+      {
+       "name": "王者荣耀",
+       "mid": "002KASw53FQbTK"
+      }
+     ],
+     "album": "Ours to Take (逐光而上)",
+     "duration": 151,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000001SQ6M28mLP3.jpg",
+     "mid": "00448oD23tD5WX",
+     "albummid": "0001SQ6M28mLP3",
+     "vid": "",
+     "rank": "85"
+    },
+    {
+     "title": "MI LUZ (Slowed)",
      "singer": "bxkq",
      "singers": [
       {
@@ -17410,46 +17612,261 @@
       }
      ],
      "album": "MI LUZ",
-     "duration": 106,
+     "duration": 119,
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003Bs4LR1Q8Q5l.jpg",
-     "mid": "001QI8h31EFzlk",
+     "mid": "002Y7fpO14XbhX",
      "albummid": "003Bs4LR1Q8Q5l",
      "vid": "",
-     "rank": "77"
+     "rank": "86"
     },
     {
-     "title": "Come Close",
-     "singer": "Anson Seabra",
+     "title": "Love Is Gonna Save Us (Tecktonik Edit)",
+     "singer": "Benny Benassi/The Biz",
      "singers": [
       {
-       "name": "Anson Seabra",
-       "mid": "001f0ufU3ddN8w"
+       "name": "Benny Benassi",
+       "mid": "002wCdin1Vy6Uw"
+      },
+      {
+       "name": "The Biz",
+       "mid": "002D2FES1b0o9O"
       }
      ],
-     "album": "Bandung, I'm In Love (Explicit)",
+     "album": "Love Is Gonna Save Us",
+     "duration": 118,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000uktVj13o0Z8.jpg",
+     "mid": "0011bSC11jv3Eu",
+     "albummid": "000uktVj13o0Z8",
+     "vid": "",
+     "rank": "87"
+    },
+    {
+     "title": "appreciation",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 209,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "001QuUQY1fvajc",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "88"
+    },
+    {
+     "title": "***** i might be (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 121,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "000EmrWM3LdJI9",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "89"
+    },
+    {
+     "title": "As The Rush Comes",
+     "singer": "Klaas/Anja Webber",
+     "singers": [
+      {
+       "name": "Klaas",
+       "mid": "00420lwO1IOHVx"
+      },
+      {
+       "name": "Anja Webber",
+       "mid": "002JTviQ2BkorA"
+      }
+     ],
+     "album": "As The Rush Comes",
      "duration": 179,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002JIh0z4baRQd.jpg",
-     "mid": "001v2B0v1aFkS7",
-     "albummid": "002JIh0z4baRQd",
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003m2VwN2YVEPC.jpg",
+     "mid": "001G3CaQ2dOG3c",
+     "albummid": "003m2VwN2YVEPC",
      "vid": "",
-     "rank": "78"
+     "rank": "90"
     },
     {
-     "title": "Lost",
-     "singer": "Hayd",
+     "title": "toot it (Explicit)",
+     "singer": "Doja Cat",
      "singers": [
       {
-       "name": "Hayd",
-       "mid": "003oEInm12sGJC"
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
       }
      ],
-     "album": "Bandung, I'm In Love (Explicit)",
-     "duration": 181,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002JIh0z4baRQd.jpg",
-     "mid": "003psKb71xzRUI",
-     "albummid": "002JIh0z4baRQd",
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 213,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "002J00Uk0s98ay",
+     "albummid": "002d3feR1HCDR1",
      "vid": "",
-     "rank": "79"
+     "rank": "91"
+    },
+    {
+     "title": "what u wanting (Explicit)",
+     "singer": "Doja Cat",
+     "singers": [
+      {
+       "name": "Doja Cat",
+       "mid": "000wOH7L3UPfa2"
+      }
+     ],
+     "album": "GIRLJUNK MIXTAPE (Explicit)",
+     "duration": 247,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002d3feR1HCDR1.jpg",
+     "mid": "0035Ox2E1GxaEa",
+     "albummid": "002d3feR1HCDR1",
+     "vid": "",
+     "rank": "92"
+    },
+    {
+     "title": "Afterlife",
+     "singer": "Kastra/Mingue",
+     "singers": [
+      {
+       "name": "Kastra",
+       "mid": "0000i1W50RNmEf"
+      },
+      {
+       "name": "Mingue",
+       "mid": "003QphsK2zNs8n"
+      }
+     ],
+     "album": "Afterlife",
+     "duration": 193,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002MK3Np2YGGJR.jpg",
+     "mid": "000prXOf031AxR",
+     "albummid": "002MK3Np2YGGJR",
+     "vid": "",
+     "rank": "93"
+    },
+    {
+     "title": "SORRY FOR MY HURT (Explicit)",
+     "singer": "Odetari",
+     "singers": [
+      {
+       "name": "Odetari",
+       "mid": "000wHZ564DisFv"
+      }
+     ],
+     "album": "DISRESPECTFULLY // SORRY FOR MY HURT (Explicit)",
+     "duration": 152,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000JoLyj1CO17D.jpg",
+     "mid": "004fDkeq1OJS7r",
+     "albummid": "000JoLyj1CO17D",
+     "vid": "",
+     "rank": "94"
+    },
+    {
+     "title": "Body Splash",
+     "singer": "CERES/BEAUZ",
+     "singers": [
+      {
+       "name": "CERES",
+       "mid": ""
+      },
+      {
+       "name": "BEAUZ",
+       "mid": "002h7GUY01YCG9"
+      }
+     ],
+     "album": "BADDIE UP ALL STARS, Vol. 1",
+     "duration": 166,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003kWZ5v3i9Ykk.jpg",
+     "mid": "002T5OpF0M2CFK",
+     "albummid": "003kWZ5v3i9Ykk",
+     "vid": "",
+     "rank": "95"
+    },
+    {
+     "title": "My Only Vice (feat. The Weeknd)",
+     "singer": "Justice/The Weeknd",
+     "singers": [
+      {
+       "name": "Justice",
+       "mid": "002jTl5U0dQmfC"
+      },
+      {
+       "name": "The Weeknd",
+       "mid": "004TnTze0KuQwh"
+      }
+     ],
+     "album": "Grand Theft Auto VI: The Album (Explicit)",
+     "duration": 299,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004JAjjG3aJvQg.jpg",
+     "mid": "001VWR7X0JNBmR",
+     "albummid": "004JAjjG3aJvQg",
+     "vid": "",
+     "rank": "96"
+    },
+    {
+     "title": "I'll Be Okay (Pt. 2)",
+     "singer": "Bien/Muni Long",
+     "singers": [
+      {
+       "name": "Bien",
+       "mid": "00045Zln1kT5lk"
+      },
+      {
+       "name": "Muni Long",
+       "mid": "002M5IuP2j66wj"
+      }
+     ],
+     "album": "I'll Be Okay (Pt. 2)",
+     "duration": 199,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003saDxw4OJ4u4.jpg",
+     "mid": "004cQRRx3r4eWC",
+     "albummid": "003saDxw4OJ4u4",
+     "vid": "",
+     "rank": "97"
+    },
+    {
+     "title": "COLD",
+     "singer": "yukira/Zachz Winner",
+     "singers": [
+      {
+       "name": "yukira",
+       "mid": ""
+      },
+      {
+       "name": "Zachz Winner",
+       "mid": "000cBT5b41Ihig"
+      }
+     ],
+     "album": "STATIC",
+     "duration": 193,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000001r7Q620Ljz8g.jpg",
+     "mid": "001BACZX3046OH",
+     "albummid": "001r7Q620Ljz8g",
+     "vid": "",
+     "rank": "98"
+    },
+    {
+     "title": "Hallelujah Anyhow",
+     "singer": "Joshua Hyslop",
+     "singers": [
+      {
+       "name": "Joshua Hyslop",
+       "mid": "0027W6Cg0SmBLz"
+      }
+     ],
+     "album": "Hallelujah Anyhow",
+     "duration": 211,
+     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003xFjDj3WmlY9.jpg",
+     "mid": "000xXvRS2fLjB3",
+     "albummid": "003xFjDj3WmlY9",
+     "vid": "",
+     "rank": "99"
     },
     {
      "title": "Anything You Want",
@@ -17473,398 +17890,6 @@
      "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003mahKY1yEs7Z.jpg",
      "mid": "001AgAe92ZDOzX",
      "albummid": "003mahKY1yEs7Z",
-     "vid": "",
-     "rank": "80"
-    },
-    {
-     "title": "Love Is Gonna Save Us (Tecktonik Edit)",
-     "singer": "Benny Benassi/The Biz",
-     "singers": [
-      {
-       "name": "Benny Benassi",
-       "mid": "002wCdin1Vy6Uw"
-      },
-      {
-       "name": "The Biz",
-       "mid": "002D2FES1b0o9O"
-      }
-     ],
-     "album": "Love Is Gonna Save Us",
-     "duration": 118,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000uktVj13o0Z8.jpg",
-     "mid": "0011bSC11jv3Eu",
-     "albummid": "000uktVj13o0Z8",
-     "vid": "",
-     "rank": "81"
-    },
-    {
-     "title": "Around The World (La La La La La)",
-     "singer": "Maddix/Olly James",
-     "singers": [
-      {
-       "name": "Maddix",
-       "mid": "004cGshA1U2DYS"
-      },
-      {
-       "name": "Olly James",
-       "mid": "004TSrLb1AnPHT"
-      }
-     ],
-     "album": "Around The World (La La La La La)",
-     "duration": 137,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003vc3hy05QA72.jpg",
-     "mid": "001kvNTO1Xd4Zn",
-     "albummid": "003vc3hy05QA72",
-     "vid": "",
-     "rank": "82"
-    },
-    {
-     "title": "Eyes Of Love",
-     "singer": "Romy Dya",
-     "singers": [
-      {
-       "name": "Romy Dya",
-       "mid": "003Yhhvl48r9XK"
-      }
-     ],
-     "album": "Hear My Nudes (Explicit)",
-     "duration": 125,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004M6ilA3k0Itx.jpg",
-     "mid": "001JVVMG2eOkso",
-     "albummid": "004M6ilA3k0Itx",
-     "vid": "",
-     "rank": "83"
-    },
-    {
-     "title": "Surveillance",
-     "singer": "AViVA",
-     "singers": [
-      {
-       "name": "AViVA",
-       "mid": "004EmNpx2exjs2"
-      }
-     ],
-     "album": "Surveillance",
-     "duration": 155,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000UvhDM1gh7J3.jpg",
-     "mid": "001M9jIB0k6dbQ",
-     "albummid": "000UvhDM1gh7J3",
-     "vid": "",
-     "rank": "84"
-    },
-    {
-     "title": "Left Our Love",
-     "singer": "Imazee/Abekone",
-     "singers": [
-      {
-       "name": "Imazee",
-       "mid": "001TlfHN1SJ0ld"
-      },
-      {
-       "name": "Abekone",
-       "mid": "003zrNiz4Ehh8M"
-      }
-     ],
-     "album": "Left Our Love",
-     "duration": 221,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002u20PG1aclZq.jpg",
-     "mid": "004bg5i80PPkf1",
-     "albummid": "002u20PG1aclZq",
-     "vid": "",
-     "rank": "85"
-    },
-    {
-     "title": "I'll Be Okay (Pt. 2)",
-     "singer": "Bien/Muni Long",
-     "singers": [
-      {
-       "name": "Bien",
-       "mid": "00045Zln1kT5lk"
-      },
-      {
-       "name": "Muni Long",
-       "mid": "002M5IuP2j66wj"
-      }
-     ],
-     "album": "I'll Be Okay (Pt. 2)",
-     "duration": 199,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003saDxw4OJ4u4.jpg",
-     "mid": "004cQRRx3r4eWC",
-     "albummid": "003saDxw4OJ4u4",
-     "vid": "",
-     "rank": "86"
-    },
-    {
-     "title": "50 Euros (Slap House)",
-     "singer": "Ли Цзясин",
-     "singers": [
-      {
-       "name": "Ли Цзясин",
-       "mid": "000MLCFF3TYwhE"
-      }
-     ],
-     "album": "50 Euros",
-     "duration": 160,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002ygo4i252aQT.jpg",
-     "mid": "003lDiMb25bGlh",
-     "albummid": "002ygo4i252aQT",
-     "vid": "",
-     "rank": "87"
-    },
-    {
-     "title": "Ours to Take (逐光而上)",
-     "singer": "JKT48/王者荣耀",
-     "singers": [
-      {
-       "name": "JKT48",
-       "mid": "003r84EP41at5u"
-      },
-      {
-       "name": "王者荣耀",
-       "mid": "002KASw53FQbTK"
-      }
-     ],
-     "album": "Ours to Take (逐光而上)",
-     "duration": 151,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000001SQ6M28mLP3.jpg",
-     "mid": "00448oD23tD5WX",
-     "albummid": "0001SQ6M28mLP3",
-     "vid": "",
-     "rank": "88"
-    },
-    {
-     "title": "London (feat. Tinie Tempah)",
-     "singer": "MORTEN/David Guetta/Tinie Tempah",
-     "singers": [
-      {
-       "name": "MORTEN",
-       "mid": "001jmJl80a32w3"
-      },
-      {
-       "name": "David Guetta",
-       "mid": "000gELB619OfVG"
-      },
-      {
-       "name": "Tinie Tempah",
-       "mid": "000Ozwp53ik7za"
-      }
-     ],
-     "album": "London (feat. Tinie Tempah)",
-     "duration": 158,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002brJvz2IJhgq.jpg",
-     "mid": "003RQYuX1kQL1k",
-     "albummid": "002brJvz2IJhgq",
-     "vid": "",
-     "rank": "89"
-    },
-    {
-     "title": "Gasolina",
-     "singer": "Daddy Yankee",
-     "singers": [
-      {
-       "name": "Daddy Yankee",
-       "mid": "003HwYe92CUYUQ"
-      }
-     ],
-     "album": "Génération Dance (Explicit)",
-     "duration": 192,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000000zLkJj2skmfO.jpg",
-     "mid": "000Fy7wZ0GhARf",
-     "albummid": "000zLkJj2skmfO",
-     "vid": "",
-     "rank": "90"
-    },
-    {
-     "title": "Flaurrr",
-     "singer": "Frost Children/Kim Petras",
-     "singers": [
-      {
-       "name": "Frost Children",
-       "mid": "003Of67Q1mjanT"
-      },
-      {
-       "name": "Kim Petras",
-       "mid": "000RV3UR1A8spB"
-      }
-     ],
-     "album": "FC vs. KP",
-     "duration": 164,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000012z3pu2APsqR.jpg",
-     "mid": "0016HB872g4IzE",
-     "albummid": "0012z3pu2APsqR",
-     "vid": "",
-     "rank": "91"
-    },
-    {
-     "title": "O Little Jesus",
-     "singer": "EuroMartina",
-     "singers": [
-      {
-       "name": "EuroMartina",
-       "mid": "001MxKzm2jCOlM"
-      }
-     ],
-     "album": "O Little Jesus",
-     "duration": 347,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004W0eDl16hG09.jpg",
-     "mid": "002GU4Dr3PZWhI",
-     "albummid": "004W0eDl16hG09",
-     "vid": "",
-     "rank": "92"
-    },
-    {
-     "title": "My Only Vice (feat. The Weeknd)",
-     "singer": "Justice/The Weeknd",
-     "singers": [
-      {
-       "name": "Justice",
-       "mid": "002jTl5U0dQmfC"
-      },
-      {
-       "name": "The Weeknd",
-       "mid": "004YnseG2vQN7h"
-      }
-     ],
-     "album": "Grand Theft Auto VI: The Album (Deluxe Edition) [Explicit]",
-     "duration": 299,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000036JfZq4AQ1Cd.jpg",
-     "mid": "000LiZ2l069MGA",
-     "albummid": "0036JfZq4AQ1Cd",
-     "vid": "",
-     "rank": "93"
-    },
-    {
-     "title": "Body Splash",
-     "singer": "CERES/BEAUZ",
-     "singers": [
-      {
-       "name": "CERES",
-       "mid": ""
-      },
-      {
-       "name": "BEAUZ",
-       "mid": "002h7GUY01YCG9"
-      }
-     ],
-     "album": "BADDIE UP ALL STARS, Vol. 1",
-     "duration": 166,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003kWZ5v3i9Ykk.jpg",
-     "mid": "002T5OpF0M2CFK",
-     "albummid": "003kWZ5v3i9Ykk",
-     "vid": "",
-     "rank": "94"
-    },
-    {
-     "title": "Lonely",
-     "singer": "Akon",
-     "singers": [
-      {
-       "name": "Akon",
-       "mid": "002Emc4e1ThiNZ"
-      }
-     ],
-     "album": "Millenial Radio (90s & 2000s Hits) [Explicit]",
-     "duration": 235,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000028rZrc0biF54.jpg",
-     "mid": "0025Pvyg3ellMx",
-     "albummid": "0028rZrc0biF54",
-     "vid": "",
-     "rank": "95"
-    },
-    {
-     "title": "Exist For Love",
-     "singer": "AURORA",
-     "singers": [
-      {
-       "name": "AURORA",
-       "mid": "0024qwXw1WtNNR"
-      }
-     ],
-     "album": "冬日恋歌",
-     "duration": 252,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000002Gxxqh1brSK4.jpg",
-     "mid": "002gZ5PD4VhBK5",
-     "albummid": "002Gxxqh1brSK4",
-     "vid": "",
-     "rank": "96"
-    },
-    {
-     "title": "Chosen",
-     "singer": "Romy Dya",
-     "singers": [
-      {
-       "name": "Romy Dya",
-       "mid": "003Yhhvl48r9XK"
-      }
-     ],
-     "album": "Hear My Nudes (Explicit)",
-     "duration": 142,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000004M6ilA3k0Itx.jpg",
-     "mid": "001FAlvk0rg6o1",
-     "albummid": "004M6ilA3k0Itx",
-     "vid": "",
-     "rank": "97"
-    },
-    {
-     "title": "Gotta Get Up (Interlude)",
-     "singer": "Kali Uchis",
-     "singers": [
-      {
-       "name": "Kali Uchis",
-       "mid": "001INfbO3C2e8C"
-      }
-     ],
-     "album": "Soft Glam (Explicit)",
-     "duration": 113,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000044lHQS1wpTMe.jpg",
-     "mid": "003ePAJZ4Wfke6",
-     "albummid": "0044lHQS1wpTMe",
-     "vid": "",
-     "rank": "98"
-    },
-    {
-     "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
-     "singer": "Justice/King Gizzard & The Lizard Wizard/SZA/Tame Impala",
-     "singers": [
-      {
-       "name": "Justice",
-       "mid": "002jTl5U0dQmfC"
-      },
-      {
-       "name": "King Gizzard & The Lizard Wizard",
-       "mid": "000CTbrG45Crlv"
-      },
-      {
-       "name": "SZA",
-       "mid": "000Y8Ox33WKXcW"
-      },
-      {
-       "name": "Tame Impala",
-       "mid": "004PHovo0nzKcl"
-      }
-     ],
-     "album": "Grand Theft Auto VI: The Album (Deluxe Edition) [Explicit]",
-     "duration": 221,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M0000036JfZq4AQ1Cd.jpg",
-     "mid": "000Dv0WK4Sh6PX",
-     "albummid": "0036JfZq4AQ1Cd",
-     "vid": "",
-     "rank": "99"
-    },
-    {
-     "title": "(I Just Want It) To Be Over",
-     "singer": "Keyshia Cole",
-     "singers": [
-      {
-       "name": "Keyshia Cole",
-       "mid": "000g3X5N2HpQj1"
-      }
-     ],
-     "album": "Malam Tenang (Explicit)",
-     "duration": 242,
-     "cover": "https://y.gtimg.cn/music/photo_new/T002R500x500M000003gvuFn1YJQX2.jpg",
-     "mid": "002WHW7C2piW9F",
-     "albummid": "003gvuFn1YJQX2",
      "vid": "",
      "rank": "100"
     }
